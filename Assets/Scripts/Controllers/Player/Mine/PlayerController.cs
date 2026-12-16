@@ -13,6 +13,14 @@ public class PlayerController : MonoBehaviour
     public int maxHealth = 100;
     private int currentHealth;
     public Image healthBarFill;
+    private Image healthBarDamageFill;
+    private float healthBarFullWidth;
+    private RectTransform healthBarRoot;
+    private Vector2 healthBarRootPosition;
+    private Color healthBarFillColor;
+    private Coroutine healthBarDamageTrailCoroutine;
+    private Coroutine healthBarShakeCoroutine;
+    private Coroutine healthBarFlashCoroutine;
 
     [Header("Damage Settings")]
     public int trapDamage = 20; // Số máu bị trừ khi đụng bẫy
@@ -95,7 +103,24 @@ public class PlayerController : MonoBehaviour
 
         // Khởi tạo máu
         currentHealth = maxHealth;
-        UpdateHealthUI();
+        if (healthBarFill != null)
+        {
+            healthBarFullWidth = healthBarFill.rectTransform.sizeDelta.x;
+            healthBarFillColor = healthBarFill.color;
+
+            Transform healthBarContainer = healthBarFill.rectTransform.parent;
+            if (healthBarContainer != null)
+            {
+                Transform damageFill = healthBarContainer.Find("HealthBarDamageFill");
+                if (damageFill != null)
+                    healthBarDamageFill = damageFill.GetComponent<Image>();
+
+                healthBarRoot = healthBarContainer.parent as RectTransform;
+                if (healthBarRoot != null)
+                    healthBarRootPosition = healthBarRoot.anchoredPosition;
+            }
+        }
+        UpdateHealthUI(false);
     }
 
     void AssignInputs()
@@ -315,6 +340,7 @@ public class PlayerController : MonoBehaviour
         currentHealth -= damage;
         invulTimer = invulnerableTime;
         UpdateHealthUI();
+        TriggerHealthBarHitEffects();
 
         StartCoroutine(FlashRoutine());
         if (currentHealth <= 0)
@@ -369,13 +395,103 @@ public class PlayerController : MonoBehaviour
         spriteRend.color = Color.white;
     }
 
-    private void UpdateHealthUI()
+    private void UpdateHealthUI(bool animateDamageTrail = true)
     {
+        if (healthBarFill == null)
+            return;
+
+        float healthRatio = maxHealth > 0
+            ? Mathf.Clamp01((float)currentHealth / maxHealth)
+            : 0f;
+        float targetWidth = healthBarFullWidth * healthRatio;
+        healthBarFill.rectTransform.SetSizeWithCurrentAnchors(
+            RectTransform.Axis.Horizontal,
+            targetWidth);
+
+        if (healthBarDamageFill == null)
+            return;
+
+        RectTransform damageFillRect = healthBarDamageFill.rectTransform;
+        float damageFillWidth = damageFillRect.sizeDelta.x;
+        if (!animateDamageTrail || targetWidth >= damageFillWidth)
+        {
+            if (healthBarDamageTrailCoroutine != null)
+            {
+                StopCoroutine(healthBarDamageTrailCoroutine);
+                healthBarDamageTrailCoroutine = null;
+            }
+
+            damageFillRect.SetSizeWithCurrentAnchors(RectTransform.Axis.Horizontal, targetWidth);
+            return;
+        }
+
+        if (healthBarDamageTrailCoroutine != null)
+            StopCoroutine(healthBarDamageTrailCoroutine);
+
+        healthBarDamageTrailCoroutine = StartCoroutine(AnimateHealthBarDamageTrail(targetWidth));
+    }
+
+    private System.Collections.IEnumerator AnimateHealthBarDamageTrail(float targetWidth)
+    {
+        yield return new WaitForSeconds(0.45f);
+
+        RectTransform damageFillRect = healthBarDamageFill.rectTransform;
+        float width = damageFillRect.sizeDelta.x;
+        while (Mathf.Abs(width - targetWidth) > 0.1f)
+        {
+            width = Mathf.Lerp(width, targetWidth, 5f * Time.deltaTime);
+            damageFillRect.SetSizeWithCurrentAnchors(RectTransform.Axis.Horizontal, width);
+            yield return null;
+        }
+
+        damageFillRect.SetSizeWithCurrentAnchors(RectTransform.Axis.Horizontal, targetWidth);
+        healthBarDamageTrailCoroutine = null;
+    }
+
+    private void TriggerHealthBarHitEffects()
+    {
+        if (healthBarRoot != null)
+        {
+            if (healthBarShakeCoroutine != null)
+                StopCoroutine(healthBarShakeCoroutine);
+
+            healthBarShakeCoroutine = StartCoroutine(ShakeHealthBar());
+        }
+
         if (healthBarFill != null)
         {
-            // Fill Amount tính theo tỷ lệ từ 0 đến 1
-            healthBarFill.fillAmount = (float)currentHealth / maxHealth;
+            if (healthBarFlashCoroutine != null)
+                StopCoroutine(healthBarFlashCoroutine);
+
+            healthBarFlashCoroutine = StartCoroutine(FlashHealthBar());
         }
+    }
+
+    private System.Collections.IEnumerator ShakeHealthBar()
+    {
+        const float duration = 0.2f;
+        const float magnitude = 12f;
+        float elapsed = 0f;
+
+        while (elapsed < duration)
+        {
+            float strength = 1f - elapsed / duration;
+            healthBarRoot.anchoredPosition = healthBarRootPosition
+                + Random.insideUnitCircle * magnitude * strength;
+            elapsed += Time.deltaTime;
+            yield return null;
+        }
+
+        healthBarRoot.anchoredPosition = healthBarRootPosition;
+        healthBarShakeCoroutine = null;
+    }
+
+    private System.Collections.IEnumerator FlashHealthBar()
+    {
+        healthBarFill.color = Color.white;
+        yield return new WaitForSeconds(0.08f);
+        healthBarFill.color = healthBarFillColor;
+        healthBarFlashCoroutine = null;
     }
 
     void CheckGroundStatus()
