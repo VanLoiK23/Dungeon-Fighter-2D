@@ -742,12 +742,12 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 865
-        y: 179
-        width: 1296
-        height: 143
+        y: 178
+        width: 622
+        height: 144
       alignment: 9
       pivot: {x: 0.007665325, y: 0.08406511}
-      border: {x: 0, y: 0, z: 0, w: 0}
+      border: {x: 0, y: 0, z: 1, w: 0}
       customData: 
       outline: []
       physicsShape: []
@@ -764,9 +764,9 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 50
-        y: 26
-        width: 1290
-        height: 143
+        y: 25
+        width: 1040
+        height: 144
       alignment: 9
       pivot: {x: 0.04216767, y: 0.101932846}
       border: {x: 0, y: 0, z: 0, w: 0}

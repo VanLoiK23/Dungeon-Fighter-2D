@@ -118,12 +118,12 @@ TextureImporter:
       name: Skill 3 _ Hane_0
       rect:
         serializedVersion: 2
-        x: 0
-        y: 431
-        width: 1536
+        x: 726
+        y: 631
+        width: 824
         height: 195
       alignment: 9
-      pivot: {x: 0.029440718, y: 0.15715927}
+      pivot: {x: 0.8418511, y: 0.30396885}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -140,8 +140,8 @@ TextureImporter:
       name: Skill 3 _ Hane_1
       rect:
         serializedVersion: 2
-        x: 2
-        y: 835
+        x: 0
+        y: 1473
         width: 180
         height: 180
       alignment: 9
@@ -163,11 +163,11 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 0
-        y: 637
-        width: 1536
-        height: 195
+        y: 1296
+        width: 930
+        height: 135
       alignment: 9
-      pivot: {x: 0.025334617, y: 0.24772105}
+      pivot: {x: 0.57062525, y: 0.2285753}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -184,12 +184,12 @@ TextureImporter:
       name: Skill 3 _ Hane_3
       rect:
         serializedVersion: 2
-        x: 27
-        y: 194
-        width: 1501
-        height: 243
+        x: 0
+        y: 845
+        width: 1187
+        height: 192
       alignment: 9
-      pivot: {x: 0.5109248, y: 0.26640815}
+      pivot: {x: 0.50231147, y: 0.20250797}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -250,13 +250,13 @@ TextureImporter:
       name: Skill 3 _ Hane_6
       rect:
         serializedVersion: 2
-        x: 176
-        y: 830
-        width: 180
+        x: 180
+        y: 1470
+        width: 175
         height: 180
       alignment: 9
       pivot: {x: 0.55606186, y: 0.044496324}
-      border: {x: 0, y: 0, z: 0, w: 0}
+      border: {x: 13, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
@@ -272,13 +272,13 @@ TextureImporter:
       name: Skill 3 _ Hane_7
       rect:
         serializedVersion: 2
-        x: 356
-        y: 834
+        x: 345
+        y: 1473
         width: 164
         height: 180
       alignment: 9
       pivot: {x: 0.55606186, y: 0.044496324}
-      border: {x: 0, y: 0, z: 0, w: 0}
+      border: {x: 11, y: 0, z: 11, w: 0}
       customData: 
       outline: []
       physicsShape: []
@@ -294,8 +294,8 @@ TextureImporter:
       name: Skill 3 _ Hane_8
       rect:
         serializedVersion: 2
-        x: 504
-        y: 834
+        x: 507
+        y: 1475
         width: 153
         height: 180
       alignment: 9
@@ -316,12 +316,12 @@ TextureImporter:
       name: Skill 3 _ Hane_9
       rect:
         serializedVersion: 2
-        x: 637
-        y: 834
-        width: 153
-        height: 180
+        x: 0
+        y: 1073
+        width: 715
+        height: 195
       alignment: 9
-      pivot: {x: 0.55606186, y: 0.044496324}
+      pivot: {x: 0.010514657, y: 0.15715927}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -335,77 +335,11 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Skill 3 _ Hane_10
-      rect:
-        serializedVersion: 2
-        x: 792
-        y: 834
-        width: 153
-        height: 180
-      alignment: 9
-      pivot: {x: 0.55606186, y: 0.044496324}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: 0
-      bones: []
-      spriteID: 9e1c6050b7380f04e8dc548eecec0273
-      internalID: -212455114
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Skill 3 _ Hane_11
-      rect:
-        serializedVersion: 2
-        x: 950
-        y: 837
-        width: 153
-        height: 180
-      alignment: 9
-      pivot: {x: 0.55606186, y: 0.044496324}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: 0
-      bones: []
-      spriteID: 6ae7e1d6a61e31f4185fbc35c1478edd
-      internalID: 1672425901
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Skill 3 _ Hane_12
-      rect:
-        serializedVersion: 2
-        x: 1100
-        y: 837
-        width: 153
-        height: 180
-      alignment: 9
-      pivot: {x: 0.55606186, y: 0.044496324}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: 0
-      bones: []
-      spriteID: ee0f256cffadf9344be4c87746de108c
-      internalID: -1267046519
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
       name: Skill 3 _ Hane_13
       rect:
         serializedVersion: 2
-        x: 1254
-        y: 837
+        x: 660
+        y: 1471
         width: 245
         height: 180
       alignment: 9
