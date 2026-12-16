@@ -6,7 +6,7 @@ public class EnemyAIMap2 : MonoBehaviour
 {
     [Header("Stats")]
     public int maxHealth = 100;
-    public int attackDamage = 15;
+    public int attackDamage = 10;
 
     [Header("Movement")]
     public float moveSpeed = 2f;
@@ -15,7 +15,7 @@ public class EnemyAIMap2 : MonoBehaviour
     [Header("AI Ranges")]
     public float detectionRange = 6f;
     public float attackRange = 1.5f;
-    public float attackCooldown = 1.5f;
+    public float attackCooldown = 2.5f;
     [Min(0.1f)] public float attackRecoveryDuration = 2.1f;
 
     [Header("Patrol Points")]

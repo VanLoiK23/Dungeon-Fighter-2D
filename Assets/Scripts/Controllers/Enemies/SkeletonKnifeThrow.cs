@@ -5,8 +5,8 @@ public class SkeletonKnifeThrow : MonoBehaviour
 {
     [Header("Detection and Attack")]
     [SerializeField, Min(0.1f)] private float attackRange = 8f;
-    [SerializeField, Min(0f)] private float attackCooldown = 2f;
-    [SerializeField, Min(0)] private int damage = 10;
+    [SerializeField, Min(0f)] private float attackCooldown = 2.5f;
+    [SerializeField, Min(0)] private int damage = 8;
     [SerializeField, Min(0.1f)] private float projectileSpeed = 8f;
     [SerializeField] private bool spriteFacesLeftByDefault = true;
 
