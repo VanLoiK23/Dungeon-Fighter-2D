@@ -7,7 +7,7 @@ public class EnemyAI : MonoBehaviour
     [Header("Stats")]
     public int maxHealth = 50;
     private int currentHealth;
-    public int attackDamage = 15;
+    public int attackDamage = 10;
 
     [Header("Movement")]
     public float moveSpeed = 2f;
@@ -16,7 +16,7 @@ public class EnemyAI : MonoBehaviour
     [Header("AI Ranges")]
     public float detectionRange = 6f; // Tầm nhìn thấy Player
     public float attackRange = 1.5f;  // Tầm vung tay đánh Player
-    public float attackCooldown = 1.5f;
+    public float attackCooldown = 2.5f;
     private float lastAttackTime;
 
     [Header("Patrol Points")]

@@ -382,12 +382,12 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::EnemyAI
   maxHealth: 100
-  attackDamage: 5
+  attackDamage: 10
   moveSpeed: 2
   chaseSpeed: 4
   detectionRange: 7
   attackRange: 5
-  attackCooldown: 5
+  attackCooldown: 3
   pointA: {fileID: 0}
   pointB: {fileID: 0}
   healthCanvas: {fileID: 1317886575365327567}

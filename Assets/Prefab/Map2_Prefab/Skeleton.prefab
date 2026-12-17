@@ -133,8 +133,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SkeletonKnifeThrow
   attackRange: 8
-  attackCooldown: 2
-  damage: 10
+  attackCooldown: 2.5
+  damage: 8
   projectileSpeed: 8
   spriteFacesLeftByDefault: 1
   throwPoint: {fileID: 1620258438078006032}
@@ -180,12 +180,12 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::EnemyAI
   maxHealth: 50
-  attackDamage: 15
+  attackDamage: 10
   moveSpeed: 2
   chaseSpeed: 4
   detectionRange: 6
   attackRange: 1.5
-  attackCooldown: 1.5
+  attackCooldown: 2.5
   pointA: {fileID: 0}
   pointB: {fileID: 0}
   healthCanvas: {fileID: 5772852062000450806}

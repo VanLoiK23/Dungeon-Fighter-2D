@@ -91,10 +91,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f50a31d09691203459e7978837ee495e, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::HitboxDamage
-  damage: 5
+  damage: 6
   enemyLayer:
     serializedVersion: 2
-    m_Bits: 0
+    m_Bits: 128
   canDamage: 0
 --- !u!1 &1604257069722679262
 GameObject:
@@ -187,7 +187,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f50a31d09691203459e7978837ee495e, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::HitboxDamage
-  damage: 5
+  damage: 9
   enemyLayer:
     serializedVersion: 2
     m_Bits: 128
@@ -283,7 +283,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f50a31d09691203459e7978837ee495e, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::HitboxDamage
-  damage: 20
+  damage: 18
   enemyLayer:
     serializedVersion: 2
     m_Bits: 128
@@ -410,10 +410,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f50a31d09691203459e7978837ee495e, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::HitboxDamage
-  damage: 10
+  damage: 14
   enemyLayer:
     serializedVersion: 2
-    m_Bits: 0
+    m_Bits: 128
   canDamage: 0
 --- !u!1 &6981083645973441756
 GameObject:
@@ -722,7 +722,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f50a31d09691203459e7978837ee495e, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::HitboxDamage
-  damage: 15
+  damage: 24
   enemyLayer:
     serializedVersion: 2
     m_Bits: 128
