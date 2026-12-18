@@ -21,6 +21,17 @@ public class HitboxDamage : MonoBehaviour
         if (!canDamage)
             return;
 
+        if (GameSelectionData.IsVersusMode)
+        {
+            PlayerController otherPlayer = collision.GetComponentInParent<PlayerController>();
+            if (otherPlayer != null && otherPlayer.gameObject != transform.parent.gameObject)
+            {
+                otherPlayer.TakeDamage(damage, transform.parent.gameObject);
+                canDamage = false;
+                return;
+            }
+        }
+
         if (((1 << collision.gameObject.layer) & enemyLayer) != 0)
         {
             EnemyAIMap2 map2Enemy = collision.GetComponentInParent<EnemyAIMap2>();

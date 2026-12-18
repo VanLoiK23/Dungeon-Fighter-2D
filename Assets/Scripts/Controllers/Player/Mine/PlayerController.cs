@@ -90,7 +90,18 @@ public class PlayerController : MonoBehaviour
 
     void Awake()
     {
-        instance = this;
+        if (instance == null || isPlayer1)
+        {
+            instance = this;
+        }
+    }
+
+    void OnDestroy()
+    {
+        if (instance == this)
+        {
+            instance = null;
+        }
     }
 
     void Start()
