@@ -445,8 +445,8 @@ Transform:
   m_GameObject: {fileID: 6981083645973441756}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 5.8, y: -4.05, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_LocalPosition: {x: 5.8, y: -4.0579, z: 0}
+  m_LocalScale: {x: 1, y: 0.8939802, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 1769838531997285662}
@@ -588,7 +588,14 @@ MonoBehaviour:
   runSpeed: 5
   dashSpeed: 8
   jumpForce: 6.2
+  skillLungeSpeed: 8
+  skillLungeDuration: 0.25
+  skillTeleportDistance: 5
+  skillTeleportSpeed: 20
+  skill3TeleportDistance: 5
+  skill3TeleportSpeed: 20
   maxJumps: 2
+  jumpBufferTime: 0.15
   groundCheck: {fileID: 1769838531997285662}
   groundLayer:
     serializedVersion: 2
