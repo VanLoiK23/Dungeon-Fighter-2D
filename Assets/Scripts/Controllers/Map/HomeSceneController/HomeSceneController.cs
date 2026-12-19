@@ -1,4 +1,5 @@
 using UnityEngine;
+using UnityEngine.SceneManagement;
 using TMPro;
 
 public class HomeSceneController : MonoBehaviour
@@ -8,12 +9,14 @@ public class HomeSceneController : MonoBehaviour
     [SerializeField] private GameObject saveMenuPanel;
     [SerializeField] private GameObject characterSelectionPanel;
     [SerializeField] private TextMeshProUGUI characterSelectionTitle;
+    [SerializeField] private string sampleSceneName = "SampleScene";
 
     private int currentModeIndex;
     private int selectedPlayerCount;
     private int selectedCharacterCount;
     private readonly int[] selectedCharacters = new int[2];
     private bool isVersusSelection;
+    private bool isLoadGame;
 
     private void Start()
     {
@@ -81,11 +84,13 @@ public class HomeSceneController : MonoBehaviour
 
     public void SelectNewGame()
     {
+        isLoadGame = false;
         StartDungeonCharacterSelection();
     }
 
     public void SelectLoadGame()
     {
+        isLoadGame = true;
         StartDungeonCharacterSelection();
     }
 
@@ -155,6 +160,7 @@ public class HomeSceneController : MonoBehaviour
     private void StartVersusCharacterSelection()
     {
         isVersusSelection = true;
+        isLoadGame = false;
         selectedPlayerCount = 2;
         StartCharacterSelection();
     }
@@ -168,6 +174,7 @@ public class HomeSceneController : MonoBehaviour
         }
 
         selectedCharacterCount = 0;
+        System.Array.Clear(selectedCharacters, 0, selectedCharacters.Length);
         HideSubPanels();
         characterSelectionPanel.SetActive(true);
         characterSelectionPanel.transform.SetAsLastSibling();
@@ -176,6 +183,11 @@ public class HomeSceneController : MonoBehaviour
 
     private void SelectCharacter(int characterIndex)
     {
+        if (selectedPlayerCount <= 0)
+        {
+            selectedPlayerCount = 1;
+        }
+
         selectedCharacters[selectedCharacterCount] = characterIndex;
         selectedCharacterCount++;
         Debug.Log($"Player {selectedCharacterCount} selected character {characterIndex}.", this);
@@ -188,23 +200,52 @@ public class HomeSceneController : MonoBehaviour
 
         characterSelectionPanel.SetActive(false);
 
+        int player1Character = selectedCharacters[0];
+        int player2Character = selectedPlayerCount > 1 ? selectedCharacters[1] : 0;
+        GameSelectionData.SetSelection(
+            selectedPlayerCount,
+            isVersusSelection,
+            isLoadGame,
+            player1Character,
+            player2Character);
+
         if (isVersusSelection)
         {
             Debug.Log(
-                $"Entering Versus mode with P1 character {selectedCharacters[0]} and P2 character {selectedCharacters[1]}.",
+                $"Entering Versus mode with P1 character {player1Character} and P2 character {player2Character}.",
+                this);
+        }
+        else if (selectedPlayerCount == 1)
+        {
+            Debug.Log($"Starting dungeon game with character {player1Character}.", this);
+        }
+        else
+        {
+            Debug.Log(
+                $"Starting dungeon game with P1 character {player1Character} and P2 character {player2Character}.",
+                this);
+        }
+
+        LoadSampleScene();
+    }
+
+    private void LoadSampleScene()
+    {
+        if (string.IsNullOrWhiteSpace(sampleSceneName))
+        {
+            Debug.LogError("Sample scene name is not configured on HomeSceneController.", this);
+            return;
+        }
+
+        if (!Application.CanStreamedLevelBeLoaded(sampleSceneName))
+        {
+            Debug.LogError(
+                $"Scene '{sampleSceneName}' cannot be loaded. Add it to File > Build Settings > Scenes In Build.",
                 this);
             return;
         }
 
-        if (selectedPlayerCount == 1)
-        {
-            Debug.Log($"Starting dungeon game with character {selectedCharacters[0]}.", this);
-            return;
-        }
-
-        Debug.Log(
-            $"Starting dungeon game with P1 character {selectedCharacters[0]} and P2 character {selectedCharacters[1]}.",
-            this);
+        SceneManager.LoadScene(sampleSceneName);
     }
 
     private void UpdateCharacterSelectionTitle()

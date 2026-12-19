@@ -169311,7 +169311,7 @@ MonoBehaviour:
   m_StreamingVersion: 20241001
   m_LegacyPriority: 0
   Target:
-    TrackingTarget: {fileID: 390609973}
+    TrackingTarget: {fileID: 0}
     LookAtTarget: {fileID: 0}
     CustomLookAtTarget: 0
   Lens:
@@ -169343,7 +169343,7 @@ Transform:
   m_GameObject: {fileID: 278858926}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -8.58, y: -3.95, z: -10}
+  m_LocalPosition: {x: -5.03, y: -3.9, z: -10}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -170750,11 +170750,6 @@ Transform:
   - {fileID: 1330360917}
   m_Father: {fileID: 1642738662}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!4 &390609973 stripped
-Transform:
-  m_CorrespondingSourceObject: {fileID: 8406529514940972703, guid: 47fc1a9960ddceb48b2d431e9aedd81e, type: 3}
-  m_PrefabInstance: {fileID: 4642119617941599403}
-  m_PrefabAsset: {fileID: 0}
 --- !u!1 &391322084
 GameObject:
   m_ObjectHideFlags: 0
@@ -188233,7 +188228,7 @@ Transform:
   m_GameObject: {fileID: 553254150}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -8.58, y: -3.95, z: -10}
+  m_LocalPosition: {x: -5.03, y: -3.9, z: -10}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -192516,6 +192511,11 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 3.375, y: 2.8125}
   m_EdgeRadius: 0
+--- !u!4 &1111573034 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 8406529514940972703, guid: 47fc1a9960ddceb48b2d431e9aedd81e, type: 3}
+  m_PrefabInstance: {fileID: 4642119617941599403}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &1125092401
 GameObject:
   m_ObjectHideFlags: 0
@@ -192732,6 +192732,60 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 5154168600078195503, guid: b6f756a79a96efc49a1ba8a26c4f4ac4, type: 3}
   m_PrefabInstance: {fileID: 129958970}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &1151454431
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1151454433}
+  - component: {fileID: 1151454432}
+  m_Layer: 0
+  m_Name: PlayerSpawner
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &1151454432
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1151454431}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c7e3b9204f5a481db26e09a13d8c45e2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SampleScenePlayerSpawner
+  hanePrefab: {fileID: 3021091583100255779, guid: 47fc1a9960ddceb48b2d431e9aedd81e, type: 3}
+  minePrefab: {fileID: 6981083645973441756, guid: be115b24880c0e449866fda447d7a865, type: 3}
+  characterThreePrefab: {fileID: 0}
+  spawnPoint: {fileID: 1111573034}
+  player2SpawnOffset: {x: 1.5, y: 0, z: 0}
+  defaultCharacterIndex: 2
+  cinemachineCamera: {fileID: 278858927}
+  player1HealthBarFill: {fileID: 1949013741}
+  player2HealthBarFill: {fileID: 0}
+  existingScenePlayer: {fileID: 0}
+--- !u!4 &1151454433
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1151454431}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1178006034
 GameObject:
   m_ObjectHideFlags: 0
@@ -199668,6 +199722,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Player
       objectReference: {fileID: 0}
+    - target: {fileID: 3021091583100255779, guid: 47fc1a9960ddceb48b2d431e9aedd81e, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 3388350370355338135, guid: 47fc1a9960ddceb48b2d431e9aedd81e, type: 3}
       propertyPath: healthBarFill
       value: 
@@ -199892,5 +199950,6 @@ SceneRoots:
   - {fileID: 4642119617941599403}
   - {fileID: 509093976}
   - {fileID: 878470710}
-  - {fileID: 282161900}
   - {fileID: 141467931}
+  - {fileID: 1151454433}
+  - {fileID: 282161900}

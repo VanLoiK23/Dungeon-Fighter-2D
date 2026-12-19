@@ -25,6 +25,7 @@ public class EnemyAI : MonoBehaviour
     private Transform currentTarget;
 
     private Transform player;
+    private PlayerController playerController;
     private Rigidbody2D rb;
     private Animator anim;
     private bool isDead = false;
@@ -41,8 +42,7 @@ public class EnemyAI : MonoBehaviour
         anim = GetComponent<Animator>();
 
         // Tự động tìm Player qua Tag
-        GameObject playerObj = GameObject.FindGameObjectWithTag("Player");
-        if (playerObj != null) player = playerObj.transform;
+        FindNearestPlayer();
 
         currentTarget = pointB;
 
@@ -54,7 +54,14 @@ public class EnemyAI : MonoBehaviour
 
     void Update()
     {
-        if (isDead || player == null) return;
+        if (isDead) return;
+
+        FindNearestPlayer();
+        if (player == null)
+        {
+            Patrol();
+            return;
+        }
 
         float distanceToPlayer = Vector2.Distance(transform.position, player.position);
 
@@ -138,16 +145,53 @@ public class EnemyAI : MonoBehaviour
         }
     }
 
+    void FindNearestPlayer()
+    {
+        GameObject[] playerObjects = GameObject.FindGameObjectsWithTag("Player");
+        float closestDistanceSqr = float.MaxValue;
+        Transform closestTransform = null;
+        PlayerController closestController = null;
+
+        for (int i = 0; i < playerObjects.Length; i++)
+        {
+            GameObject candidate = playerObjects[i];
+            if (candidate == null || !candidate.activeInHierarchy) continue;
+
+            float distSqr = (candidate.transform.position - transform.position).sqrMagnitude;
+            if (distSqr < closestDistanceSqr)
+            {
+                closestDistanceSqr = distSqr;
+                closestTransform = candidate.transform;
+                closestController = candidate.GetComponent<PlayerController>();
+            }
+        }
+
+        player = closestTransform;
+        playerController = closestController;
+    }
+
     void DealDamageToPlayer()
     {
-        if (isDead) return;
+        if (isDead || player == null)
+        {
+            isAttacking = false;
+            return;
+        }
 
         // Kiểm tra lại xem lúc vung dao xuống, Player có né chạy đi chỗ khác chưa
         float distance = Vector2.Distance(transform.position, player.position);
         if (distance <= attackRange)
         {
             // Gọi hàm TakeDamage của PlayerController mà bạn đã cấu hình từ trước
-            PlayerController.instance.TakeDamage(attackDamage, gameObject);
+            PlayerController targetController = playerController != null
+                ? playerController
+                : player.GetComponent<PlayerController>();
+            if (targetController == null) targetController = PlayerController.instance;
+
+            if (targetController != null)
+            {
+                targetController.TakeDamage(attackDamage, gameObject);
+            }
         }
 
         isAttacking = false;
