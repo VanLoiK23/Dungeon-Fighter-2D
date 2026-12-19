@@ -192762,7 +192762,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SampleScenePlayerSpawner
   hanePrefab: {fileID: 3021091583100255779, guid: 47fc1a9960ddceb48b2d431e9aedd81e, type: 3}
-  minePrefab: {fileID: 6981083645973441756, guid: be115b24880c0e449866fda447d7a865, type: 3}
+  minePrefab: {fileID: 8725174843431470163, guid: 50d739924dcf82648af77f2388a4ed1b, type: 3}
   characterThreePrefab: {fileID: 0}
   spawnPoint: {fileID: 1111573034}
   player2SpawnOffset: {x: 1.5, y: 0, z: 0}
