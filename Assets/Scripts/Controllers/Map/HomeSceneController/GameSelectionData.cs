@@ -1,0 +1,46 @@
+/// <summary>
+/// Persists the player's mode, player count, save action, and chosen characters across scenes.
+/// </summary>
+public static class GameSelectionData
+{
+    public const int HaneCharacterIndex = 1;
+    public const int MineCharacterIndex = 2;
+    public const int ThirdCharacterIndex = 3;
+
+    public static bool HasSelection { get; private set; }
+    public static int PlayerCount { get; private set; } = 1;
+    public static bool IsVersusMode { get; private set; }
+    public static bool IsLoadGame { get; private set; }
+    public static int Player1CharacterIndex { get; private set; } = HaneCharacterIndex;
+    public static int Player2CharacterIndex { get; private set; } = MineCharacterIndex;
+
+    public static void SetSelection(
+        int playerCount,
+        bool isVersusMode,
+        bool isLoadGame,
+        int player1CharacterIndex,
+        int player2CharacterIndex)
+    {
+        HasSelection = true;
+        PlayerCount = playerCount >= 2 ? 2 : 1;
+        IsVersusMode = isVersusMode;
+        IsLoadGame = isLoadGame;
+        Player1CharacterIndex = player1CharacterIndex > 0 ? player1CharacterIndex : HaneCharacterIndex;
+        Player2CharacterIndex = player2CharacterIndex > 0 ? player2CharacterIndex : MineCharacterIndex;
+    }
+
+    public static int GetCharacterIndex(int playerSlot)
+    {
+        return playerSlot == 2 ? Player2CharacterIndex : Player1CharacterIndex;
+    }
+
+    public static void Reset()
+    {
+        HasSelection = false;
+        PlayerCount = 1;
+        IsVersusMode = false;
+        IsLoadGame = false;
+        Player1CharacterIndex = HaneCharacterIndex;
+        Player2CharacterIndex = MineCharacterIndex;
+    }
+}

@@ -1,0 +1,441 @@
+fileFormatVersion: 2
+guid: 7c807948df0ca6a4680a6d5f15598c2b
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 6757513403824878214
+    second: combo3 (1)_0
+  - first:
+      213: -833789583930661619
+    second: combo3 (1)_1
+  - first:
+      213: 4388587183400660183
+    second: combo3 (1)_2
+  - first:
+      213: -941482173718766151
+    second: combo3 (1)_3
+  - first:
+      213: -131342300612682709
+    second: combo3 (1)_4
+  - first:
+      213: -6514390174787547058
+    second: combo3 (1)_5
+  - first:
+      213: -8853374000926507248
+    second: combo3 (1)_6
+  - first:
+      213: 986531800319232642
+    second: combo3 (1)_7
+  - first:
+      213: -2963969546190799261
+    second: combo3 (1)_8
+  - first:
+      213: 8496717804364407739
+    second: combo3 (1)_9
+  - first:
+      213: 1293785355511471866
+    second: combo3 (1)_10
+  - first:
+      213: -6060906333497934786
+    second: combo3 (1)_11
+  - first:
+      213: 8962811522864270521
+    second: combo3 (1)_12
+  - first:
+      213: -5055686888949811899
+    second: combo3 (1)_13
+  - first:
+      213: 7621459215455367868
+    second: combo3 (1)_14
+  - first:
+      213: -7785198987299967085
+    second: combo3 (1)_15
+  - first:
+      213: -970414806797055549
+    second: combo3 (1)_16
+  - first:
+      213: -8924697166913957767
+    second: combo3 (1)_17
+  - first:
+      213: 5689605008503388987
+    second: combo3 (1)_18
+  - first:
+      213: 8678318519378268191
+    second: combo3 (1)_19
+  - first:
+      213: -10566515877115950
+    second: combo3 (1)_20
+  - first:
+      213: 4958142010508899295
+    second: combo3 (1)_21
+  - first:
+      213: -8532738898663996197
+    second: combo3 (1)_22
+  - first:
+      213: -2665183431789767155
+    second: combo3 (1)_23
+  - first:
+      213: 214364834502154100
+    second: combo3 (1)_24
+  - first:
+      213: -8191925262607552779
+    second: combo3 (1)_25
+  - first:
+      213: 3449788401810766074
+    second: combo3 (1)_26
+  - first:
+      213: 8981485408857827699
+    second: combo3 (1)_27
+  - first:
+      213: -4646804516003455219
+    second: combo3 (1)_28
+  - first:
+      213: -4996024879454692928
+    second: combo3 (1)_29
+  - first:
+      213: -5942927836799737986
+    second: combo3 (1)_30
+  - first:
+      213: 4292706160337056820
+    second: combo3 (1)_31
+  - first:
+      213: 2018021646055772792
+    second: combo3 (1)_32
+  - first:
+      213: -7357213634579646489
+    second: combo3 (1)_33
+  - first:
+      213: -2660198456225989768
+    second: combo3 (1)_34
+  - first:
+      213: -646638794861622428
+    second: combo3 (1)_35
+  - first:
+      213: -787757230792944238
+    second: combo3 (1)_36
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: combo3 (1)_0
+      rect:
+        serializedVersion: 2
+        x: 277
+        y: 439
+        width: 229
+        height: 193
+      alignment: 9
+      pivot: {x: 0.58133346, y: 0.046431627}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6823cef43a287cd50800000000000000
+      internalID: 6757513403824878214
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: combo3 (1)_1
+      rect:
+        serializedVersion: 2
+        x: 538
+        y: 436
+        width: 256
+        height: 204
+      alignment: 9
+      pivot: {x: 0.4090569, y: 0.05719398}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0564608ac8cd64f0800000000000000
+      internalID: -833789583930661619
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: combo3 (1)_2
+      rect:
+        serializedVersion: 2
+        x: 816
+        y: 439
+        width: 253
+        height: 238
+      alignment: 9
+      pivot: {x: 0.37485066, y: 0.053932767}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7dcad64aac467ec30800000000000000
+      internalID: 4388587183400660183
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: combo3 (1)_3
+      rect:
+        serializedVersion: 2
+        x: 1082
+        y: 438
+        width: 261
+        height: 244
+      alignment: 9
+      pivot: {x: 0.36441448, y: 0.049635217}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9bd512183fe2fe2f0800000000000000
+      internalID: -941482173718766151
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: combo3 (1)_4
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 54
+        width: 269
+        height: 262
+      alignment: 9
+      pivot: {x: 0.3269025, y: 0.06991248}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2c9ffb9fd06d2ef0800000000000000
+      internalID: -131342300612682709
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: combo3 (1)_5
+      rect:
+        serializedVersion: 2
+        x: 279
+        y: 46
+        width: 261
+        height: 270
+      alignment: 9
+      pivot: {x: 0.30375677, y: 0.09990161}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e405e7796ac3895a0800000000000000
+      internalID: -6514390174787547058
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: combo3 (1)_6
+      rect:
+        serializedVersion: 2
+        x: 547
+        y: 51
+        width: 256
+        height: 267
+      alignment: 9
+      pivot: {x: 0.40905666, y: 0.074478835}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01fb81bd04f722580800000000000000
+      internalID: -8853374000926507248
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: combo3 (1)_7
+      rect:
+        serializedVersion: 2
+        x: 825
+        y: 49
+        width: 232
+        height: 207
+      alignment: 9
+      pivot: {x: 0.4839446, y: 0.12209626}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28a87ad027dd0bd00800000000000000
+      internalID: 986531800319232642
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 3982b72edba27c544afb630df1563976
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      combo3 (1)_0: 6757513403824878214
+      combo3 (1)_1: -833789583930661619
+      combo3 (1)_10: 1293785355511471866
+      combo3 (1)_11: -6060906333497934786
+      combo3 (1)_12: 8962811522864270521
+      combo3 (1)_13: -5055686888949811899
+      combo3 (1)_14: 7621459215455367868
+      combo3 (1)_15: -7785198987299967085
+      combo3 (1)_16: -970414806797055549
+      combo3 (1)_17: -8924697166913957767
+      combo3 (1)_18: 5689605008503388987
+      combo3 (1)_19: 8678318519378268191
+      combo3 (1)_2: 4388587183400660183
+      combo3 (1)_20: -10566515877115950
+      combo3 (1)_21: 4958142010508899295
+      combo3 (1)_22: -8532738898663996197
+      combo3 (1)_23: -2665183431789767155
+      combo3 (1)_24: 214364834502154100
+      combo3 (1)_25: -8191925262607552779
+      combo3 (1)_26: 3449788401810766074
+      combo3 (1)_27: 8981485408857827699
+      combo3 (1)_28: -4646804516003455219
+      combo3 (1)_29: -4996024879454692928
+      combo3 (1)_3: -941482173718766151
+      combo3 (1)_30: -5942927836799737986
+      combo3 (1)_31: 4292706160337056820
+      combo3 (1)_32: 2018021646055772792
+      combo3 (1)_33: -7357213634579646489
+      combo3 (1)_34: -2660198456225989768
+      combo3 (1)_35: -646638794861622428
+      combo3 (1)_36: -787757230792944238
+      combo3 (1)_4: -131342300612682709
+      combo3 (1)_5: -6514390174787547058
+      combo3 (1)_6: -8853374000926507248
+      combo3 (1)_7: 986531800319232642
+      combo3 (1)_8: -2963969546190799261
+      combo3 (1)_9: 8496717804364407739
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

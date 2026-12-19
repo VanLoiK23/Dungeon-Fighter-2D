@@ -1,0 +1,258 @@
+using Unity.Cinemachine;
+using UnityEngine;
+using UnityEngine.UI;
+
+/// <summary>
+/// Spawns the selected character(s) from GameSelectionData when SampleScene loads
+/// and wires camera tracking and health bars.
+/// </summary>
+public class SampleScenePlayerSpawner : MonoBehaviour
+{
+    [Header("Character Prefabs")]
+    [SerializeField] private GameObject hanePrefab;
+    [SerializeField] private GameObject minePrefab;
+    [SerializeField] private GameObject characterThreePrefab;
+
+    [Header("Spawn Settings")]
+    [SerializeField] private Transform spawnPoint;
+    [SerializeField] private Vector3 player2SpawnOffset = new Vector3(1.5f, 0f, 0f);
+    [SerializeField] private int defaultCharacterIndex = GameSelectionData.MineCharacterIndex;
+
+    [Header("Scene References")]
+    [SerializeField] private CinemachineCamera cinemachineCamera;
+    [SerializeField] private Image player1HealthBarFill;
+    [SerializeField] private Image player2HealthBarFill;
+    [SerializeField] private GameObject existingScenePlayer;
+
+    private void Awake()
+    {
+        ResolveSceneReferences();
+        DisablePlaceholderPlayer();
+
+        int playerCount = GameSelectionData.HasSelection ? GameSelectionData.PlayerCount : 1;
+        int player1CharacterIndex = GameSelectionData.HasSelection
+            ? GameSelectionData.Player1CharacterIndex
+            : defaultCharacterIndex;
+        int player2CharacterIndex = GameSelectionData.HasSelection
+            ? GameSelectionData.Player2CharacterIndex
+            : GameSelectionData.MineCharacterIndex;
+
+        Vector3 baseSpawnPosition = spawnPoint != null
+            ? spawnPoint.position
+            : new Vector3(5.8f, -4.05f, 0f);
+
+        PlayerController player1 = SpawnPlayer(
+            player1CharacterIndex,
+            baseSpawnPosition,
+            true,
+            player1HealthBarFill);
+
+        PlayerController player2 = null;
+        if (playerCount >= 2)
+        {
+            Image p2HealthFill = ResolveOrCreatePlayer2HealthBar();
+            player2 = SpawnPlayer(
+                player2CharacterIndex,
+                baseSpawnPosition + player2SpawnOffset,
+                false,
+                p2HealthFill);
+        }
+
+        if (player1 != null)
+        {
+            PlayerController.instance = player1;
+        }
+
+        ConfigureCameraTracking(player1, player2);
+    }
+
+    private void ResolveSceneReferences()
+    {
+        if (cinemachineCamera == null)
+        {
+            cinemachineCamera = FindFirstObjectByType<CinemachineCamera>();
+        }
+
+        if (player1HealthBarFill == null)
+        {
+            GameObject healthFillObj = GameObject.Find("HealthBarFill");
+            if (healthFillObj != null)
+            {
+                player1HealthBarFill = healthFillObj.GetComponent<Image>();
+            }
+        }
+    }
+
+    private void DisablePlaceholderPlayer()
+    {
+        if (existingScenePlayer != null && existingScenePlayer.activeSelf)
+        {
+            existingScenePlayer.SetActive(false);
+        }
+
+        if (spawnPoint != null &&
+            spawnPoint.gameObject != existingScenePlayer &&
+            spawnPoint.GetComponent<PlayerController>() != null &&
+            spawnPoint.gameObject.activeSelf)
+        {
+            spawnPoint.gameObject.SetActive(false);
+        }
+    }
+
+    private PlayerController SpawnPlayer(
+        int characterIndex,
+        Vector3 position,
+        bool isPlayer1,
+        Image healthBarFill)
+    {
+        GameObject prefab = ResolveCharacterPrefab(characterIndex);
+        if (prefab == null)
+        {
+            Debug.LogError(
+                $"No character prefab assigned for character index {characterIndex}.",
+                this);
+            return null;
+        }
+
+        GameObject playerObj = Instantiate(prefab, position, Quaternion.identity);
+        playerObj.name = isPlayer1 ? $"{prefab.name}_P1" : $"{prefab.name}_P2";
+        playerObj.SetActive(true);
+
+        PlayerController controller = playerObj.GetComponent<PlayerController>();
+        if (controller != null)
+        {
+            controller.isPlayer1 = isPlayer1;
+            controller.healthBarFill = healthBarFill;
+        }
+
+        return controller;
+    }
+
+    private GameObject ResolveCharacterPrefab(int characterIndex)
+    {
+        switch (characterIndex)
+        {
+            case GameSelectionData.HaneCharacterIndex:
+                if (hanePrefab != null) return hanePrefab;
+                break;
+
+            case GameSelectionData.MineCharacterIndex:
+                if (minePrefab != null) return minePrefab;
+                break;
+
+            case GameSelectionData.ThirdCharacterIndex:
+                if (characterThreePrefab != null) return characterThreePrefab;
+                Debug.LogWarning(
+                    "Character 3 prefab is not assigned on SampleScenePlayerSpawner. Falling back to available character.",
+                    this);
+                break;
+
+            default:
+                Debug.LogWarning(
+                    $"Unknown character index {characterIndex}. Falling back to available character.",
+                    this);
+                break;
+        }
+
+        return minePrefab != null ? minePrefab : hanePrefab;
+    }
+
+    private Image ResolveOrCreatePlayer2HealthBar()
+    {
+        if (player2HealthBarFill != null)
+        {
+            return player2HealthBarFill;
+        }
+
+        if (player1HealthBarFill == null)
+        {
+            return null;
+        }
+
+        Transform healthBarContainer = player1HealthBarFill.transform.parent;
+        Transform healthBarRoot = healthBarContainer != null ? healthBarContainer.parent : null;
+        if (healthBarRoot == null || healthBarRoot.parent == null)
+        {
+            return null;
+        }
+
+        GameObject p2RootObj = Instantiate(healthBarRoot.gameObject, healthBarRoot.parent);
+        p2RootObj.name = $"{healthBarRoot.name}_P2";
+
+        if (healthBarRoot is RectTransform p1Rect && p2RootObj.transform is RectTransform p2Rect)
+        {
+            Vector2 pos = p1Rect.anchoredPosition;
+            pos.x = pos.x < 0f ? -pos.x : pos.x + p1Rect.sizeDelta.x + 20f;
+            p2Rect.anchoredPosition = pos;
+        }
+
+        Transform p2FillTransform = p2RootObj.transform.Find("HealthBarBG/HealthBarFill");
+        player2HealthBarFill = p2FillTransform != null ? p2FillTransform.GetComponent<Image>() : null;
+        return player2HealthBarFill;
+    }
+
+    private void ConfigureCameraTracking(PlayerController player1, PlayerController player2)
+    {
+        if (cinemachineCamera == null)
+        {
+            return;
+        }
+
+        if (player1 != null && player2 == null)
+        {
+            cinemachineCamera.Target.TrackingTarget = player1.transform;
+            return;
+        }
+
+        if (player1 == null && player2 != null)
+        {
+            cinemachineCamera.Target.TrackingTarget = player2.transform;
+            return;
+        }
+
+        if (player1 != null && player2 != null)
+        {
+            GameObject targetObj = new GameObject("PlayersCameraTarget");
+            TwoPlayerCameraTarget cameraTarget = targetObj.AddComponent<TwoPlayerCameraTarget>();
+            cameraTarget.Initialize(player1.transform, player2.transform);
+            cinemachineCamera.Target.TrackingTarget = targetObj.transform;
+        }
+    }
+
+    private sealed class TwoPlayerCameraTarget : MonoBehaviour
+    {
+        private Transform firstTarget;
+        private Transform secondTarget;
+
+        public void Initialize(Transform first, Transform second)
+        {
+            firstTarget = first;
+            secondTarget = second;
+            UpdatePosition();
+        }
+
+        private void LateUpdate()
+        {
+            UpdatePosition();
+        }
+
+        private void UpdatePosition()
+        {
+            bool hasFirst = firstTarget != null && firstTarget.gameObject.activeInHierarchy;
+            bool hasSecond = secondTarget != null && secondTarget.gameObject.activeInHierarchy;
+
+            if (hasFirst && hasSecond)
+            {
+                transform.position = (firstTarget.position + secondTarget.position) * 0.5f;
+            }
+            else if (hasFirst)
+            {
+                transform.position = firstTarget.position;
+            }
+            else if (hasSecond)
+            {
+                transform.position = secondTarget.position;
+            }
+        }
+    }
+}
