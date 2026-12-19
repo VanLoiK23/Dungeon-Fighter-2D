@@ -95,6 +95,7 @@ MonoBehaviour:
   enemyLayer:
     serializedVersion: 2
     m_Bits: 128
+  attackSourceOverride: 0
   canDamage: 0
 --- !u!1 &1030099984521396682
 GameObject:
@@ -191,6 +192,7 @@ MonoBehaviour:
   enemyLayer:
     serializedVersion: 2
     m_Bits: 128
+  attackSourceOverride: 0
   canDamage: 1
 --- !u!1 &1324011437009436720
 GameObject:
@@ -287,6 +289,7 @@ MonoBehaviour:
   enemyLayer:
     serializedVersion: 2
     m_Bits: 128
+  attackSourceOverride: 0
   canDamage: 1
 --- !u!1 &2850723327195232151
 GameObject:
@@ -414,6 +417,7 @@ MonoBehaviour:
   enemyLayer:
     serializedVersion: 2
     m_Bits: 128
+  attackSourceOverride: 0
   canDamage: 1
 --- !u!1 &5415354546172273210
 GameObject:
@@ -510,6 +514,7 @@ MonoBehaviour:
   enemyLayer:
     serializedVersion: 2
     m_Bits: 128
+  attackSourceOverride: 0
   canDamage: 1
 --- !u!1 &7718202197215580474
 GameObject:
@@ -606,6 +611,7 @@ MonoBehaviour:
   enemyLayer:
     serializedVersion: 2
     m_Bits: 128
+  attackSourceOverride: 0
   canDamage: 0
 --- !u!1 &8725174843431470163
 GameObject:
@@ -773,6 +779,24 @@ MonoBehaviour:
   isPlayer1: 1
   maxHealth: 100
   healthBarFill: {fileID: 0}
+  maxMana: 100
+  startingMana: 100
+  manaBarFill: {fileID: 0}
+  baseBasicAttackManaGain: 6
+  comboBonusPerHit: 0.5
+  maxComboBonusMultiplier: 1
+  comboResetTime: 1.6
+  blockedManaMultiplier: 0.4
+  skill1ManaGain: 0
+  skill2ManaGain: 0
+  skill3ManaGain: 0
+  skill1ManaCost: 20
+  skill2ManaCost: 30
+  skill3ManaCost: 45
+  skill1Cooldown: 2
+  skill2Cooldown: 3.5
+  skill3Cooldown: 5
+  globalSkillCooldown: 1
   trapDamage: 10
   invulnerableTime: 1
   canReceiveInput: 1

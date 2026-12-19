@@ -1,3 +1,6 @@
+using UnityEngine;
+using UnityEngine.SceneManagement;
+
 /// <summary>
 /// Persists the player's mode, player count, save action, and chosen characters across scenes.
 /// </summary>
@@ -6,6 +9,18 @@ public static class GameSelectionData
     public const int HaneCharacterIndex = 1;
     public const int MineCharacterIndex = 2;
     public const int ThirdCharacterIndex = 3;
+    public const string PvpArenaSceneName = "Arena_Map";
+
+    [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.SubsystemRegistration)]
+    private static void ResetOnPlayModeStart()
+    {
+        Reset();
+    }
+
+    public static bool IsPvpSceneActive()
+    {
+        return SceneManager.GetActiveScene().name == PvpArenaSceneName;
+    }
 
     public static bool HasSelection { get; private set; }
     public static int PlayerCount { get; private set; } = 1;
