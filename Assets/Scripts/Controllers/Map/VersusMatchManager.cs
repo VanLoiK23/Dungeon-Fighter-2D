@@ -1,4 +1,6 @@
+using System.Collections;
 using UnityEngine;
+using UnityEngine.SceneManagement;
 
 public sealed class VersusMatchManager : MonoBehaviour
 {
@@ -6,6 +8,9 @@ public sealed class VersusMatchManager : MonoBehaviour
     private PlayerController player2;
     private bool matchEnded;
     private string resultText;
+
+    [SerializeField] private string homeSceneName = "Home Screen";
+    [SerializeField] private float returnDelay = 10f;
 
     public void Initialize(PlayerController firstPlayer, PlayerController secondPlayer)
     {
@@ -29,6 +34,15 @@ public sealed class VersusMatchManager : MonoBehaviour
 
         StopPlayer(winner);
         Debug.Log(resultText, this);
+
+        // Bắt đầu đếm ngược 10s để quay về Home Screen
+        StartCoroutine(ReturnToHomeRoutine());
+    }
+
+    private IEnumerator ReturnToHomeRoutine()
+    {
+        yield return new WaitForSeconds(returnDelay);
+        SceneManager.LoadScene(homeSceneName);
     }
 
     private static void StopPlayer(PlayerController player)
