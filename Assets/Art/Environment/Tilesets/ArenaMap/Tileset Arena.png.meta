@@ -1,0 +1,1643 @@
+fileFormatVersion: 2
+guid: aec7500c1b6c1ea41bd2301964429180
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -565927194944287999
+    second: Tileset Arena_0
+  - first:
+      213: -7612153076671347068
+    second: Tileset Arena_1
+  - first:
+      213: -3057400902485778319
+    second: Tileset Arena_2
+  - first:
+      213: 4205122105637629687
+    second: Tileset Arena_3
+  - first:
+      213: 6293964509601518327
+    second: Tileset Arena_4
+  - first:
+      213: 2133955846876003148
+    second: Tileset Arena_5
+  - first:
+      213: -8475615255557156626
+    second: Tileset Arena_6
+  - first:
+      213: -7984721382905552212
+    second: Tileset Arena_7
+  - first:
+      213: -8897502395800330505
+    second: Tileset Arena_8
+  - first:
+      213: 4973106758286707062
+    second: Tileset Arena_9
+  - first:
+      213: -7130298463314047489
+    second: Tileset Arena_10
+  - first:
+      213: 5752066918077073872
+    second: Tileset Arena_11
+  - first:
+      213: -6873959195499573337
+    second: Tileset Arena_12
+  - first:
+      213: 7730917813654232756
+    second: Tileset Arena_13
+  - first:
+      213: -3247131665931708669
+    second: Tileset Arena_14
+  - first:
+      213: 270421770236430364
+    second: Tileset Arena_15
+  - first:
+      213: -2302789060113033575
+    second: Tileset Arena_16
+  - first:
+      213: 5078687414729714113
+    second: Tileset Arena_17
+  - first:
+      213: -8789205805924914909
+    second: Tileset Arena_18
+  - first:
+      213: 7549367832093920163
+    second: Tileset Arena_19
+  - first:
+      213: 7517086961634853240
+    second: Tileset Arena_20
+  - first:
+      213: 6756068242387208725
+    second: Tileset Arena_21
+  - first:
+      213: -2684349229309471035
+    second: Tileset Arena_22
+  - first:
+      213: 7325220475266251697
+    second: Tileset Arena_23
+  - first:
+      213: -7141800037719919360
+    second: Tileset Arena_24
+  - first:
+      213: -7605334048649007321
+    second: Tileset Arena_25
+  - first:
+      213: -172279196761725520
+    second: Tileset Arena_26
+  - first:
+      213: -4550056911906944228
+    second: Tileset Arena_27
+  - first:
+      213: -713533912002790658
+    second: Tileset Arena_28
+  - first:
+      213: 5160958453405517334
+    second: Tileset Arena_29
+  - first:
+      213: -2180471752388102647
+    second: Tileset Arena_30
+  - first:
+      213: 8004617254996202843
+    second: Tileset Arena_31
+  - first:
+      213: 7313131805402562420
+    second: Tileset Arena_32
+  - first:
+      213: 4648732801904532758
+    second: Tileset Arena_33
+  - first:
+      213: 1724986948714544926
+    second: Tileset Arena_34
+  - first:
+      213: 2366216507991381532
+    second: Tileset Arena_35
+  - first:
+      213: -7661362275117288200
+    second: Tileset Arena_36
+  - first:
+      213: -3274445445870567920
+    second: Tileset Arena_37
+  - first:
+      213: -9002193029341209622
+    second: Tileset Arena_38
+  - first:
+      213: 7027601958260855699
+    second: Tileset Arena_39
+  - first:
+      213: -3379955444432901447
+    second: Tileset Arena_40
+  - first:
+      213: 5439509233879208224
+    second: Tileset Arena_41
+  - first:
+      213: -6387486507979402303
+    second: Tileset Arena_42
+  - first:
+      213: -2861797361117096037
+    second: Tileset Arena_43
+  - first:
+      213: -3198365342650288277
+    second: Tileset Arena_44
+  - first:
+      213: -7704830690779763129
+    second: Tileset Arena_45
+  - first:
+      213: 5204127678580679663
+    second: Tileset Arena_46
+  - first:
+      213: -7968680963160962943
+    second: Tileset Arena_47
+  - first:
+      213: 5512578299086206079
+    second: Tileset Arena_48
+  - first:
+      213: -684433319726949530
+    second: Tileset Arena_49
+  - first:
+      213: 6507039780752710123
+    second: Tileset Arena_50
+  - first:
+      213: 7576106489469583833
+    second: Tileset Arena_51
+  - first:
+      213: 8952134495838150453
+    second: Tileset Arena_52
+  - first:
+      213: -2076588749207710811
+    second: Tileset Arena_53
+  - first:
+      213: 2031840648484759004
+    second: Tileset Arena_54
+  - first:
+      213: 3248627951222234186
+    second: Tileset Arena_55
+  - first:
+      213: 6230972697657506945
+    second: Tileset Arena_56
+  - first:
+      213: -3433033237630999725
+    second: Tileset Arena_57
+  - first:
+      213: -4262524190815619416
+    second: Tileset Arena_58
+  - first:
+      213: 2561079914840068833
+    second: Tileset Arena_59
+  - first:
+      213: 5784645920144315794
+    second: Tileset Arena_60
+  - first:
+      213: -3232931108087228040
+    second: Tileset Arena_61
+  - first:
+      213: -3255564992003265395
+    second: Tileset Arena_62
+  - first:
+      213: 6284519404699957200
+    second: Tileset Arena_63
+  - first:
+      213: 3166370810722942683
+    second: Tileset Arena_64
+  - first:
+      213: 7062692163489933687
+    second: Tileset Arena_65
+  - first:
+      213: -3782135556519126172
+    second: Tileset Arena_66
+  - first:
+      213: 2027661585621123786
+    second: Tileset Arena_67
+  - first:
+      213: 3043219496119328354
+    second: Tileset Arena_68
+  - first:
+      213: 3743559974749074717
+    second: Tileset Arena_69
+  - first:
+      213: -3154491264270974916
+    second: Tileset Arena_70
+  - first:
+      213: -5896668871090606389
+    second: Tileset Arena_71
+  - first:
+      213: 5948886536022315239
+    second: Tileset Arena_72
+  - first:
+      213: -6522799929062847445
+    second: Tileset Arena_73
+  - first:
+      213: 8298942293129206656
+    second: Tileset Arena_74
+  - first:
+      213: -6783647040892497164
+    second: Tileset Arena_75
+  - first:
+      213: 7362678202363213344
+    second: Tileset Arena_76
+  - first:
+      213: 7617942987763181
+    second: Tileset Arena_77
+  - first:
+      213: 6651553633592453852
+    second: Tileset Arena_78
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Tileset Arena_0
+      rect:
+        serializedVersion: 2
+        x: 133
+        y: 37
+        width: 62
+        height: 120
+      alignment: 9
+      pivot: {x: 0.46995938, y: 0.07317117}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10bcc90f63c6528f0800000000000000
+      internalID: -565927194944287999
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset Arena_1
+      rect:
+        serializedVersion: 2
+        x: 210
+        y: 37
+        width: 62
+        height: 120
+      alignment: 9
+      pivot: {x: 0.46995938, y: 0.07317117}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4868b119b133c5690800000000000000
+      internalID: -7612153076671347068
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset Arena_2
+      rect:
+        serializedVersion: 2
+        x: 268
+        y: 37
+        width: 62
+        height: 120
+      alignment: 9
+      pivot: {x: 0.46995938, y: 0.07317117}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1706067f31ee195d0800000000000000
+      internalID: -3057400902485778319
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset Arena_3
+      rect:
+        serializedVersion: 2
+        x: 335
+        y: 40
+        width: 84
+        height: 120
+      alignment: 9
+      pivot: {x: 0.46995938, y: 0.07317117}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7fe6caf76489b5a30800000000000000
+      internalID: 4205122105637629687
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset Arena_8
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 600
+        width: 174
+        height: 89
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7fe522646b8b58480800000000000000
+      internalID: -8897502395800330505
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset Arena_9
+      rect:
+        serializedVersion: 2
+        x: 247
+        y: 601
+        width: 175
+        height: 88
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67906cd7f36040540800000000000000
+      internalID: 4973106758286707062
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset Arena_10
+      rect:
+        serializedVersion: 2
+        x: 460
+        y: 603
+        width: 87
+        height: 89
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ffd07a753571c0d90800000000000000
+      internalID: -7130298463314047489
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset Arena_11
+      rect:
+        serializedVersion: 2
+        x: 572
+        y: 602
+        width: 102
+        height: 83
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d98240e26273df40800000000000000
+      internalID: 5752066918077073872
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset Arena_12
+      rect:
+        serializedVersion: 2
+        x: 711
+        y: 502
+        width: 187
+        height: 188
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7afc7bf088aca90a0800000000000000
+      internalID: -6873959195499573337
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset Arena_13
+      rect:
+        serializedVersion: 2
+        x: 916
+        y: 503
+        width: 192
+        height: 188
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4be99969accb94b60800000000000000
+      internalID: 7730917813654232756
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset Arena_14
+      rect:
+        serializedVersion: 2
+        x: 1112
+        y: 500
+        width: 192
+        height: 188
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 307d73134fedfe2d0800000000000000
+      internalID: -3247131665931708669
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset Arena_15
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 502
+        width: 176
+        height: 86
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c188972da2bb0c300800000000000000
+      internalID: 270421770236430364
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset Arena_16
+      rect:
+        serializedVersion: 2
+        x: 247
+        y: 502
+        width: 175
+        height: 86
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9969e4fec89da00e0800000000000000
+      internalID: -2302789060113033575
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset Arena_17
+      rect:
+        serializedVersion: 2
+        x: 460
+        y: 502
+        width: 89
+        height: 85
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c92630bb4f1b7640800000000000000
+      internalID: 5078687414729714113
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset Arena_18
+      rect:
+        serializedVersion: 2
+        x: 572
+        y: 500
+        width: 102
+        height: 84
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3296b0003e7760680800000000000000
+      internalID: -8789205805924914909
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset Arena_25
+      rect:
+        serializedVersion: 2
+        x: 155
+        y: 459
+        width: 11
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72fa7104afc647690800000000000000
+      internalID: -7605334048649007321
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset Arena_32
+      rect:
+        serializedVersion: 2
+        x: 41
+        y: 340
+        width: 116
+        height: 100
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47f71a061a67d7560800000000000000
+      internalID: 7313131805402562420
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset Arena_33
+      rect:
+        serializedVersion: 2
+        x: 167
+        y: 344
+        width: 95
+        height: 88
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61dd9317add938040800000000000000
+      internalID: 4648732801904532758
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset Arena_34
+      rect:
+        serializedVersion: 2
+        x: 278
+        y: 226
+        width: 50
+        height: 213
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1fb0509d7260f710800000000000000
+      internalID: 1724986948714544926
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset Arena_35
+      rect:
+        serializedVersion: 2
+        x: 377
+        y: 348
+        width: 60
+        height: 95
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c16dd74906d76d020800000000000000
+      internalID: 2366216507991381532
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset Arena_36
+      rect:
+        serializedVersion: 2
+        x: 453
+        y: 368
+        width: 38
+        height: 58
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f43e083a9f5da590800000000000000
+      internalID: -7661362275117288200
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset Arena_37
+      rect:
+        serializedVersion: 2
+        x: 521
+        y: 343
+        width: 101
+        height: 99
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01e3d7a3735de82d0800000000000000
+      internalID: -3274445445870567920
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset Arena_38
+      rect:
+        serializedVersion: 2
+        x: 633
+        y: 344
+        width: 64
+        height: 92
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aeb9e9ea229c11380800000000000000
+      internalID: -9002193029341209622
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset Arena_39
+      rect:
+        serializedVersion: 2
+        x: 720
+        y: 337
+        width: 164
+        height: 106
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3935af84fbe078160800000000000000
+      internalID: 7027601958260855699
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset Arena_40
+      rect:
+        serializedVersion: 2
+        x: 900
+        y: 330
+        width: 24
+        height: 113
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9baede95e6cf711d0800000000000000
+      internalID: -3379955444432901447
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset Arena_41
+      rect:
+        serializedVersion: 2
+        x: 939
+        y: 317
+        width: 17
+        height: 126
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 021d3d514d40d7b40800000000000000
+      internalID: 5439509233879208224
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset Arena_42
+      rect:
+        serializedVersion: 2
+        x: 970
+        y: 299
+        width: 15
+        height: 144
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c399440dd61b57a0800000000000000
+      internalID: -6387486507979402303
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset Arena_43
+      rect:
+        serializedVersion: 2
+        x: 1010
+        y: 220
+        width: 134
+        height: 224
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b971777667ad848d0800000000000000
+      internalID: -2861797361117096037
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset Arena_44
+      rect:
+        serializedVersion: 2
+        x: 1158
+        y: 221
+        width: 146
+        height: 225
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b67b861aaaf1d93d0800000000000000
+      internalID: -3198365342650288277
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset Arena_45
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 224
+        width: 116
+        height: 99
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74e6b850f41f21590800000000000000
+      internalID: -7704830690779763129
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset Arena_46
+      rect:
+        serializedVersion: 2
+        x: 175
+        y: 220
+        width: 77
+        height: 104
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe3649f0d86c83840800000000000000
+      internalID: 5204127678580679663
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset Arena_47
+      rect:
+        serializedVersion: 2
+        x: 377
+        y: 222
+        width: 60
+        height: 90
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1888f5642ee896190800000000000000
+      internalID: -7968680963160962943
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset Arena_48
+      rect:
+        serializedVersion: 2
+        x: 442
+        y: 222
+        width: 62
+        height: 130
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f747f8191cc908c40800000000000000
+      internalID: 5512578299086206079
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset Arena_49
+      rect:
+        serializedVersion: 2
+        x: 517
+        y: 226
+        width: 105
+        height: 109
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66bdb31a5876086f0800000000000000
+      internalID: -684433319726949530
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset Arena_50
+      rect:
+        serializedVersion: 2
+        x: 646
+        y: 227
+        width: 51
+        height: 90
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be9d91f6436ad4a50800000000000000
+      internalID: 6507039780752710123
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset Arena_51
+      rect:
+        serializedVersion: 2
+        x: 720
+        y: 223
+        width: 165
+        height: 106
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d1cd5556bcb32960800000000000000
+      internalID: 7576106489469583833
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset Arena_52
+      rect:
+        serializedVersion: 2
+        x: 903
+        y: 235
+        width: 86
+        height: 55
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53f14fdb4ee5c3c70800000000000000
+      internalID: 8952134495838150453
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset Arena_53
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 37
+        width: 62
+        height: 120
+      alignment: 9
+      pivot: {x: 0.46995938, y: 0.07317117}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a3d6eae8897e23e0800000000000000
+      internalID: -2076588749207710811
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset Arena_62
+      rect:
+        serializedVersion: 2
+        x: 425
+        y: 40
+        width: 85
+        height: 126
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8ca27473e8e1d2d0800000000000000
+      internalID: -3255564992003265395
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset Arena_63
+      rect:
+        serializedVersion: 2
+        x: 525
+        y: 104
+        width: 48
+        height: 62
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d7b03d0a19173750800000000000000
+      internalID: 6284519404699957200
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset Arena_64
+      rect:
+        serializedVersion: 2
+        x: 602
+        y: 105
+        width: 44
+        height: 62
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bde7e48e97531fb20800000000000000
+      internalID: 3166370810722942683
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset Arena_65
+      rect:
+        serializedVersion: 2
+        x: 674
+        y: 117
+        width: 59
+        height: 43
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 779a0ca5a19b30260800000000000000
+      internalID: 7062692163489933687
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset Arena_66
+      rect:
+        serializedVersion: 2
+        x: 729
+        y: 130
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46b9d4dffb7238bc0800000000000000
+      internalID: -3782135556519126172
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset Arena_67
+      rect:
+        serializedVersion: 2
+        x: 741
+        y: 121
+        width: 50
+        height: 42
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac207a71873b32c10800000000000000
+      internalID: 2027661585621123786
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset Arena_68
+      rect:
+        serializedVersion: 2
+        x: 809
+        y: 104
+        width: 107
+        height: 65
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26e5cbf0200bb3a20800000000000000
+      internalID: 3043219496119328354
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset Arena_69
+      rect:
+        serializedVersion: 2
+        x: 925
+        y: 43
+        width: 76
+        height: 114
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d15f94a76fbc3f330800000000000000
+      internalID: 3743559974749074717
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset Arena_70
+      rect:
+        serializedVersion: 2
+        x: 1015
+        y: 33
+        width: 71
+        height: 123
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c304e0a88eef834d0800000000000000
+      internalID: -3154491264270974916
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset Arena_71
+      rect:
+        serializedVersion: 2
+        x: 1101
+        y: 40
+        width: 91
+        height: 124
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bce6a8457e2da2ea0800000000000000
+      internalID: -5896668871090606389
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset Arena_72
+      rect:
+        serializedVersion: 2
+        x: 1198
+        y: 39
+        width: 100
+        height: 124
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e0d6b439c0be8250800000000000000
+      internalID: 5948886536022315239
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset Arena_73
+      rect:
+        serializedVersion: 2
+        x: 701
+        y: 113
+        width: 15
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2c0447160c5a75a0800000000000000
+      internalID: -6522799929062847445
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset Arena_74
+      rect:
+        serializedVersion: 2
+        x: 740
+        y: 115
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08b9e61cb04cb2370800000000000000
+      internalID: 8298942293129206656
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset Arena_75
+      rect:
+        serializedVersion: 2
+        x: 767
+        y: 116
+        width: 13
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f219f525f4abd1a0800000000000000
+      internalID: -6783647040892497164
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset Arena_76
+      rect:
+        serializedVersion: 2
+        x: 513
+        y: 28
+        width: 148
+        height: 73
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 026fe5fd0dc7d2660800000000000000
+      internalID: 7362678202363213344
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset Arena_77
+      rect:
+        serializedVersion: 2
+        x: 676
+        y: 35
+        width: 112
+        height: 67
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ded64b19a701b1000800000000000000
+      internalID: 7617942987763181
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset Arena_78
+      rect:
+        serializedVersion: 2
+        x: 801
+        y: 31
+        width: 113
+        height: 78
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cdaacbec9c01f4c50800000000000000
+      internalID: 6651553633592453852
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: d48ed07513d696c43b172f2899fb8721
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Tileset Arena_0: -565927194944287999
+      Tileset Arena_1: -7612153076671347068
+      Tileset Arena_10: -7130298463314047489
+      Tileset Arena_11: 5752066918077073872
+      Tileset Arena_12: -6873959195499573337
+      Tileset Arena_13: 7730917813654232756
+      Tileset Arena_14: -3247131665931708669
+      Tileset Arena_15: 270421770236430364
+      Tileset Arena_16: -2302789060113033575
+      Tileset Arena_17: 5078687414729714113
+      Tileset Arena_18: -8789205805924914909
+      Tileset Arena_19: 7549367832093920163
+      Tileset Arena_2: -3057400902485778319
+      Tileset Arena_20: 7517086961634853240
+      Tileset Arena_21: 6756068242387208725
+      Tileset Arena_22: -2684349229309471035
+      Tileset Arena_23: 7325220475266251697
+      Tileset Arena_24: -7141800037719919360
+      Tileset Arena_25: -7605334048649007321
+      Tileset Arena_26: -172279196761725520
+      Tileset Arena_27: -4550056911906944228
+      Tileset Arena_28: -713533912002790658
+      Tileset Arena_29: 5160958453405517334
+      Tileset Arena_3: 4205122105637629687
+      Tileset Arena_30: -2180471752388102647
+      Tileset Arena_31: 8004617254996202843
+      Tileset Arena_32: 7313131805402562420
+      Tileset Arena_33: 4648732801904532758
+      Tileset Arena_34: 1724986948714544926
+      Tileset Arena_35: 2366216507991381532
+      Tileset Arena_36: -7661362275117288200
+      Tileset Arena_37: -3274445445870567920
+      Tileset Arena_38: -9002193029341209622
+      Tileset Arena_39: 7027601958260855699
+      Tileset Arena_4: 6293964509601518327
+      Tileset Arena_40: -3379955444432901447
+      Tileset Arena_41: 5439509233879208224
+      Tileset Arena_42: -6387486507979402303
+      Tileset Arena_43: -2861797361117096037
+      Tileset Arena_44: -3198365342650288277
+      Tileset Arena_45: -7704830690779763129
+      Tileset Arena_46: 5204127678580679663
+      Tileset Arena_47: -7968680963160962943
+      Tileset Arena_48: 5512578299086206079
+      Tileset Arena_49: -684433319726949530
+      Tileset Arena_5: 2133955846876003148
+      Tileset Arena_50: 6507039780752710123
+      Tileset Arena_51: 7576106489469583833
+      Tileset Arena_52: 8952134495838150453
+      Tileset Arena_53: -2076588749207710811
+      Tileset Arena_54: 2031840648484759004
+      Tileset Arena_55: 3248627951222234186
+      Tileset Arena_56: 6230972697657506945
+      Tileset Arena_57: -3433033237630999725
+      Tileset Arena_58: -4262524190815619416
+      Tileset Arena_59: 2561079914840068833
+      Tileset Arena_6: -8475615255557156626
+      Tileset Arena_60: 5784645920144315794
+      Tileset Arena_61: -3232931108087228040
+      Tileset Arena_62: -3255564992003265395
+      Tileset Arena_63: 6284519404699957200
+      Tileset Arena_64: 3166370810722942683
+      Tileset Arena_65: 7062692163489933687
+      Tileset Arena_66: -3782135556519126172
+      Tileset Arena_67: 2027661585621123786
+      Tileset Arena_68: 3043219496119328354
+      Tileset Arena_69: 3743559974749074717
+      Tileset Arena_7: -7984721382905552212
+      Tileset Arena_70: -3154491264270974916
+      Tileset Arena_71: -5896668871090606389
+      Tileset Arena_72: 5948886536022315239
+      Tileset Arena_73: -6522799929062847445
+      Tileset Arena_74: 8298942293129206656
+      Tileset Arena_75: -6783647040892497164
+      Tileset Arena_76: 7362678202363213344
+      Tileset Arena_77: 7617942987763181
+      Tileset Arena_78: 6651553633592453852
+      Tileset Arena_8: -8897502395800330505
+      Tileset Arena_9: 4973106758286707062
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

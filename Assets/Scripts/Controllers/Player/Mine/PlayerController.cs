@@ -4,6 +4,8 @@ using UnityEngine.UI; // Bắt buộc phải có để điều khiển Thanh Má
 [RequireComponent(typeof(Rigidbody2D), typeof(Animator))]
 public class PlayerController : MonoBehaviour
 {
+    public event System.Action<PlayerController> Died;
+
     [Header("Player Settings")]
     public bool isPlayer1 = true;
 
@@ -345,6 +347,7 @@ public class PlayerController : MonoBehaviour
         }
 
         if (anim.GetBool("isDead")) return;
+        if (invulTimer > 0f) return;
         if (isBlocking) return;
         if (isTeleporting) CancelTeleport();
 
@@ -645,6 +648,7 @@ public class PlayerController : MonoBehaviour
         anim.SetBool("isDead", true);
         rb.linearVelocity = Vector2.zero;
         this.enabled = false; // Tắt script 
+        Died?.Invoke(this);
 
         Destroy(gameObject, 2f);
     }

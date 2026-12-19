@@ -64,6 +64,8 @@ public class SampleScenePlayerSpawner : MonoBehaviour
         }
 
         ConfigureCameraTracking(player1, player2);
+        ConfigureVersusHitboxes(player1, player2);
+        ConfigureVersusMatch(player1, player2);
     }
 
     private void ResolveSceneReferences()
@@ -216,6 +218,52 @@ public class SampleScenePlayerSpawner : MonoBehaviour
             TwoPlayerCameraTarget cameraTarget = targetObj.AddComponent<TwoPlayerCameraTarget>();
             cameraTarget.Initialize(player1.transform, player2.transform);
             cinemachineCamera.Target.TrackingTarget = targetObj.transform;
+        }
+    }
+
+    private void ConfigureVersusMatch(PlayerController player1, PlayerController player2)
+    {
+        if (!GameSelectionData.IsVersusMode || player1 == null || player2 == null)
+        {
+            return;
+        }
+
+        VersusMatchManager matchManager = gameObject.AddComponent<VersusMatchManager>();
+        matchManager.Initialize(player1, player2);
+    }
+
+    private static void ConfigureVersusHitboxes(PlayerController player1, PlayerController player2)
+    {
+        if (!GameSelectionData.IsVersusMode)
+        {
+            return;
+        }
+
+        int playerLayer = LayerMask.NameToLayer("Player");
+        int hitboxLayer = LayerMask.NameToLayer("PlayerHitbox");
+        if (playerLayer >= 0 && hitboxLayer >= 0)
+        {
+            Physics2D.IgnoreLayerCollision(playerLayer, hitboxLayer, false);
+        }
+
+        ConfigureVersusHitboxes(player1);
+        ConfigureVersusHitboxes(player2);
+    }
+
+    private static void ConfigureVersusHitboxes(PlayerController player)
+    {
+        if (player == null)
+        {
+            return;
+        }
+
+        HitboxDamage[] hitboxes = player.GetComponentsInChildren<HitboxDamage>(true);
+        for (int i = 0; i < hitboxes.Length; i++)
+        {
+            if (hitboxes[i].GetComponent<VersusHitboxDamageBridge>() == null)
+            {
+                hitboxes[i].gameObject.AddComponent<VersusHitboxDamageBridge>();
+            }
         }
     }
 

@@ -4175,6 +4175,7 @@ MonoBehaviour:
   characterSelectionPanel: {fileID: 400000200}
   characterSelectionTitle: {fileID: 400000212}
   sampleSceneName: SampleScene
+  versusSceneName: Arena_Map
 --- !u!1 &1278378307
 GameObject:
   m_ObjectHideFlags: 0

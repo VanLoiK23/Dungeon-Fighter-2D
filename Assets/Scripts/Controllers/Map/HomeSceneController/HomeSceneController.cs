@@ -10,6 +10,7 @@ public class HomeSceneController : MonoBehaviour
     [SerializeField] private GameObject characterSelectionPanel;
     [SerializeField] private TextMeshProUGUI characterSelectionTitle;
     [SerializeField] private string sampleSceneName = "SampleScene";
+    [SerializeField] private string versusSceneName = "Arena_Map";
 
     private int currentModeIndex;
     private int selectedPlayerCount;
@@ -226,26 +227,27 @@ public class HomeSceneController : MonoBehaviour
                 this);
         }
 
-        LoadSampleScene();
+        LoadSelectedScene();
     }
 
-    private void LoadSampleScene()
+    private void LoadSelectedScene()
     {
-        if (string.IsNullOrWhiteSpace(sampleSceneName))
+        string sceneName = isVersusSelection ? versusSceneName : sampleSceneName;
+        if (string.IsNullOrWhiteSpace(sceneName))
         {
-            Debug.LogError("Sample scene name is not configured on HomeSceneController.", this);
+            Debug.LogError("The selected scene name is not configured on HomeSceneController.", this);
             return;
         }
 
-        if (!Application.CanStreamedLevelBeLoaded(sampleSceneName))
+        if (!Application.CanStreamedLevelBeLoaded(sceneName))
         {
             Debug.LogError(
-                $"Scene '{sampleSceneName}' cannot be loaded. Add it to File > Build Settings > Scenes In Build.",
+                $"Scene '{sceneName}' cannot be loaded. Add it to File > Build Settings > Scenes In Build.",
                 this);
             return;
         }
 
-        SceneManager.LoadScene(sampleSceneName);
+        SceneManager.LoadScene(sceneName);
     }
 
     private void UpdateCharacterSelectionTitle()
