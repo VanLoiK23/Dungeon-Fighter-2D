@@ -22,6 +22,8 @@ public class SampleScenePlayerSpawner : MonoBehaviour
     [SerializeField] private CinemachineCamera cinemachineCamera;
     [SerializeField] private Image player1HealthBarFill;
     [SerializeField] private Image player2HealthBarFill;
+    [SerializeField] private Image player1ManaBarFill;
+    [SerializeField] private Image player2ManaBarFill;
     [SerializeField] private GameObject existingScenePlayer;
 
     private void Awake()
@@ -41,21 +43,37 @@ public class SampleScenePlayerSpawner : MonoBehaviour
             ? spawnPoint.position
             : new Vector3(5.8f, -4.05f, 0f);
 
+        bool isPvpMode = GameSelectionData.IsPvpSceneActive();
+        Image p1ManaFill = isPvpMode ? player1ManaBarFill : null;
+
         PlayerController player1 = SpawnPlayer(
             player1CharacterIndex,
             baseSpawnPosition,
             true,
-            player1HealthBarFill);
+            player1HealthBarFill,
+            p1ManaFill);
 
         PlayerController player2 = null;
         if (playerCount >= 2)
         {
-            Image p2HealthFill = ResolveOrCreatePlayer2HealthBar();
+            Image p2HealthFill = ResolveOrCreatePlayer2Bar(
+                player1HealthBarFill,
+                ref player2HealthBarFill,
+                "HealthBarFill",
+                "HealthBarBG/HealthBarFill");
+            Image p2ManaFill = isPvpMode
+                ? ResolveOrCreatePlayer2Bar(
+                    player1ManaBarFill,
+                    ref player2ManaBarFill,
+                    "ManaBarFill",
+                    "HealthBarBG/ManaBarFill")
+                : null;
             player2 = SpawnPlayer(
                 player2CharacterIndex,
                 baseSpawnPosition + player2SpawnOffset,
                 false,
-                p2HealthFill);
+                p2HealthFill,
+                p2ManaFill);
         }
 
         if (player1 != null)
@@ -83,6 +101,15 @@ public class SampleScenePlayerSpawner : MonoBehaviour
                 player1HealthBarFill = healthFillObj.GetComponent<Image>();
             }
         }
+
+        if (GameSelectionData.IsPvpSceneActive() && player1ManaBarFill == null)
+        {
+            GameObject manaFillObj = GameObject.Find("ManaBarFill");
+            if (manaFillObj != null)
+            {
+                player1ManaBarFill = manaFillObj.GetComponent<Image>();
+            }
+        }
     }
 
     private void DisablePlaceholderPlayer()
@@ -105,7 +132,8 @@ public class SampleScenePlayerSpawner : MonoBehaviour
         int characterIndex,
         Vector3 position,
         bool isPlayer1,
-        Image healthBarFill)
+        Image healthBarFill,
+        Image manaBarFill)
     {
         GameObject prefab = ResolveCharacterPrefab(characterIndex);
         if (prefab == null)
@@ -125,6 +153,7 @@ public class SampleScenePlayerSpawner : MonoBehaviour
         {
             controller.isPlayer1 = isPlayer1;
             controller.healthBarFill = healthBarFill;
+            controller.manaBarFill = manaBarFill;
         }
 
         return controller;
@@ -159,38 +188,64 @@ public class SampleScenePlayerSpawner : MonoBehaviour
         return minePrefab != null ? minePrefab : hanePrefab;
     }
 
-    private Image ResolveOrCreatePlayer2HealthBar()
+    private static Image ResolveOrCreatePlayer2Bar(
+        Image player1BarFill,
+        ref Image player2BarFill,
+        string fillObjectName,
+        string relativeFillPath)
     {
-        if (player2HealthBarFill != null)
+        if (player2BarFill != null)
         {
-            return player2HealthBarFill;
+            return player2BarFill;
         }
 
-        if (player1HealthBarFill == null)
-        {
-            return null;
-        }
-
-        Transform healthBarContainer = player1HealthBarFill.transform.parent;
-        Transform healthBarRoot = healthBarContainer != null ? healthBarContainer.parent : null;
-        if (healthBarRoot == null || healthBarRoot.parent == null)
+        if (player1BarFill == null)
         {
             return null;
         }
 
-        GameObject p2RootObj = Instantiate(healthBarRoot.gameObject, healthBarRoot.parent);
-        p2RootObj.name = $"{healthBarRoot.name}_P2";
+        Transform barContainer = player1BarFill.transform.parent;
+        Transform barRoot = barContainer != null ? barContainer.parent : null;
+        if (barRoot == null || barRoot.parent == null)
+        {
+            return null;
+        }
 
-        if (healthBarRoot is RectTransform p1Rect && p2RootObj.transform is RectTransform p2Rect)
+        GameObject p2RootObj = Instantiate(barRoot.gameObject, barRoot.parent);
+        p2RootObj.name = $"{barRoot.name}_P2";
+
+        if (barRoot is RectTransform p1Rect && p2RootObj.transform is RectTransform p2Rect)
         {
             Vector2 pos = p1Rect.anchoredPosition;
             pos.x = pos.x < 0f ? -pos.x : pos.x + p1Rect.sizeDelta.x + 20f;
             p2Rect.anchoredPosition = pos;
         }
 
-        Transform p2FillTransform = p2RootObj.transform.Find("HealthBarBG/HealthBarFill");
-        player2HealthBarFill = p2FillTransform != null ? p2FillTransform.GetComponent<Image>() : null;
-        return player2HealthBarFill;
+        Transform p2FillTransform = p2RootObj.transform.Find(relativeFillPath);
+        if (p2FillTransform != null)
+        {
+            player2BarFill = p2FillTransform.GetComponent<Image>();
+        }
+        else
+        {
+            player2BarFill = FindChildImageByName(p2RootObj.transform, fillObjectName);
+        }
+
+        return player2BarFill;
+    }
+
+    private static Image FindChildImageByName(Transform root, string targetName)
+    {
+        Image[] images = root.GetComponentsInChildren<Image>(true);
+        for (int i = 0; i < images.Length; i++)
+        {
+            if (images[i].name == targetName)
+            {
+                return images[i];
+            }
+        }
+
+        return null;
     }
 
     private void ConfigureCameraTracking(PlayerController player1, PlayerController player2)
@@ -223,7 +278,7 @@ public class SampleScenePlayerSpawner : MonoBehaviour
 
     private void ConfigureVersusMatch(PlayerController player1, PlayerController player2)
     {
-        if (!GameSelectionData.IsVersusMode || player1 == null || player2 == null)
+        if (!GameSelectionData.IsPvpSceneActive() || player1 == null || player2 == null)
         {
             return;
         }
@@ -234,16 +289,17 @@ public class SampleScenePlayerSpawner : MonoBehaviour
 
     private static void ConfigureVersusHitboxes(PlayerController player1, PlayerController player2)
     {
-        if (!GameSelectionData.IsVersusMode)
-        {
-            return;
-        }
-
         int playerLayer = LayerMask.NameToLayer("Player");
         int hitboxLayer = LayerMask.NameToLayer("PlayerHitbox");
+        bool isPvpScene = GameSelectionData.IsPvpSceneActive();
         if (playerLayer >= 0 && hitboxLayer >= 0)
         {
-            Physics2D.IgnoreLayerCollision(playerLayer, hitboxLayer, false);
+            Physics2D.IgnoreLayerCollision(playerLayer, hitboxLayer, !isPvpScene);
+        }
+
+        if (!isPvpScene)
+        {
+            return;
         }
 
         ConfigureVersusHitboxes(player1);

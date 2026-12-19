@@ -4,6 +4,22 @@ using UnityEngine.UI; // Bắt buộc phải có để điều khiển Thanh Má
 [RequireComponent(typeof(Rigidbody2D), typeof(Animator))]
 public class PlayerController : MonoBehaviour
 {
+    public enum DamageHitResult
+    {
+        Ignored,
+        Blocked,
+        Hit
+    }
+
+    public enum PvpAttackSource
+    {
+        BasicAttack,
+        Skill1,
+        Skill2,
+        Skill3,
+        OtherSkill
+    }
+
     public event System.Action<PlayerController> Died;
 
     [Header("Player Settings")]
@@ -23,6 +39,52 @@ public class PlayerController : MonoBehaviour
     private Coroutine healthBarDamageTrailCoroutine;
     private Coroutine healthBarShakeCoroutine;
     private Coroutine healthBarFlashCoroutine;
+
+    [Header("PvP Mana & Skill Cooldown")]
+    [SerializeField] private float maxMana = 100f;
+    [SerializeField] private float startingMana = 100f;
+    private float currentMana;
+    public Image manaBarFill;
+    private Image manaBarDamageFill;
+    private float manaBarFullWidth;
+    private RectTransform manaBarRoot;
+    private Vector2 manaBarRootPosition;
+    private Color manaBarFillColor;
+    private Coroutine manaBarDamageTrailCoroutine;
+    private Coroutine manaBarShakeCoroutine;
+    private Coroutine manaBarFlashCoroutine;
+
+    [Header("PvP Mana Gain (Combo)")]
+    [SerializeField] private float baseBasicAttackManaGain = 6f;
+    [SerializeField] private float comboBonusPerHit = 0.5f;
+    [SerializeField] private float maxComboBonusMultiplier = 1.0f;
+    [SerializeField] private float comboResetTime = 1.6f;
+    [SerializeField, Range(0f, 1f)] private float blockedManaMultiplier = 0.4f;
+    [SerializeField] private float skill1ManaGain = 0f;
+    [SerializeField] private float skill2ManaGain = 0f;
+    [SerializeField] private float skill3ManaGain = 0f;
+    private int comboHitCount;
+    private float lastComboHitTime = -999f;
+
+    [Header("PvP Skill Costs & Cooldowns")]
+    [SerializeField] private float skill1ManaCost = 20f;
+    [SerializeField] private float skill2ManaCost = 30f;
+    [SerializeField] private float skill3ManaCost = 45f;
+    [SerializeField] private float skill1Cooldown = 2.0f;
+    [SerializeField] private float skill2Cooldown = 3.5f;
+    [SerializeField] private float skill3Cooldown = 5.0f;
+    [SerializeField] private float globalSkillCooldown = 1.0f;
+    private float nextSkill1ReadyTime;
+    private float nextSkill2ReadyTime;
+    private float nextSkill3ReadyTime;
+    private float nextAnySkillReadyTime;
+
+    public bool IsDead => anim != null && anim.GetBool("isDead");
+    public bool IsBlocking => isBlocking;
+    public bool IsInvulnerable => invulTimer > 0f;
+    public bool IsPvpManaEnabled => GameSelectionData.IsPvpSceneActive();
+    public float CurrentMana => currentMana;
+    public float MaxMana => maxMana;
 
     [Header("Damage Settings")]
     public int trapDamage = 20; // Số máu bị trừ khi đụng bẫy
@@ -134,6 +196,11 @@ public class PlayerController : MonoBehaviour
             }
         }
         UpdateHealthUI(false);
+
+        // Khởi tạo mana (chỉ dùng cho map PvP)
+        currentMana = IsPvpManaEnabled ? Mathf.Clamp(startingMana, 0f, maxMana) : maxMana;
+        InitializeManaBarReferences();
+        UpdateManaUI(false);
     }
 
     void AssignInputs()
@@ -183,6 +250,10 @@ public class PlayerController : MonoBehaviour
         // Giảm thời gian đếm ngược
         if (invulTimer > 0) invulTimer -= Time.deltaTime;
         if (knockbackTimer > 0) knockbackTimer -= Time.deltaTime;
+        if (comboHitCount > 0 && Time.time - lastComboHitTime > comboResetTime)
+        {
+            comboHitCount = 0;
+        }
 
         CheckGroundStatus();
         HandleDefense();
@@ -339,16 +410,26 @@ public class PlayerController : MonoBehaviour
 
     public void TakeDamage(int damage, GameObject damageSource = null)
     {
+        TryTakeDamage(damage, damageSource);
+    }
 
+    public DamageHitResult TryTakeDamage(int damage, GameObject damageSource = null)
+    {
         // Nếu nguồn sát thương là chính bản thân mình (hoặc con cái của mình), thì từ chối nhận sát thương!
         if (damageSource != null && (damageSource == gameObject || damageSource.transform.IsChildOf(transform)))
         {
-            return;
+            return DamageHitResult.Ignored;
         }
 
-        if (anim.GetBool("isDead")) return;
-        if (invulTimer > 0f) return;
-        if (isBlocking) return;
+        // Chặn friendly fire: ở map PvE (không phải PvP), người chơi không thể gây sát thương cho đồng đội.
+        if (!IsPvpManaEnabled && damageSource != null && damageSource.GetComponentInParent<PlayerController>() != null)
+        {
+            return DamageHitResult.Ignored;
+        }
+
+        if (anim.GetBool("isDead")) return DamageHitResult.Ignored;
+        if (invulTimer > 0f) return DamageHitResult.Ignored;
+        if (isBlocking) return DamageHitResult.Blocked;
         if (isTeleporting) CancelTeleport();
 
         currentHealth -= damage;
@@ -387,6 +468,8 @@ public class PlayerController : MonoBehaviour
                 rb.linearVelocity = new Vector2(-Mathf.Sign(transform.localScale.x) * 3f, 5f);
             }
         }
+
+        return DamageHitResult.Hit;
     }
 
     private System.Collections.IEnumerator FlashRoutine()
@@ -508,6 +591,300 @@ public class PlayerController : MonoBehaviour
         healthBarFlashCoroutine = null;
     }
 
+    public void InitializeManaBarReferences()
+    {
+        if (manaBarFill == null)
+        {
+            return;
+        }
+
+        manaBarFullWidth = manaBarFill.rectTransform.rect.width > 0f
+            ? manaBarFill.rectTransform.rect.width
+            : manaBarFill.rectTransform.sizeDelta.x;
+        manaBarFillColor = manaBarFill.color;
+
+        Transform manaBarContainer = manaBarFill.rectTransform.parent;
+        if (manaBarContainer != null)
+        {
+            Transform damageFill = manaBarContainer.Find("ManaBarDamageFill");
+            if (damageFill != null)
+            {
+                manaBarDamageFill = damageFill.GetComponent<Image>();
+            }
+
+            manaBarRoot = manaBarContainer.parent as RectTransform;
+            if (manaBarRoot != null)
+            {
+                manaBarRootPosition = manaBarRoot.anchoredPosition;
+            }
+        }
+    }
+
+    public PvpAttackSource GetCurrentPvpAttackSource()
+    {
+        if (anim == null)
+        {
+            return PvpAttackSource.BasicAttack;
+        }
+
+        AnimatorStateInfo currentState = anim.GetCurrentAnimatorStateInfo(0);
+        if (TryMapStateToAttackSource(currentState, out PvpAttackSource currentSource))
+        {
+            return currentSource;
+        }
+
+        if (anim.IsInTransition(0))
+        {
+            AnimatorStateInfo nextState = anim.GetNextAnimatorStateInfo(0);
+            if (TryMapStateToAttackSource(nextState, out PvpAttackSource nextSource))
+            {
+                return nextSource;
+            }
+        }
+
+        return PvpAttackSource.BasicAttack;
+    }
+
+    private static bool TryMapStateToAttackSource(AnimatorStateInfo stateInfo, out PvpAttackSource source)
+    {
+        if (stateInfo.IsName("Skill 1") || stateInfo.IsName("Skill1"))
+        {
+            source = PvpAttackSource.Skill1;
+            return true;
+        }
+
+        if (stateInfo.IsName("Skill 2") || stateInfo.IsName("Skill2"))
+        {
+            source = PvpAttackSource.Skill2;
+            return true;
+        }
+
+        if (stateInfo.IsName("Skill 3") || stateInfo.IsName("Skill3"))
+        {
+            source = PvpAttackSource.Skill3;
+            return true;
+        }
+
+        if (stateInfo.IsName("Rasegan"))
+        {
+            source = PvpAttackSource.OtherSkill;
+            return true;
+        }
+
+        if (stateInfo.IsTag("Attack"))
+        {
+            source = PvpAttackSource.BasicAttack;
+            return true;
+        }
+
+        source = PvpAttackSource.BasicAttack;
+        return false;
+    }
+
+    public void RegisterPvpHitForMana(PvpAttackSource source, bool wasBlocked)
+    {
+        if (!IsPvpManaEnabled || IsDead)
+        {
+            return;
+        }
+
+        float manaToGain = 0f;
+        if (source == PvpAttackSource.BasicAttack)
+        {
+            if (Time.time - lastComboHitTime > comboResetTime)
+            {
+                comboHitCount = 0;
+            }
+
+            float bonusMultiplier = Mathf.Min(comboHitCount * comboBonusPerHit, maxComboBonusMultiplier);
+            manaToGain = baseBasicAttackManaGain * (1f + bonusMultiplier);
+
+            if (!wasBlocked)
+            {
+                comboHitCount++;
+            }
+
+            lastComboHitTime = Time.time;
+        }
+        else if (source == PvpAttackSource.Skill1)
+        {
+            manaToGain = skill1ManaGain;
+        }
+        else if (source == PvpAttackSource.Skill2)
+        {
+            manaToGain = skill2ManaGain;
+        }
+        else if (source == PvpAttackSource.Skill3)
+        {
+            manaToGain = skill3ManaGain;
+        }
+
+        if (wasBlocked)
+        {
+            manaToGain *= blockedManaMultiplier;
+        }
+
+        if (manaToGain > 0f)
+        {
+            GainMana(manaToGain);
+        }
+    }
+
+    private void GainMana(float amount)
+    {
+        if (amount <= 0f || maxMana <= 0f)
+        {
+            return;
+        }
+
+        currentMana = Mathf.Clamp(currentMana + amount, 0f, maxMana);
+        UpdateManaUI(false);
+    }
+
+    private bool SpendMana(float amount)
+    {
+        if (amount <= 0f)
+        {
+            return true;
+        }
+
+        if (currentMana < amount)
+        {
+            return false;
+        }
+
+        currentMana = Mathf.Clamp(currentMana - amount, 0f, maxMana);
+        UpdateManaUI(true);
+        return true;
+    }
+
+    private void UpdateManaUI(bool animateSpendTrail = true)
+    {
+        if (manaBarFill == null)
+        {
+            return;
+        }
+
+        float manaRatio = maxMana > 0f
+            ? Mathf.Clamp01(currentMana / maxMana)
+            : 0f;
+
+        if (manaBarFill.type == Image.Type.Filled)
+        {
+            manaBarFill.fillAmount = manaRatio;
+            if (manaBarDamageFill != null)
+            {
+                manaBarDamageFill.fillAmount = manaRatio;
+            }
+            return;
+        }
+
+        if (manaBarFullWidth <= 0f)
+        {
+            manaBarFullWidth = manaBarFill.rectTransform.rect.width > 0f
+                ? manaBarFill.rectTransform.rect.width
+                : manaBarFill.rectTransform.sizeDelta.x;
+        }
+
+        float targetWidth = manaBarFullWidth * manaRatio;
+        manaBarFill.rectTransform.SetSizeWithCurrentAnchors(
+            RectTransform.Axis.Horizontal,
+            targetWidth);
+
+        if (manaBarDamageFill == null)
+        {
+            return;
+        }
+
+        RectTransform damageFillRect = manaBarDamageFill.rectTransform;
+        float damageFillWidth = damageFillRect.sizeDelta.x;
+        if (!animateSpendTrail || targetWidth >= damageFillWidth)
+        {
+            if (manaBarDamageTrailCoroutine != null)
+            {
+                StopCoroutine(manaBarDamageTrailCoroutine);
+                manaBarDamageTrailCoroutine = null;
+            }
+
+            damageFillRect.SetSizeWithCurrentAnchors(RectTransform.Axis.Horizontal, targetWidth);
+            return;
+        }
+
+        if (manaBarDamageTrailCoroutine != null)
+        {
+            StopCoroutine(manaBarDamageTrailCoroutine);
+        }
+
+        manaBarDamageTrailCoroutine = StartCoroutine(AnimateManaBarSpendTrail(targetWidth));
+    }
+
+    private System.Collections.IEnumerator AnimateManaBarSpendTrail(float targetWidth)
+    {
+        yield return new WaitForSeconds(0.25f);
+
+        RectTransform damageFillRect = manaBarDamageFill.rectTransform;
+        float width = damageFillRect.sizeDelta.x;
+        while (Mathf.Abs(width - targetWidth) > 0.1f)
+        {
+            width = Mathf.Lerp(width, targetWidth, 6f * Time.deltaTime);
+            damageFillRect.SetSizeWithCurrentAnchors(RectTransform.Axis.Horizontal, width);
+            yield return null;
+        }
+
+        damageFillRect.SetSizeWithCurrentAnchors(RectTransform.Axis.Horizontal, targetWidth);
+        manaBarDamageTrailCoroutine = null;
+    }
+
+    private void TriggerManaInsufficientFeedback()
+    {
+        if (manaBarRoot != null)
+        {
+            if (manaBarShakeCoroutine != null)
+            {
+                StopCoroutine(manaBarShakeCoroutine);
+            }
+
+            manaBarShakeCoroutine = StartCoroutine(ShakeManaBar());
+        }
+
+        if (manaBarFill != null)
+        {
+            if (manaBarFlashCoroutine != null)
+            {
+                StopCoroutine(manaBarFlashCoroutine);
+            }
+
+            manaBarFlashCoroutine = StartCoroutine(FlashManaBar());
+        }
+    }
+
+    private System.Collections.IEnumerator ShakeManaBar()
+    {
+        const float duration = 0.15f;
+        const float magnitude = 6f;
+        float elapsed = 0f;
+
+        while (elapsed < duration)
+        {
+            float strength = 1f - elapsed / duration;
+            manaBarRoot.anchoredPosition = manaBarRootPosition
+                + Random.insideUnitCircle * magnitude * strength;
+            elapsed += Time.deltaTime;
+            yield return null;
+        }
+
+        manaBarRoot.anchoredPosition = manaBarRootPosition;
+        manaBarShakeCoroutine = null;
+    }
+
+    private System.Collections.IEnumerator FlashManaBar()
+    {
+        manaBarFill.color = new Color(1f, 0.35f, 0.35f, 1f);
+        yield return new WaitForSeconds(0.1f);
+        manaBarFill.color = manaBarFillColor;
+        manaBarFlashCoroutine = null;
+    }
+
     void CheckGroundStatus()
     {
         isGrounded = Physics2D.OverlapCircle(groundCheck.position, groundCheckRadius, groundLayer);
@@ -550,22 +927,19 @@ public class PlayerController : MonoBehaviour
     {
         if (Input.GetKeyDown(skill1Key))
         {
-            anim.SetTrigger("Skill1");
-            rb.linearVelocity = new Vector2(0, rb.linearVelocity.y);
+            TryActivateSkill("Skill1", skill1ManaCost, skill1Cooldown, ref nextSkill1ReadyTime);
             return;
         }
 
         if (Input.GetKeyDown(skill2Key))
         {
-            anim.SetTrigger("Skill2");
-            rb.linearVelocity = new Vector2(0, rb.linearVelocity.y);
+            TryActivateSkill("Skill2", skill2ManaCost, skill2Cooldown, ref nextSkill2ReadyTime);
             return;
         }
 
         if (Input.GetKeyDown(skill3Key))
         {
-            anim.SetTrigger("Skill3");
-            rb.linearVelocity = new Vector2(0, rb.linearVelocity.y);
+            TryActivateSkill("Skill3", skill3ManaCost, skill3Cooldown, ref nextSkill3ReadyTime);
             return;
         }
 
@@ -591,6 +965,33 @@ public class PlayerController : MonoBehaviour
             }
             rb.linearVelocity = new Vector2(0, rb.linearVelocity.y);
         }
+    }
+
+    private void TryActivateSkill(
+        string triggerName,
+        float manaCost,
+        float skillCooldown,
+        ref float nextSkillReadyTime)
+    {
+        if (IsPvpManaEnabled)
+        {
+            if (Time.time < nextAnySkillReadyTime || Time.time < nextSkillReadyTime)
+            {
+                return;
+            }
+
+            if (!SpendMana(manaCost))
+            {
+                TriggerManaInsufficientFeedback();
+                return;
+            }
+
+            nextSkillReadyTime = Time.time + skillCooldown;
+            nextAnySkillReadyTime = Time.time + globalSkillCooldown;
+        }
+
+        anim.SetTrigger(triggerName);
+        rb.linearVelocity = new Vector2(0, rb.linearVelocity.y);
     }
 
     void HandleMovement()
