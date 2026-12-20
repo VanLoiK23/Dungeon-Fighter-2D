@@ -56,15 +56,18 @@ public class SampleScenePlayerSpawner : MonoBehaviour
         PlayerController player2 = null;
         if (playerCount >= 2)
         {
+            GameObject player2BarRoot = null;
             Image p2HealthFill = ResolveOrCreatePlayer2Bar(
                 player1HealthBarFill,
                 ref player2HealthBarFill,
+                ref player2BarRoot,
                 "HealthBarFill",
                 "HealthBarBG/HealthBarFill");
             Image p2ManaFill = isPvpMode
                 ? ResolveOrCreatePlayer2Bar(
                     player1ManaBarFill,
                     ref player2ManaBarFill,
+                    ref player2BarRoot,
                     "ManaBarFill",
                     "HealthBarBG/ManaBarFill")
                 : null;
@@ -191,6 +194,7 @@ public class SampleScenePlayerSpawner : MonoBehaviour
     private static Image ResolveOrCreatePlayer2Bar(
         Image player1BarFill,
         ref Image player2BarFill,
+        ref GameObject player2BarRoot,
         string fillObjectName,
         string relativeFillPath)
     {
@@ -199,36 +203,40 @@ public class SampleScenePlayerSpawner : MonoBehaviour
             return player2BarFill;
         }
 
-        if (player1BarFill == null)
+        if (player2BarRoot == null && player1BarFill == null)
         {
             return null;
         }
 
-        Transform barContainer = player1BarFill.transform.parent;
-        Transform barRoot = barContainer != null ? barContainer.parent : null;
-        if (barRoot == null || barRoot.parent == null)
+        if (player2BarRoot == null)
         {
-            return null;
+            Transform barContainer = player1BarFill.transform.parent;
+            Transform barRoot = barContainer != null ? barContainer.parent : null;
+            if (barRoot == null || barRoot.parent == null)
+            {
+                return null;
+            }
+
+            player2BarRoot = Instantiate(barRoot.gameObject, barRoot.parent);
+            player2BarRoot.name = $"{barRoot.name}_P2";
+
+            if (barRoot is RectTransform p1Rect &&
+                player2BarRoot.transform is RectTransform p2Rect)
+            {
+                Vector2 pos = p1Rect.anchoredPosition;
+                pos.x = pos.x < 0f ? -pos.x : pos.x + p1Rect.sizeDelta.x + 20f;
+                p2Rect.anchoredPosition = pos;
+            }
         }
 
-        GameObject p2RootObj = Instantiate(barRoot.gameObject, barRoot.parent);
-        p2RootObj.name = $"{barRoot.name}_P2";
-
-        if (barRoot is RectTransform p1Rect && p2RootObj.transform is RectTransform p2Rect)
-        {
-            Vector2 pos = p1Rect.anchoredPosition;
-            pos.x = pos.x < 0f ? -pos.x : pos.x + p1Rect.sizeDelta.x + 20f;
-            p2Rect.anchoredPosition = pos;
-        }
-
-        Transform p2FillTransform = p2RootObj.transform.Find(relativeFillPath);
+        Transform p2FillTransform = player2BarRoot.transform.Find(relativeFillPath);
         if (p2FillTransform != null)
         {
             player2BarFill = p2FillTransform.GetComponent<Image>();
         }
         else
         {
-            player2BarFill = FindChildImageByName(p2RootObj.transform, fillObjectName);
+            player2BarFill = FindChildImageByName(player2BarRoot.transform, fillObjectName);
         }
 
         return player2BarFill;
