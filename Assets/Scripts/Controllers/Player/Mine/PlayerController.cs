@@ -188,7 +188,18 @@ public class PlayerController : MonoBehaviour
             {
                 Transform damageFill = healthBarContainer.Find("HealthBarDamageFill");
                 if (damageFill != null)
+                {
                     healthBarDamageFill = damageFill.GetComponent<Image>();
+                    if (healthBarDamageFill != null)
+                    {
+                        RectTransform damageFillRect = healthBarDamageFill.rectTransform;
+                        RectTransform healthFillRect = healthBarFill.rectTransform;
+                        damageFillRect.anchoredPosition = healthFillRect.anchoredPosition;
+                        damageFillRect.SetSizeWithCurrentAnchors(
+                            RectTransform.Axis.Vertical,
+                            healthFillRect.rect.height);
+                    }
+                }
 
                 healthBarRoot = healthBarContainer.parent as RectTransform;
                 if (healthBarRoot != null)
