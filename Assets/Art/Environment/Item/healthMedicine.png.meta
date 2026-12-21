@@ -1,0 +1,1127 @@
+fileFormatVersion: 2
+guid: 924801571df500e45927a35736452c94
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -278542238729606413
+    second: healthMedicine_0
+  - first:
+      213: 3818306292277715623
+    second: healthMedicine_1
+  - first:
+      213: -1506109844051119452
+    second: healthMedicine_2
+  - first:
+      213: 2729353748755334812
+    second: healthMedicine_3
+  - first:
+      213: 8975675666452196185
+    second: healthMedicine_4
+  - first:
+      213: 2671574293244566188
+    second: healthMedicine_5
+  - first:
+      213: 2102915124911552493
+    second: healthMedicine_6
+  - first:
+      213: 8238948105736248567
+    second: healthMedicine_7
+  - first:
+      213: 6610830436322297180
+    second: healthMedicine_8
+  - first:
+      213: 1478794625942862156
+    second: healthMedicine_9
+  - first:
+      213: -4991497887019559047
+    second: healthMedicine_10
+  - first:
+      213: -5215839992531627831
+    second: healthMedicine_11
+  - first:
+      213: -2086089530566250010
+    second: healthMedicine_12
+  - first:
+      213: -8183102645708054722
+    second: healthMedicine_13
+  - first:
+      213: -113356006896734756
+    second: healthMedicine_14
+  - first:
+      213: -4304573775712868926
+    second: healthMedicine_15
+  - first:
+      213: 2221284736712466438
+    second: healthMedicine_16
+  - first:
+      213: -2169226747994688520
+    second: healthMedicine_17
+  - first:
+      213: 7481019536010699034
+    second: healthMedicine_18
+  - first:
+      213: -7833967833477758373
+    second: healthMedicine_19
+  - first:
+      213: -3954962575488640456
+    second: healthMedicine_20
+  - first:
+      213: -2765201147194553448
+    second: healthMedicine_21
+  - first:
+      213: 8368300228529363412
+    second: healthMedicine_22
+  - first:
+      213: -5290344504616347747
+    second: healthMedicine_23
+  - first:
+      213: 8169441123580962653
+    second: healthMedicine_24
+  - first:
+      213: 6104191253778856813
+    second: healthMedicine_25
+  - first:
+      213: -761218552393441407
+    second: healthMedicine_26
+  - first:
+      213: -2270652650527035180
+    second: healthMedicine_27
+  - first:
+      213: 2921745603169501550
+    second: healthMedicine_28
+  - first:
+      213: 954647781182448318
+    second: healthMedicine_29
+  - first:
+      213: -1878959404741196747
+    second: healthMedicine_30
+  - first:
+      213: 3161773200968957304
+    second: healthMedicine_31
+  - first:
+      213: -5524580633731770237
+    second: healthMedicine_32
+  - first:
+      213: 1003078013605251762
+    second: healthMedicine_33
+  - first:
+      213: -3944862740665400711
+    second: healthMedicine_34
+  - first:
+      213: 1797927740137343916
+    second: healthMedicine_35
+  - first:
+      213: -777348061192457842
+    second: healthMedicine_36
+  - first:
+      213: -5048144876976636047
+    second: healthMedicine_37
+  - first:
+      213: 2871793107424740055
+    second: healthMedicine_38
+  - first:
+      213: -2137871307944854977
+    second: healthMedicine_39
+  - first:
+      213: 1694276273144322743
+    second: healthMedicine_40
+  - first:
+      213: 9090904312267087116
+    second: healthMedicine_41
+  - first:
+      213: -1060220749821295482
+    second: healthMedicine_42
+  - first:
+      213: -4376833663411873844
+    second: healthMedicine_43
+  - first:
+      213: -8730135810297595531
+    second: healthMedicine_44
+  - first:
+      213: 4339938056927275474
+    second: healthMedicine_45
+  - first:
+      213: 5472994902513675661
+    second: healthMedicine_46
+  - first:
+      213: 225962635888291478
+    second: healthMedicine_47
+  - first:
+      213: -6416346985657583742
+    second: healthMedicine_48
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 1000
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: healthMedicine_0
+      rect:
+        serializedVersion: 2
+        x: 301
+        y: 111
+        width: 429
+        height: 772
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3fa64954f4b622cf0800000000000000
+      internalID: -278542238729606413
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: healthMedicine_1
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 177
+        width: 5
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a22ad2b7595df430800000000000000
+      internalID: 3818306292277715623
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: healthMedicine_2
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 47
+        width: 10
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a23d989319391be0800000000000000
+      internalID: -1506109844051119452
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: healthMedicine_3
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 957
+        width: 12
+        height: 20
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9641f416cc90e520800000000000000
+      internalID: 2729353748755334812
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: healthMedicine_4
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 138
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95b2006a671009c70800000000000000
+      internalID: 8975675666452196185
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: healthMedicine_5
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 975
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: caa58e34aa6531520800000000000000
+      internalID: 2671574293244566188
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: healthMedicine_6
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 180
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de736251a2e0f2d10800000000000000
+      internalID: 2102915124911552493
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: healthMedicine_7
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 39
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7fc594d76af965270800000000000000
+      internalID: 8238948105736248567
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: healthMedicine_8
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 0
+        width: 6
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c55c45391436ebb50800000000000000
+      internalID: 6610830436322297180
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: healthMedicine_9
+      rect:
+        serializedVersion: 2
+        x: 25
+        y: 976
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c49b41790ebb58410800000000000000
+      internalID: 1478794625942862156
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: healthMedicine_10
+      rect:
+        serializedVersion: 2
+        x: 25
+        y: 960
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 977161b2e13aabab0800000000000000
+      internalID: -4991497887019559047
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: healthMedicine_11
+      rect:
+        serializedVersion: 2
+        x: 25
+        y: 953
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c050e7592d9d97b0800000000000000
+      internalID: -5215839992531627831
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: healthMedicine_12
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 63
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e1ffe0ef98bc03e0800000000000000
+      internalID: -2086089530566250010
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: healthMedicine_13
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 104
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3f130aef77cf6e80800000000000000
+      internalID: -8183102645708054722
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: healthMedicine_14
+      rect:
+        serializedVersion: 2
+        x: 37
+        y: 158
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cdd63c3ff474d6ef0800000000000000
+      internalID: -113356006896734756
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: healthMedicine_15
+      rect:
+        serializedVersion: 2
+        x: 37
+        y: 117
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c52c2525f41344c0800000000000000
+      internalID: -4304573775712868926
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: healthMedicine_16
+      rect:
+        serializedVersion: 2
+        x: 46
+        y: 976
+        width: 12
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6006ebcf2b693de10800000000000000
+      internalID: 2221284736712466438
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: healthMedicine_17
+      rect:
+        serializedVersion: 2
+        x: 55
+        y: 69
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f3308804cb55e1e0800000000000000
+      internalID: -2169226747994688520
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: healthMedicine_18
+      rect:
+        serializedVersion: 2
+        x: 60
+        y: 131
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a11eca1c1abe1d760800000000000000
+      internalID: 7481019536010699034
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: healthMedicine_19
+      rect:
+        serializedVersion: 2
+        x: 66
+        y: 104
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b52c8b7f2c7284390800000000000000
+      internalID: -7833967833477758373
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: healthMedicine_20
+      rect:
+        serializedVersion: 2
+        x: 69
+        y: 129
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83a190ced762d19c0800000000000000
+      internalID: -3954962575488640456
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: healthMedicine_21
+      rect:
+        serializedVersion: 2
+        x: 73
+        y: 94
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89b47f0153800a9d0800000000000000
+      internalID: -2765201147194553448
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: healthMedicine_22
+      rect:
+        serializedVersion: 2
+        x: 82
+        y: 161
+        width: 15
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d9105f78bc222470800000000000000
+      internalID: 8368300228529363412
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: healthMedicine_23
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 133
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9717e6d3bbe496b0800000000000000
+      internalID: -5290344504616347747
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: healthMedicine_24
+      rect:
+        serializedVersion: 2
+        x: 90
+        y: 1003
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d57e2881b6faf5170800000000000000
+      internalID: 8169441123580962653
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: healthMedicine_25
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 100
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6bf88a9a9176b450800000000000000
+      internalID: 6104191253778856813
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: healthMedicine_33
+      rect:
+        serializedVersion: 2
+        x: 423
+        y: 933
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ba02fa8326abed00800000000000000
+      internalID: 1003078013605251762
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: healthMedicine_34
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 947
+        width: 88
+        height: 77
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97207f6fc380149c0800000000000000
+      internalID: -3944862740665400711
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: healthMedicine_35
+      rect:
+        serializedVersion: 2
+        x: 442
+        y: 933
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cab05baf0c583f810800000000000000
+      internalID: 1797927740137343916
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: healthMedicine_36
+      rect:
+        serializedVersion: 2
+        x: 444
+        y: 927
+        width: 20
+        height: 19
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e81f8c19e0e4635f0800000000000000
+      internalID: -777348061192457842
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: healthMedicine_37
+      rect:
+        serializedVersion: 2
+        x: 449
+        y: 53
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17f79190bf261f9b0800000000000000
+      internalID: -5048144876976636047
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: healthMedicine_38
+      rect:
+        serializedVersion: 2
+        x: 457
+        y: 53
+        width: 12
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d28774ad98aad720800000000000000
+      internalID: 2871793107424740055
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: healthMedicine_39
+      rect:
+        serializedVersion: 2
+        x: 460
+        y: 952
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3a72725f51c452e0800000000000000
+      internalID: -2137871307944854977
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: healthMedicine_40
+      rect:
+        serializedVersion: 2
+        x: 464
+        y: 933
+        width: 11
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7bad3243b47438710800000000000000
+      internalID: 1694276273144322743
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: healthMedicine_41
+      rect:
+        serializedVersion: 2
+        x: 475
+        y: 936
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0d1fbb6e41692e70800000000000000
+      internalID: 9090904312267087116
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: healthMedicine_42
+      rect:
+        serializedVersion: 2
+        x: 561
+        y: 932
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 684476768d65941f0800000000000000
+      internalID: -1060220749821295482
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: healthMedicine_48
+      rect:
+        serializedVersion: 2
+        x: 879
+        y: 95
+        width: 50
+        height: 50
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2873b3c696e84f6a0800000000000000
+      internalID: -6416346985657583742
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 56e685036b6c98545ac0495e2ff59ef9
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      healthMedicine_0: -278542238729606413
+      healthMedicine_1: 3818306292277715623
+      healthMedicine_10: -4991497887019559047
+      healthMedicine_11: -5215839992531627831
+      healthMedicine_12: -2086089530566250010
+      healthMedicine_13: -8183102645708054722
+      healthMedicine_14: -113356006896734756
+      healthMedicine_15: -4304573775712868926
+      healthMedicine_16: 2221284736712466438
+      healthMedicine_17: -2169226747994688520
+      healthMedicine_18: 7481019536010699034
+      healthMedicine_19: -7833967833477758373
+      healthMedicine_2: -1506109844051119452
+      healthMedicine_20: -3954962575488640456
+      healthMedicine_21: -2765201147194553448
+      healthMedicine_22: 8368300228529363412
+      healthMedicine_23: -5290344504616347747
+      healthMedicine_24: 8169441123580962653
+      healthMedicine_25: 6104191253778856813
+      healthMedicine_26: -761218552393441407
+      healthMedicine_27: -2270652650527035180
+      healthMedicine_28: 2921745603169501550
+      healthMedicine_29: 954647781182448318
+      healthMedicine_3: 2729353748755334812
+      healthMedicine_30: -1878959404741196747
+      healthMedicine_31: 3161773200968957304
+      healthMedicine_32: -5524580633731770237
+      healthMedicine_33: 1003078013605251762
+      healthMedicine_34: -3944862740665400711
+      healthMedicine_35: 1797927740137343916
+      healthMedicine_36: -777348061192457842
+      healthMedicine_37: -5048144876976636047
+      healthMedicine_38: 2871793107424740055
+      healthMedicine_39: -2137871307944854977
+      healthMedicine_4: 8975675666452196185
+      healthMedicine_40: 1694276273144322743
+      healthMedicine_41: 9090904312267087116
+      healthMedicine_42: -1060220749821295482
+      healthMedicine_43: -4376833663411873844
+      healthMedicine_44: -8730135810297595531
+      healthMedicine_45: 4339938056927275474
+      healthMedicine_46: 5472994902513675661
+      healthMedicine_47: 225962635888291478
+      healthMedicine_48: -6416346985657583742
+      healthMedicine_5: 2671574293244566188
+      healthMedicine_6: 2102915124911552493
+      healthMedicine_7: 8238948105736248567
+      healthMedicine_8: 6610830436322297180
+      healthMedicine_9: 1478794625942862156
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

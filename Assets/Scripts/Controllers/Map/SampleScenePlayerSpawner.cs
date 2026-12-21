@@ -4,7 +4,7 @@ using UnityEngine.UI;
 
 /// <summary>
 /// Spawns the selected character(s) from GameSelectionData when SampleScene loads
-/// and wires camera tracking and health bars.
+/// and wires camera tracking, health/mana bars, and loot HUDs.
 /// </summary>
 public class SampleScenePlayerSpawner : MonoBehaviour
 {
@@ -26,6 +26,12 @@ public class SampleScenePlayerSpawner : MonoBehaviour
     [SerializeField] private Image player2ManaBarFill;
     [SerializeField] private GameObject existingScenePlayer;
 
+    [Header("Loot HUD References")]
+    [SerializeField] private PlayerLootHUD player1LootHud;
+    [SerializeField] private PlayerLootHUD player2LootHud;
+    [SerializeField] private float player2LootHudGapX = 20f;
+    [SerializeField] private bool autoPositionPlayer2LootHud = true;
+
     private void Awake()
     {
         ResolveSceneReferences();
@@ -43,8 +49,7 @@ public class SampleScenePlayerSpawner : MonoBehaviour
             ? spawnPoint.position
             : new Vector3(5.8f, -4.05f, 0f);
 
-        bool isPvpMode = GameSelectionData.IsPvpSceneActive();
-        Image p1ManaFill = isPvpMode ? player1ManaBarFill : null;
+        Image p1ManaFill = player1ManaBarFill;
 
         PlayerController player1 = SpawnPlayer(
             player1CharacterIndex,
@@ -54,23 +59,21 @@ public class SampleScenePlayerSpawner : MonoBehaviour
             p1ManaFill);
 
         PlayerController player2 = null;
+        GameObject player2BarRoot = null;
         if (playerCount >= 2)
         {
-            GameObject player2BarRoot = null;
             Image p2HealthFill = ResolveOrCreatePlayer2Bar(
                 player1HealthBarFill,
                 ref player2HealthBarFill,
                 ref player2BarRoot,
                 "HealthBarFill",
                 "HealthBarBG/HealthBarFill");
-            Image p2ManaFill = isPvpMode
-                ? ResolveOrCreatePlayer2Bar(
-                    player1ManaBarFill,
-                    ref player2ManaBarFill,
-                    ref player2BarRoot,
-                    "ManaBarFill",
-                    "HealthBarBG/ManaBarFill")
-                : null;
+            Image p2ManaFill = ResolveOrCreatePlayer2Bar(
+                player1ManaBarFill,
+                ref player2ManaBarFill,
+                ref player2BarRoot,
+                "ManaBarFill",
+                "HealthBarBG/ManaBarFill");
             player2 = SpawnPlayer(
                 player2CharacterIndex,
                 baseSpawnPosition + player2SpawnOffset,
@@ -84,6 +87,7 @@ public class SampleScenePlayerSpawner : MonoBehaviour
             PlayerController.instance = player1;
         }
 
+        BindLootHuds(player1, player2, player2BarRoot);
         ConfigureCameraTracking(player1, player2);
         ConfigureVersusHitboxes(player1, player2);
         ConfigureVersusMatch(player1, player2);
@@ -105,7 +109,7 @@ public class SampleScenePlayerSpawner : MonoBehaviour
             }
         }
 
-        if (GameSelectionData.IsPvpSceneActive() && player1ManaBarFill == null)
+        if (player1ManaBarFill == null)
         {
             GameObject manaFillObj = GameObject.Find("ManaBarFill");
             if (manaFillObj != null)
@@ -155,11 +159,109 @@ public class SampleScenePlayerSpawner : MonoBehaviour
         if (controller != null)
         {
             controller.isPlayer1 = isPlayer1;
+            controller.SetPlayerSlot(isPlayer1 ? 1 : 2);
             controller.healthBarFill = healthBarFill;
             controller.manaBarFill = manaBarFill;
         }
 
         return controller;
+    }
+
+    private void BindLootHuds(
+        PlayerController player1,
+        PlayerController player2,
+        GameObject player2BarRoot)
+    {
+        if (player1LootHud == null || player2LootHud == null)
+        {
+            PlayerLootHUD[] huds = FindObjectsByType<PlayerLootHUD>(FindObjectsSortMode.None);
+            for (int i = 0; i < huds.Length; i++)
+            {
+                if (huds[i].playerSlot == 1 && player1LootHud == null)
+                {
+                    player1LootHud = huds[i];
+                }
+                else if (huds[i].playerSlot == 2 && player2LootHud == null)
+                {
+                    player2LootHud = huds[i];
+                }
+            }
+        }
+
+        if (player1LootHud != null && player1 != null)
+        {
+            player1LootHud.playerSlot = 1;
+            player1LootHud.gameObject.SetActive(true);
+            player1LootHud.BindPlayer(player1);
+        }
+
+        if (player2 == null)
+        {
+            if (player2LootHud != null)
+            {
+                player2LootHud.BindPlayer(null);
+                player2LootHud.gameObject.SetActive(false);
+            }
+            return;
+        }
+
+        // Nếu barRoot của P1 đã tự nhân đôi thành player2BarRoot và có sẵn LootHUD bên trong
+        // thì ưu tiên lấy đúng bản clone đó để không bị trỏ nhầm về HUD P1.
+        if (player2BarRoot != null)
+        {
+            PlayerLootHUD clonedHud = player2BarRoot.GetComponentInChildren<PlayerLootHUD>(true);
+            if (clonedHud != null && clonedHud != player1LootHud)
+            {
+                player2LootHud = clonedHud;
+            }
+        }
+
+        if (player2LootHud == null && player1LootHud != null)
+        {
+            Transform targetParent = player2BarRoot != null
+                ? player2BarRoot.transform
+                : player1LootHud.transform.parent;
+
+            GameObject cloneObj = Instantiate(player1LootHud.gameObject, targetParent);
+            cloneObj.name = $"{player1LootHud.gameObject.name}_P2";
+            player2LootHud = cloneObj.GetComponent<PlayerLootHUD>();
+        }
+
+        if (player2LootHud != null)
+        {
+            player2LootHud.playerSlot = 2;
+            player2LootHud.gameObject.SetActive(true);
+
+            if (autoPositionPlayer2LootHud &&
+                player1LootHud != null &&
+                player2LootHud.transform.parent == player1LootHud.transform.parent)
+            {
+                PositionPlayer2LootHudLikeBar(player1LootHud, player2LootHud, player2LootHudGapX);
+            }
+
+            player2LootHud.BindPlayer(player2);
+        }
+    }
+
+    private static void PositionPlayer2LootHudLikeBar(
+        PlayerLootHUD p1Hud,
+        PlayerLootHUD p2Hud,
+        float gapX)
+    {
+        if (p1Hud.transform is not RectTransform p1Rect ||
+            p2Hud.transform is not RectTransform p2Rect)
+        {
+            return;
+        }
+
+        p2Rect.anchorMin = p1Rect.anchorMin;
+        p2Rect.anchorMax = p1Rect.anchorMax;
+        p2Rect.pivot = p1Rect.pivot;
+
+        Vector2 pos = p1Rect.anchoredPosition;
+        float width = p1Rect.rect.width > 0f ? p1Rect.rect.width : p1Rect.sizeDelta.x;
+        pos.x = pos.x < 0f ? -pos.x : pos.x + width + gapX;
+        p2Rect.anchoredPosition = pos;
     }
 
     private GameObject ResolveCharacterPrefab(int characterIndex)

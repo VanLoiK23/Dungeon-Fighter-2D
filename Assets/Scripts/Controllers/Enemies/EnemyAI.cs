@@ -40,6 +40,11 @@ public class EnemyAI : MonoBehaviour
     public Canvas healthCanvas; // Kéo EnemyHealthCanvas vào đây
     public Image healthFill;
 
+    [Header("Loot Drop (PvE Only)")]
+    [SerializeField] private LootTable lootTable;
+    [SerializeField] private bool overrideDifficultyForTest = false;
+    [SerializeField] private PvEDifficulty testDifficulty = PvEDifficulty.Easy;
+
     void Start()
     {
         currentHealth = maxHealth;
@@ -240,19 +245,45 @@ public class EnemyAI : MonoBehaviour
         }
     }
 
+    void OnDisable()
+    {
+        CancelInvoke();
+        StopAllCoroutines();
+    }
+
     void Die()
     {
+        if (isDead) return;
+
         isDead = true;
         CancelInvoke(nameof(DealDamageToPlayer));
         isAttacking = false;
 
-        anim.SetBool("isDead", true);
-        rb.linearVelocity = Vector2.zero;
-        GetComponent<Collider2D>().enabled = false;
+        if (anim != null) anim.SetBool("isDead", true);
+        if (rb != null) rb.linearVelocity = Vector2.zero;
+
+        Collider2D enemyCollider = GetComponent<Collider2D>();
+        if (enemyCollider != null) enemyCollider.enabled = false;
 
         if (healthCanvas != null) healthCanvas.enabled = false;
+
+        if (lootTable != null && !GameSelectionData.IsPvpModeActive())
+        {
+            PvEDifficulty difficulty = overrideDifficultyForTest ? testDifficulty : GameSelectionData.Difficulty;
+            lootTable.TryDropLoot(transform.position, difficulty);
+        }
 
         this.enabled = false;
         Destroy(gameObject, 3f);
     }
+
+    public void ConfigureLootDrop(LootTable overrideTable, bool overrideDiff, PvEDifficulty diff)
+{
+    if (overrideTable != null)
+    {
+        lootTable = overrideTable;
+    }
+    overrideDifficultyForTest = overrideDiff;
+    testDifficulty = diff;
+}
 }

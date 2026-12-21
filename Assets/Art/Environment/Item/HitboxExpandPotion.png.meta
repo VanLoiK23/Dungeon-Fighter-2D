@@ -1,0 +1,2041 @@
+fileFormatVersion: 2
+guid: 1407ee513c580ee4d8e7852698d58990
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -5890100533355252
+    second: HitboxExpandPotion_0
+  - first:
+      213: -3954277524380070303
+    second: HitboxExpandPotion_1
+  - first:
+      213: -6602938755321079210
+    second: HitboxExpandPotion_2
+  - first:
+      213: -396492953627830317
+    second: HitboxExpandPotion_3
+  - first:
+      213: 9202323602345058225
+    second: HitboxExpandPotion_4
+  - first:
+      213: 8355868458412015795
+    second: HitboxExpandPotion_5
+  - first:
+      213: -2900296876653311171
+    second: HitboxExpandPotion_6
+  - first:
+      213: -8237754486825182079
+    second: HitboxExpandPotion_7
+  - first:
+      213: -5772684677533150624
+    second: HitboxExpandPotion_8
+  - first:
+      213: -7304376008564625277
+    second: HitboxExpandPotion_9
+  - first:
+      213: -3320558523119939699
+    second: HitboxExpandPotion_10
+  - first:
+      213: -2166278422674760640
+    second: HitboxExpandPotion_11
+  - first:
+      213: -7300595674121472526
+    second: HitboxExpandPotion_12
+  - first:
+      213: -6137166287821373511
+    second: HitboxExpandPotion_13
+  - first:
+      213: 7486216265132082939
+    second: HitboxExpandPotion_14
+  - first:
+      213: -383240161457642236
+    second: HitboxExpandPotion_15
+  - first:
+      213: 5159862802588330648
+    second: HitboxExpandPotion_16
+  - first:
+      213: 6630526893163038980
+    second: HitboxExpandPotion_17
+  - first:
+      213: -4921324755055077425
+    second: HitboxExpandPotion_18
+  - first:
+      213: 2426055276170438882
+    second: HitboxExpandPotion_19
+  - first:
+      213: -3226190626914840947
+    second: HitboxExpandPotion_20
+  - first:
+      213: 1090569166697863418
+    second: HitboxExpandPotion_21
+  - first:
+      213: -8384618895181813674
+    second: HitboxExpandPotion_22
+  - first:
+      213: -4852579190645505334
+    second: HitboxExpandPotion_23
+  - first:
+      213: 442131321950792535
+    second: HitboxExpandPotion_24
+  - first:
+      213: -6828132710826388104
+    second: HitboxExpandPotion_25
+  - first:
+      213: 356254413286012621
+    second: HitboxExpandPotion_26
+  - first:
+      213: -3342300215780848481
+    second: HitboxExpandPotion_27
+  - first:
+      213: 2369405240910425162
+    second: HitboxExpandPotion_28
+  - first:
+      213: -3204122399778152369
+    second: HitboxExpandPotion_29
+  - first:
+      213: 4744620777223763559
+    second: HitboxExpandPotion_30
+  - first:
+      213: -3038302036256558794
+    second: HitboxExpandPotion_31
+  - first:
+      213: 6446396738632040885
+    second: HitboxExpandPotion_32
+  - first:
+      213: -8318835684195963168
+    second: HitboxExpandPotion_33
+  - first:
+      213: 473729064532414833
+    second: HitboxExpandPotion_34
+  - first:
+      213: 2241823763701033849
+    second: HitboxExpandPotion_35
+  - first:
+      213: -3492084022624631988
+    second: HitboxExpandPotion_36
+  - first:
+      213: 6467381869185017036
+    second: HitboxExpandPotion_37
+  - first:
+      213: 6831036949304818009
+    second: HitboxExpandPotion_38
+  - first:
+      213: -1277379665394292831
+    second: HitboxExpandPotion_39
+  - first:
+      213: 6740702683321571563
+    second: HitboxExpandPotion_40
+  - first:
+      213: -6203864057834996141
+    second: HitboxExpandPotion_41
+  - first:
+      213: 4832992892841335929
+    second: HitboxExpandPotion_42
+  - first:
+      213: -5971747701766013900
+    second: HitboxExpandPotion_43
+  - first:
+      213: 9127672043174740228
+    second: HitboxExpandPotion_44
+  - first:
+      213: -7898326754604144310
+    second: HitboxExpandPotion_45
+  - first:
+      213: -6552034923495068579
+    second: HitboxExpandPotion_46
+  - first:
+      213: 5126961099615257224
+    second: HitboxExpandPotion_47
+  - first:
+      213: -1580431406810796400
+    second: HitboxExpandPotion_48
+  - first:
+      213: -7128966895337464857
+    second: HitboxExpandPotion_49
+  - first:
+      213: 8406654337869333235
+    second: HitboxExpandPotion_50
+  - first:
+      213: -8063561247744169648
+    second: HitboxExpandPotion_51
+  - first:
+      213: -5380755433309682577
+    second: HitboxExpandPotion_52
+  - first:
+      213: -4707677870508540230
+    second: HitboxExpandPotion_53
+  - first:
+      213: 3343358997574593863
+    second: HitboxExpandPotion_54
+  - first:
+      213: -4945521647210149520
+    second: HitboxExpandPotion_55
+  - first:
+      213: -6272159746171163743
+    second: HitboxExpandPotion_56
+  - first:
+      213: -4244587548492414878
+    second: HitboxExpandPotion_57
+  - first:
+      213: 6133111800200184016
+    second: HitboxExpandPotion_58
+  - first:
+      213: -5061352681819350484
+    second: HitboxExpandPotion_59
+  - first:
+      213: -7543185771303885093
+    second: HitboxExpandPotion_60
+  - first:
+      213: -6914540015837655235
+    second: HitboxExpandPotion_61
+  - first:
+      213: -8588944790230580601
+    second: HitboxExpandPotion_62
+  - first:
+      213: -6015110501959128145
+    second: HitboxExpandPotion_63
+  - first:
+      213: -751357819613739383
+    second: HitboxExpandPotion_64
+  - first:
+      213: 1671931987513319817
+    second: HitboxExpandPotion_65
+  - first:
+      213: 47745394178686237
+    second: HitboxExpandPotion_66
+  - first:
+      213: 2680767346753747292
+    second: HitboxExpandPotion_67
+  - first:
+      213: -7461682285014622363
+    second: HitboxExpandPotion_68
+  - first:
+      213: 8835695650898325381
+    second: HitboxExpandPotion_69
+  - first:
+      213: 8484758269729725010
+    second: HitboxExpandPotion_70
+  - first:
+      213: -7425764420430681285
+    second: HitboxExpandPotion_71
+  - first:
+      213: -2316150751852518882
+    second: HitboxExpandPotion_72
+  - first:
+      213: -5362643132931291261
+    second: HitboxExpandPotion_73
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 1000
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: HitboxExpandPotion_0
+      rect:
+        serializedVersion: 2
+        x: 168
+        y: 77
+        width: 691
+        height: 879
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0d940a1cf21beff0800000000000000
+      internalID: -5890100533355252
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HitboxExpandPotion_1
+      rect:
+        serializedVersion: 2
+        x: 563
+        y: 1006
+        width: 44
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16ec300da859f19c0800000000000000
+      internalID: -3954277524380070303
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HitboxExpandPotion_2
+      rect:
+        serializedVersion: 2
+        x: 638
+        y: 1010
+        width: 22
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65a5d679f26ad54a0800000000000000
+      internalID: -6602938755321079210
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HitboxExpandPotion_3
+      rect:
+        serializedVersion: 2
+        x: 791
+        y: 1008
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d7511762cf5f7af0800000000000000
+      internalID: -396492953627830317
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HitboxExpandPotion_4
+      rect:
+        serializedVersion: 2
+        x: 793
+        y: 1012
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1bf58f17f8835bf70800000000000000
+      internalID: 9202323602345058225
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HitboxExpandPotion_5
+      rect:
+        serializedVersion: 2
+        x: 801
+        y: 1015
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b00a85771206f370800000000000000
+      internalID: 8355868458412015795
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HitboxExpandPotion_6
+      rect:
+        serializedVersion: 2
+        x: 808
+        y: 1009
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3b87eb6b5310c7d0800000000000000
+      internalID: -2900296876653311171
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HitboxExpandPotion_7
+      rect:
+        serializedVersion: 2
+        x: 822
+        y: 1015
+        width: 22
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18c97e190fd9dad80800000000000000
+      internalID: -8237754486825182079
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HitboxExpandPotion_8
+      rect:
+        serializedVersion: 2
+        x: 840
+        y: 992
+        width: 25
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 062db4beedd43efa0800000000000000
+      internalID: -5772684677533150624
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HitboxExpandPotion_9
+      rect:
+        serializedVersion: 2
+        x: 863
+        y: 1015
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 380be9f68b4a1aa90800000000000000
+      internalID: -7304376008564625277
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HitboxExpandPotion_10
+      rect:
+        serializedVersion: 2
+        x: 863
+        y: 1009
+        width: 14
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8f4a85cd910be1d0800000000000000
+      internalID: -3320558523119939699
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HitboxExpandPotion_11
+      rect:
+        serializedVersion: 2
+        x: 876
+        y: 1006
+        width: 22
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04c90e38045dfe1e0800000000000000
+      internalID: -2166278422674760640
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HitboxExpandPotion_12
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 1011
+        width: 24
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f57c332ae21faa90800000000000000
+      internalID: -7300595674121472526
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HitboxExpandPotion_13
+      rect:
+        serializedVersion: 2
+        x: 919
+        y: 1003
+        width: 26
+        height: 21
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9bf77eef6c764daa0800000000000000
+      internalID: -6137166287821373511
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HitboxExpandPotion_14
+      rect:
+        serializedVersion: 2
+        x: 926
+        y: 1003
+        width: 28
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf603fa870264e760800000000000000
+      internalID: 7486216265132082939
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HitboxExpandPotion_15
+      rect:
+        serializedVersion: 2
+        x: 946
+        y: 1018
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40567a88a157eaaf0800000000000000
+      internalID: -383240161457642236
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HitboxExpandPotion_16
+      rect:
+        serializedVersion: 2
+        x: 949
+        y: 990
+        width: 20
+        height: 26
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89a670e71e38b9740800000000000000
+      internalID: 5159862802588330648
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HitboxExpandPotion_17
+      rect:
+        serializedVersion: 2
+        x: 951
+        y: 1013
+        width: 17
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40948ac441d540c50800000000000000
+      internalID: 6630526893163038980
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HitboxExpandPotion_18
+      rect:
+        serializedVersion: 2
+        x: 961
+        y: 965
+        width: 32
+        height: 59
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc71b96a531f3bbb0800000000000000
+      internalID: -4921324755055077425
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HitboxExpandPotion_19
+      rect:
+        serializedVersion: 2
+        x: 977
+        y: 1014
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e8e99d7b641ba120800000000000000
+      internalID: 2426055276170438882
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HitboxExpandPotion_20
+      rect:
+        serializedVersion: 2
+        x: 984
+        y: 907
+        width: 39
+        height: 117
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8ecb09c7b44a33d0800000000000000
+      internalID: -3226190626914840947
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HitboxExpandPotion_21
+      rect:
+        serializedVersion: 2
+        x: 1007
+        y: 1013
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af8150801ea722f00800000000000000
+      internalID: 1090569166697863418
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HitboxExpandPotion_22
+      rect:
+        serializedVersion: 2
+        x: 569
+        y: 996
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 658e8a7d989d3ab80800000000000000
+      internalID: -8384618895181813674
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HitboxExpandPotion_23
+      rect:
+        serializedVersion: 2
+        x: 578
+        y: 991
+        width: 18
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac24f19afec28acb0800000000000000
+      internalID: -4852579190645505334
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HitboxExpandPotion_24
+      rect:
+        serializedVersion: 2
+        x: 603
+        y: 1001
+        width: 13
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75b63f44814c22600800000000000000
+      internalID: 442131321950792535
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HitboxExpandPotion_25
+      rect:
+        serializedVersion: 2
+        x: 606
+        y: 994
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 875d7fbf9799d31a0800000000000000
+      internalID: -6828132710826388104
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HitboxExpandPotion_26
+      rect:
+        serializedVersion: 2
+        x: 615
+        y: 991
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc6f399508ba1f400800000000000000
+      internalID: 356254413286012621
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HitboxExpandPotion_27
+      rect:
+        serializedVersion: 2
+        x: 620
+        y: 999
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9ccba979a3cd91d0800000000000000
+      internalID: -3342300215780848481
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HitboxExpandPotion_28
+      rect:
+        serializedVersion: 2
+        x: 825
+        y: 994
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4c2a615381d1e020800000000000000
+      internalID: 2369405240910425162
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HitboxExpandPotion_29
+      rect:
+        serializedVersion: 2
+        x: 862
+        y: 996
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f40e95057aba883d0800000000000000
+      internalID: -3204122399778152369
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HitboxExpandPotion_30
+      rect:
+        serializedVersion: 2
+        x: 868
+        y: 993
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7663c54757748d140800000000000000
+      internalID: 4744620777223763559
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HitboxExpandPotion_31
+      rect:
+        serializedVersion: 2
+        x: 880
+        y: 1000
+        width: 16
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 631f4984568c5d5d0800000000000000
+      internalID: -3038302036256558794
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HitboxExpandPotion_32
+      rect:
+        serializedVersion: 2
+        x: 881
+        y: 994
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b14667eda3367950800000000000000
+      internalID: 6446396738632040885
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HitboxExpandPotion_33
+      rect:
+        serializedVersion: 2
+        x: 919
+        y: 983
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0eee7a2350f8d8c80800000000000000
+      internalID: -8318835684195963168
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HitboxExpandPotion_34
+      rect:
+        serializedVersion: 2
+        x: 931
+        y: 979
+        width: 20
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1719b330316039600800000000000000
+      internalID: 473729064532414833
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HitboxExpandPotion_35
+      rect:
+        serializedVersion: 2
+        x: 938
+        y: 1000
+        width: 12
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97bed6cd5de8c1f10800000000000000
+      internalID: 2241823763701033849
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HitboxExpandPotion_36
+      rect:
+        serializedVersion: 2
+        x: 591
+        y: 991
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4344a15510a98fc0800000000000000
+      internalID: -3492084022624631988
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HitboxExpandPotion_37
+      rect:
+        serializedVersion: 2
+        x: 832
+        y: 990
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc4239b5b81c0c950800000000000000
+      internalID: 6467381869185017036
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HitboxExpandPotion_38
+      rect:
+        serializedVersion: 2
+        x: 932
+        y: 933
+        width: 45
+        height: 58
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 959b1eab9e7bcce50800000000000000
+      internalID: 6831036949304818009
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HitboxExpandPotion_39
+      rect:
+        serializedVersion: 2
+        x: 933
+        y: 991
+        width: 12
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a7add056f5d54ee0800000000000000
+      internalID: -1277379665394292831
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HitboxExpandPotion_40
+      rect:
+        serializedVersion: 2
+        x: 910
+        y: 977
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be897ef6069cb8d50800000000000000
+      internalID: 6740702683321571563
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HitboxExpandPotion_41
+      rect:
+        serializedVersion: 2
+        x: 921
+        y: 954
+        width: 23
+        height: 30
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35e7ee5428277e9a0800000000000000
+      internalID: -6203864057834996141
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HitboxExpandPotion_42
+      rect:
+        serializedVersion: 2
+        x: 941
+        y: 975
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97c9bc30e6d321340800000000000000
+      internalID: 4832992892841335929
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HitboxExpandPotion_43
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 621
+        width: 20
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43c3bfbda17102da0800000000000000
+      internalID: -5971747701766013900
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HitboxExpandPotion_44
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 631
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 401c1bfdc510cae70800000000000000
+      internalID: 9127672043174740228
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HitboxExpandPotion_45
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 617
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a492bdfe9a1836290800000000000000
+      internalID: -7898326754604144310
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HitboxExpandPotion_46
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 582
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5c6f1583fe7215a0800000000000000
+      internalID: -6552034923495068579
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HitboxExpandPotion_47
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 582
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88240dfc4ff962740800000000000000
+      internalID: 5126961099615257224
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HitboxExpandPotion_48
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 584
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09eeb2d420e211ae0800000000000000
+      internalID: -1580431406810796400
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HitboxExpandPotion_49
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 588
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7eb14eb2162d01d90800000000000000
+      internalID: -7128966895337464857
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HitboxExpandPotion_50
+      rect:
+        serializedVersion: 2
+        x: 913
+        y: 549
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f2c236749f6aa470800000000000000
+      internalID: 8406654337869333235
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HitboxExpandPotion_51
+      rect:
+        serializedVersion: 2
+        x: 944
+        y: 535
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0596a9b84c9781090800000000000000
+      internalID: -8063561247744169648
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HitboxExpandPotion_52
+      rect:
+        serializedVersion: 2
+        x: 943
+        y: 514
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f64c25e1177b355b0800000000000000
+      internalID: -5380755433309682577
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HitboxExpandPotion_53
+      rect:
+        serializedVersion: 2
+        x: 951
+        y: 522
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: abefe5b4be7faaeb0800000000000000
+      internalID: -4707677870508540230
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HitboxExpandPotion_54
+      rect:
+        serializedVersion: 2
+        x: 953
+        y: 508
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74d2a0f5b4ff56e20800000000000000
+      internalID: 3343358997574593863
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HitboxExpandPotion_55
+      rect:
+        serializedVersion: 2
+        x: 928
+        y: 483
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 079c80da34afd5bb0800000000000000
+      internalID: -4945521647210149520
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HitboxExpandPotion_56
+      rect:
+        serializedVersion: 2
+        x: 981
+        y: 486
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1aba6f231ffc4f8a0800000000000000
+      internalID: -6272159746171163743
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HitboxExpandPotion_57
+      rect:
+        serializedVersion: 2
+        x: 981
+        y: 474
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 260401a0d123815c0800000000000000
+      internalID: -4244587548492414878
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HitboxExpandPotion_58
+      rect:
+        serializedVersion: 2
+        x: 981
+        y: 465
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d040ba00b03d1550800000000000000
+      internalID: 6133111800200184016
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HitboxExpandPotion_59
+      rect:
+        serializedVersion: 2
+        x: 930
+        y: 434
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2adf255d8672c9b0800000000000000
+      internalID: -5061352681819350484
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HitboxExpandPotion_60
+      rect:
+        serializedVersion: 2
+        x: 938
+        y: 436
+        width: 6
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd6a6aaa188315790800000000000000
+      internalID: -7543185771303885093
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HitboxExpandPotion_61
+      rect:
+        serializedVersion: 2
+        x: 108
+        y: 415
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3fc5ca8d7e9a00a0800000000000000
+      internalID: -6914540015837655235
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HitboxExpandPotion_62
+      rect:
+        serializedVersion: 2
+        x: 914
+        y: 416
+        width: 14
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7824dde2830fdc880800000000000000
+      internalID: -8588944790230580601
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HitboxExpandPotion_63
+      rect:
+        serializedVersion: 2
+        x: 918
+        y: 423
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fab210e2ed8068ca0800000000000000
+      internalID: -6015110501959128145
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HitboxExpandPotion_64
+      rect:
+        serializedVersion: 2
+        x: 927
+        y: 420
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98606be3b04a295f0800000000000000
+      internalID: -751357819613739383
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HitboxExpandPotion_65
+      rect:
+        serializedVersion: 2
+        x: 929
+        y: 417
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 981285cc845e33710800000000000000
+      internalID: 1671931987513319817
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HitboxExpandPotion_66
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 396
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1d7eabde20a9a000800000000000000
+      internalID: 47745394178686237
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HitboxExpandPotion_67
+      rect:
+        serializedVersion: 2
+        x: 911
+        y: 402
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5939b4d2bff33520800000000000000
+      internalID: 2680767346753747292
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HitboxExpandPotion_68
+      rect:
+        serializedVersion: 2
+        x: 913
+        y: 397
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56fd0e6de77c27890800000000000000
+      internalID: -7461682285014622363
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HitboxExpandPotion_69
+      rect:
+        serializedVersion: 2
+        x: 91
+        y: 386
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58f22478162be9a70800000000000000
+      internalID: 8835695650898325381
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HitboxExpandPotion_70
+      rect:
+        serializedVersion: 2
+        x: 912
+        y: 388
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25a5c4031baefb570800000000000000
+      internalID: 8484758269729725010
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HitboxExpandPotion_71
+      rect:
+        serializedVersion: 2
+        x: 916
+        y: 385
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3bae7e5a9262f890800000000000000
+      internalID: -7425764420430681285
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HitboxExpandPotion_72
+      rect:
+        serializedVersion: 2
+        x: 879
+        y: 95
+        width: 50
+        height: 50
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e12a395a9216bdfd0800000000000000
+      internalID: -2316150751852518882
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HitboxExpandPotion_73
+      rect:
+        serializedVersion: 2
+        x: 431
+        y: 0
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 387417cab701495b0800000000000000
+      internalID: -5362643132931291261
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 251746f8d24e25044a9ec2c5a45f7b9d
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      HitboxExpandPotion_0: -5890100533355252
+      HitboxExpandPotion_1: -3954277524380070303
+      HitboxExpandPotion_10: -3320558523119939699
+      HitboxExpandPotion_11: -2166278422674760640
+      HitboxExpandPotion_12: -7300595674121472526
+      HitboxExpandPotion_13: -6137166287821373511
+      HitboxExpandPotion_14: 7486216265132082939
+      HitboxExpandPotion_15: -383240161457642236
+      HitboxExpandPotion_16: 5159862802588330648
+      HitboxExpandPotion_17: 6630526893163038980
+      HitboxExpandPotion_18: -4921324755055077425
+      HitboxExpandPotion_19: 2426055276170438882
+      HitboxExpandPotion_2: -6602938755321079210
+      HitboxExpandPotion_20: -3226190626914840947
+      HitboxExpandPotion_21: 1090569166697863418
+      HitboxExpandPotion_22: -8384618895181813674
+      HitboxExpandPotion_23: -4852579190645505334
+      HitboxExpandPotion_24: 442131321950792535
+      HitboxExpandPotion_25: -6828132710826388104
+      HitboxExpandPotion_26: 356254413286012621
+      HitboxExpandPotion_27: -3342300215780848481
+      HitboxExpandPotion_28: 2369405240910425162
+      HitboxExpandPotion_29: -3204122399778152369
+      HitboxExpandPotion_3: -396492953627830317
+      HitboxExpandPotion_30: 4744620777223763559
+      HitboxExpandPotion_31: -3038302036256558794
+      HitboxExpandPotion_32: 6446396738632040885
+      HitboxExpandPotion_33: -8318835684195963168
+      HitboxExpandPotion_34: 473729064532414833
+      HitboxExpandPotion_35: 2241823763701033849
+      HitboxExpandPotion_36: -3492084022624631988
+      HitboxExpandPotion_37: 6467381869185017036
+      HitboxExpandPotion_38: 6831036949304818009
+      HitboxExpandPotion_39: -1277379665394292831
+      HitboxExpandPotion_4: 9202323602345058225
+      HitboxExpandPotion_40: 6740702683321571563
+      HitboxExpandPotion_41: -6203864057834996141
+      HitboxExpandPotion_42: 4832992892841335929
+      HitboxExpandPotion_43: -5971747701766013900
+      HitboxExpandPotion_44: 9127672043174740228
+      HitboxExpandPotion_45: -7898326754604144310
+      HitboxExpandPotion_46: -6552034923495068579
+      HitboxExpandPotion_47: 5126961099615257224
+      HitboxExpandPotion_48: -1580431406810796400
+      HitboxExpandPotion_49: -7128966895337464857
+      HitboxExpandPotion_5: 8355868458412015795
+      HitboxExpandPotion_50: 8406654337869333235
+      HitboxExpandPotion_51: -8063561247744169648
+      HitboxExpandPotion_52: -5380755433309682577
+      HitboxExpandPotion_53: -4707677870508540230
+      HitboxExpandPotion_54: 3343358997574593863
+      HitboxExpandPotion_55: -4945521647210149520
+      HitboxExpandPotion_56: -6272159746171163743
+      HitboxExpandPotion_57: -4244587548492414878
+      HitboxExpandPotion_58: 6133111800200184016
+      HitboxExpandPotion_59: -5061352681819350484
+      HitboxExpandPotion_6: -2900296876653311171
+      HitboxExpandPotion_60: -7543185771303885093
+      HitboxExpandPotion_61: -6914540015837655235
+      HitboxExpandPotion_62: -8588944790230580601
+      HitboxExpandPotion_63: -6015110501959128145
+      HitboxExpandPotion_64: -751357819613739383
+      HitboxExpandPotion_65: 1671931987513319817
+      HitboxExpandPotion_66: 47745394178686237
+      HitboxExpandPotion_67: 2680767346753747292
+      HitboxExpandPotion_68: -7461682285014622363
+      HitboxExpandPotion_69: 8835695650898325381
+      HitboxExpandPotion_7: -8237754486825182079
+      HitboxExpandPotion_70: 8484758269729725010
+      HitboxExpandPotion_71: -7425764420430681285
+      HitboxExpandPotion_72: -2316150751852518882
+      HitboxExpandPotion_73: -5362643132931291261
+      HitboxExpandPotion_8: -5772684677533150624
+      HitboxExpandPotion_9: -7304376008564625277
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

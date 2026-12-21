@@ -1,3 +1,4 @@
+using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.UI; // Bắt buộc phải có để điều khiển Thanh Máu
 
@@ -21,6 +22,7 @@ public class PlayerController : MonoBehaviour
     }
 
     public event System.Action<PlayerController> Died;
+    public event System.Action InventoryOrBuffChanged;
 
     [Header("Player Settings")]
     public bool isPlayer1 = true;
@@ -40,7 +42,7 @@ public class PlayerController : MonoBehaviour
     private Coroutine healthBarShakeCoroutine;
     private Coroutine healthBarFlashCoroutine;
 
-    [Header("PvP Mana & Skill Cooldown")]
+    [Header("Mana & Skill Cooldown")]
     [SerializeField] private float maxMana = 100f;
     [SerializeField] private float startingMana = 100f;
     private float currentMana;
@@ -66,7 +68,7 @@ public class PlayerController : MonoBehaviour
     private int comboHitCount;
     private float lastComboHitTime = -999f;
 
-    [Header("PvP Skill Costs & Cooldowns")]
+    [Header("Skill Costs & Cooldowns")]
     [SerializeField] private float skill1ManaCost = 20f;
     [SerializeField] private float skill2ManaCost = 30f;
     [SerializeField] private float skill3ManaCost = 45f;
@@ -81,17 +83,113 @@ public class PlayerController : MonoBehaviour
 
     public bool IsDead => anim != null && anim.GetBool("isDead");
     public bool IsBlocking => isBlocking;
-    public bool IsInvulnerable => invulTimer > 0f;
+    public bool IsInvulnerable => invulTimer > 0f || potionInvulTimer > 0f;
     public bool IsPvpManaEnabled => GameSelectionData.IsPvpSceneActive();
     public float CurrentMana => currentMana;
     public float MaxMana => maxMana;
+    public RandomPotionBuffType HeldRandomPotion =>
+        selectedBuffSlot != RandomPotionBuffType.None ? selectedBuffSlot : GetFirstAvailableBuffSlot();
+    public RandomPotionBuffType SelectedBuffSlot => selectedBuffSlot;
+    public float BuffActivateCountdown => pendingBuffActivateTimer;
+    public float BuffActivateDelay => Mathf.Max(0.1f, buffAutoActivateDelay);
+    public bool IsBuffSelectionPending => selectedBuffSlot != RandomPotionBuffType.None && pendingBuffActivateTimer > 0f;
+    public int DamageBoostPotions => damageBoostPotions;
+    public int HitboxExpandPotions => hitboxExpandPotions;
+    public int InvulnerablePotions => invulnerablePotions;
+    public int TotalBuffPotions => damageBoostPotions + hitboxExpandPotions + invulnerablePotions;
+    public float DamageBoostRemaining => damageBoostTimer;
+    public float HitboxExpandRemaining => hitboxExpandTimer;
+    public float PotionInvulRemaining => potionInvulTimer;
+    public int FullHealthPotions => fullHealthPotions;
+    public int FullManaPotions => fullManaPotions;
+    public int ReviveCoins => reviveCoins;
+    public int RevivesUsedThisStage => revivesUsedThisStage;
+    public int RemainingRevives => Mathf.Max(0, maxRevivesPerStage - revivesUsedThisStage);
+    public bool IsDamageBoostActive => damageBoostTimer > 0f;
+    public bool IsHitboxExpandActive => hitboxExpandTimer > 0f;
+    public bool IsPotionInvulnerableActive => potionInvulTimer > 0f;
+    public float DamageMultiplier => IsDamageBoostActive ? Mathf.Max(1f, damageBoostMultiplier) : 1f;
+    public KeyCode UseRandomPotionKey => useRandomPotionKey;
+    public KeyCode UseFullHpKey => useFullHpKey;
+    public KeyCode UseFullMpKey => useFullMpKey;
+    public KeyCode ReviveKey => reviveKey;
 
     [Header("Damage Settings")]
     public int trapDamage = 20; // Số máu bị trừ khi đụng bẫy
     public float invulnerableTime = 1f; // Thời gian bất tử chớp nháy sau khi bị thương
     private float invulTimer = 0f;
+    private float potionInvulTimer = 0f;
 
     private float knockbackTimer = 0f;
+
+    [Header("PvE Loot Inventory & Keybinds")]
+    [Tooltip("Bật để giữ nguyên 4 phím item bên dưới theo Inspector, không tự đổi theo P1/P2.")]
+    [SerializeField] private bool overrideItemKeybinds = false;
+    [SerializeField] private KeyCode useRandomPotionKey = KeyCode.Q;
+    [SerializeField] private KeyCode useFullHpKey = KeyCode.E;
+    [SerializeField] private KeyCode useFullMpKey = KeyCode.F;
+    [SerializeField] private KeyCode reviveKey = KeyCode.R;
+
+    [Header("Player 2 Item Keybind Defaults (Không trùng Keypad1..6)")]
+    [SerializeField] private KeyCode p2UseRandomPotionKey = KeyCode.Alpha0;
+    [SerializeField] private KeyCode p2UseFullHpKey = KeyCode.Alpha2;
+    [SerializeField] private KeyCode p2UseFullMpKey = KeyCode.Alpha3;
+    [SerializeField] private KeyCode p2ReviveKey = KeyCode.Alpha9;
+
+    [Header("Inventory Settings")]
+    [SerializeField] private bool overwriteHeldPotion = false;
+    [SerializeField, Min(1)] private int maxBuffPotionsPerType = 99;
+    [SerializeField, Min(0)] private int startingReviveCoins = 0;
+    [SerializeField, Min(1)] private int maxFullPotions = 99;
+    [SerializeField] private bool allowUsePotionAtFull = false;
+
+    [Header("PvE Buff Cycle & Auto-Activate")]
+    [Tooltip("Thời gian dừng trên ô buff trước khi tự động kích hoạt (giây).")]
+    [SerializeField, Min(0.1f)] private float buffAutoActivateDelay = 3f;
+
+    [Header("PvE Buff Settings")]
+    [SerializeField, Min(1f)] private float damageBoostMultiplier = 2f;
+    [SerializeField, Min(0.5f)] private float damageBoostDuration = 10f;
+    [SerializeField] private Vector2 hitboxExpandScale = new Vector2(1.6f, 1.35f);
+    [SerializeField] private float hitboxExpandForwardOffset = 0f;
+    [SerializeField, Min(0.5f)] private float hitboxExpandDuration = 10f;
+    [SerializeField, Min(0.5f)] private float invulnerableBuffDuration = 6f;
+    [SerializeField] private BoxCollider2D[] combatHitboxColliders;
+
+    [Header("PvE Revive Storage (Dành cho bước hồi sinh sau)")]
+    [SerializeField, Min(0)] private int maxRevivesPerStage = 3;
+
+    private struct HitboxOriginalState
+    {
+        public BoxCollider2D collider;
+        public Vector2 originalSize;
+        public Vector2 originalOffset;
+    }
+
+    private static readonly string[] DefaultCombatHitboxNames =
+    {
+        "Hitbox_Attack1",
+        "Hitbox_Attack2",
+        "Hitbox_Attack3",
+        "Hitbox_Skill1",
+        "Hitbox_Skill2",
+        "Hitbox_Skill3"
+    };
+
+    private readonly List<HitboxOriginalState> hitboxCache = new List<HitboxOriginalState>(6);
+    private int damageBoostPotions;
+    private int hitboxExpandPotions;
+    private int invulnerablePotions;
+    private RandomPotionBuffType selectedBuffSlot = RandomPotionBuffType.None;
+    private float pendingBuffActivateTimer;
+    private int fullHealthPotions;
+    private int fullManaPotions;
+    private int reviveCoins;
+    private int revivesUsedThisStage;
+    private float damageBoostTimer;
+    private float hitboxExpandTimer;
+    private bool isHitboxExpanded;
+    private Coroutine flashCoroutine;
 
     [Header("Combo System (Video Method)")]
     public bool canReceiveInput = true;
@@ -160,6 +258,14 @@ public class PlayerController : MonoBehaviour
         }
     }
 
+    void OnDisable()
+    {
+        CancelInvoke();
+        StopAllCoroutines();
+        ClearCoroutineReferences();
+        ResetActiveBuffsAndHitboxes();
+    }
+
     void OnDestroy()
     {
         if (instance == this)
@@ -208,10 +314,22 @@ public class PlayerController : MonoBehaviour
         }
         UpdateHealthUI(false);
 
-        // Khởi tạo mana (chỉ dùng cho map PvP)
+        // Khởi tạo mana (PvP dùng startingMana, PvE bắt đầu với maxMana)
         currentMana = IsPvpManaEnabled ? Mathf.Clamp(startingMana, 0f, maxMana) : maxMana;
         InitializeManaBarReferences();
         UpdateManaUI(false);
+
+        CacheCombatHitboxes();
+        reviveCoins = GameSelectionData.IsPvpModeActive() ? 0 : Mathf.Max(0, startingReviveCoins);
+        revivesUsedThisStage = 0;
+        NotifyInventoryOrBuffChanged();
+    }
+
+    public void SetPlayerSlot(int playerSlot)
+    {
+        isPlayer1 = playerSlot != 2;
+        AssignInputs();
+        NotifyInventoryOrBuffChanged();
     }
 
     void AssignInputs()
@@ -242,11 +360,45 @@ public class PlayerController : MonoBehaviour
             raseganKey = KeyCode.Keypad2;
             dashKey = KeyCode.Keypad3;
         }
+
+        AssignItemKeybinds();
+    }
+
+    private void AssignItemKeybinds()
+    {
+        if (overrideItemKeybinds)
+        {
+            return;
+        }
+
+        if (isPlayer1)
+        {
+            if (useRandomPotionKey == KeyCode.None) useRandomPotionKey = KeyCode.Q;
+            if (useFullHpKey == KeyCode.None) useFullHpKey = KeyCode.E;
+            if (useFullMpKey == KeyCode.None) useFullMpKey = KeyCode.F;
+            if (reviveKey == KeyCode.None) reviveKey = KeyCode.R;
+            return;
+        }
+
+        // Chỉ đổi sang phím mặc định của P2 khi đang để None hoặc đang là mặc định P1 từ prefab,
+        // giữ nguyên nếu người dùng đã chỉnh tay trong Inspector.
+        if (useRandomPotionKey == KeyCode.None || useRandomPotionKey == KeyCode.Q)
+            useRandomPotionKey = p2UseRandomPotionKey;
+        if (useFullHpKey == KeyCode.None || useFullHpKey == KeyCode.E)
+            useFullHpKey = p2UseFullHpKey;
+        if (useFullMpKey == KeyCode.None || useFullMpKey == KeyCode.F)
+            useFullMpKey = p2UseFullMpKey;
+        if (reviveKey == KeyCode.None || reviveKey == KeyCode.R)
+            reviveKey = p2ReviveKey;
     }
 
     void Update()
     {
-        if (anim.GetBool("isDead")) return;
+        if (anim == null || anim.GetBool("isDead")) return;
+
+        UpdateBuffTimers();
+        HandleLootAndPotionInputs();
+
         if (isTeleporting) return;
 
         if (Input.GetKeyDown(jumpKey))
@@ -413,7 +565,7 @@ public class PlayerController : MonoBehaviour
 
     private void OnTriggerEnter2D(Collider2D collision)
     {
-        if (collision.CompareTag("Trap") && invulTimer <= 0f)
+        if (collision != null && collision.CompareTag("Trap") && !IsInvulnerable)
         {
             TakeDamage(trapDamage, collision.gameObject);
         }
@@ -438,8 +590,8 @@ public class PlayerController : MonoBehaviour
             return DamageHitResult.Ignored;
         }
 
-        if (anim.GetBool("isDead")) return DamageHitResult.Ignored;
-        if (invulTimer > 0f) return DamageHitResult.Ignored;
+        if (anim == null || anim.GetBool("isDead")) return DamageHitResult.Ignored;
+        if (IsInvulnerable) return DamageHitResult.Ignored;
         if (isBlocking) return DamageHitResult.Blocked;
         if (isTeleporting) CancelTeleport();
 
@@ -448,10 +600,15 @@ public class PlayerController : MonoBehaviour
         UpdateHealthUI();
         TriggerHealthBarHitEffects();
 
-        StartCoroutine(FlashRoutine());
+        if (flashCoroutine != null)
+        {
+            StopCoroutine(flashCoroutine);
+        }
+        flashCoroutine = StartCoroutine(FlashRoutine());
         if (currentHealth <= 0)
         {
             currentHealth = 0;
+            UpdateHealthUI(false);
             Die();
         }
         else
@@ -485,6 +642,12 @@ public class PlayerController : MonoBehaviour
 
     private System.Collections.IEnumerator FlashRoutine()
     {
+        if (spriteRend == null)
+        {
+            flashCoroutine = null;
+            yield break;
+        }
+
         // Vòng lặp chạy chừng nào thời gian bất tử (invulTimer) vẫn còn
         while (invulTimer > 0f)
         {
@@ -501,6 +664,7 @@ public class PlayerController : MonoBehaviour
 
         // Đảm bảo chắc chắn nhân vật về lại màu bình thường khi vòng lặp kết thúc
         spriteRend.color = Color.white;
+        flashCoroutine = null;
     }
 
     private void UpdateHealthUI(bool animateDamageTrail = true)
@@ -984,22 +1148,19 @@ public class PlayerController : MonoBehaviour
         float skillCooldown,
         ref float nextSkillReadyTime)
     {
-        if (IsPvpManaEnabled)
+        if (Time.time < nextAnySkillReadyTime || Time.time < nextSkillReadyTime)
         {
-            if (Time.time < nextAnySkillReadyTime || Time.time < nextSkillReadyTime)
-            {
-                return;
-            }
-
-            if (!SpendMana(manaCost))
-            {
-                TriggerManaInsufficientFeedback();
-                return;
-            }
-
-            nextSkillReadyTime = Time.time + skillCooldown;
-            nextAnySkillReadyTime = Time.time + globalSkillCooldown;
+            return;
         }
+
+        if (!SpendMana(manaCost))
+        {
+            TriggerManaInsufficientFeedback();
+            return;
+        }
+
+        nextSkillReadyTime = Time.time + skillCooldown;
+        nextAnySkillReadyTime = Time.time + globalSkillCooldown;
 
         anim.SetTrigger(triggerName);
         rb.linearVelocity = new Vector2(0, rb.linearVelocity.y);
@@ -1054,11 +1215,602 @@ public class PlayerController : MonoBehaviour
         }
     }
 
+    public int GetModifiedDamage(int baseDamage)
+    {
+        if (baseDamage <= 0)
+        {
+            return 0;
+        }
+
+        return Mathf.Max(1, Mathf.RoundToInt(baseDamage * DamageMultiplier));
+    }
+
+    public void RestoreHealth(int amount)
+    {
+        if (amount <= 0 || IsDead)
+        {
+            return;
+        }
+
+        currentHealth = Mathf.Clamp(currentHealth + amount, 0, maxHealth);
+        UpdateHealthUI(false);
+    }
+
+    public void RestoreMana(float amount)
+    {
+        if (amount <= 0f || IsDead)
+        {
+            return;
+        }
+
+        GainMana(amount);
+    }
+
+    public void AddReviveCoins(int amount)
+    {
+        if (amount <= 0 || IsDead || GameSelectionData.IsPvpModeActive())
+        {
+            return;
+        }
+
+        reviveCoins += amount;
+        NotifyInventoryOrBuffChanged();
+    }
+
+    public void AddFullHealthPotions(int amount)
+    {
+        if (amount <= 0 || IsDead || GameSelectionData.IsPvpModeActive())
+        {
+            return;
+        }
+
+        fullHealthPotions = Mathf.Clamp(fullHealthPotions + amount, 0, maxFullPotions);
+        NotifyInventoryOrBuffChanged();
+    }
+
+    public void AddFullManaPotions(int amount)
+    {
+        if (amount <= 0 || IsDead || GameSelectionData.IsPvpModeActive())
+        {
+            return;
+        }
+
+        fullManaPotions = Mathf.Clamp(fullManaPotions + amount, 0, maxFullPotions);
+        NotifyInventoryOrBuffChanged();
+    }
+
+    private static readonly RandomPotionBuffType[] BuffCycleOrder =
+    {
+        RandomPotionBuffType.DamageBoost,
+        RandomPotionBuffType.HitboxExpand,
+        RandomPotionBuffType.Invulnerable
+    };
+
+    public int GetBuffPotionCount(RandomPotionBuffType buffType)
+    {
+        switch (buffType)
+        {
+            case RandomPotionBuffType.DamageBoost:
+                return damageBoostPotions;
+            case RandomPotionBuffType.HitboxExpand:
+                return hitboxExpandPotions;
+            case RandomPotionBuffType.Invulnerable:
+                return invulnerablePotions;
+            default:
+                return 0;
+        }
+    }
+
+    private void SetBuffPotionCount(RandomPotionBuffType buffType, int value)
+    {
+        int clamped = Mathf.Clamp(value, 0, Mathf.Max(1, maxBuffPotionsPerType));
+        switch (buffType)
+        {
+            case RandomPotionBuffType.DamageBoost:
+                damageBoostPotions = clamped;
+                break;
+            case RandomPotionBuffType.HitboxExpand:
+                hitboxExpandPotions = clamped;
+                break;
+            case RandomPotionBuffType.Invulnerable:
+                invulnerablePotions = clamped;
+                break;
+        }
+    }
+
+    private RandomPotionBuffType GetFirstAvailableBuffSlot()
+    {
+        for (int i = 0; i < BuffCycleOrder.Length; i++)
+        {
+            if (GetBuffPotionCount(BuffCycleOrder[i]) > 0)
+            {
+                return BuffCycleOrder[i];
+            }
+        }
+
+        return RandomPotionBuffType.None;
+    }
+
+    public bool CanStoreRandomPotion(RandomPotionBuffType buffType = RandomPotionBuffType.None)
+    {
+        int maxCount = Mathf.Max(1, maxBuffPotionsPerType);
+        if (buffType != RandomPotionBuffType.None)
+        {
+            return overwriteHeldPotion || GetBuffPotionCount(buffType) < maxCount;
+        }
+
+        return overwriteHeldPotion ||
+               damageBoostPotions < maxCount ||
+               hitboxExpandPotions < maxCount ||
+               invulnerablePotions < maxCount;
+    }
+
+    public bool TryStoreRandomPotion(RandomPotionBuffType buffType, bool forceOverwrite = false)
+    {
+        return TryStoreRandomPotion(buffType, 1, forceOverwrite);
+    }
+
+    public bool TryStoreRandomPotion(RandomPotionBuffType buffType, int amount, bool forceOverwrite = false)
+    {
+        if (buffType == RandomPotionBuffType.None || amount <= 0 || IsDead || GameSelectionData.IsPvpModeActive())
+        {
+            return false;
+        }
+
+        int current = GetBuffPotionCount(buffType);
+        int maxCount = Mathf.Max(1, maxBuffPotionsPerType);
+        if (current >= maxCount && !overwriteHeldPotion && !forceOverwrite)
+        {
+            return false;
+        }
+
+        SetBuffPotionCount(buffType, current + amount);
+        NotifyInventoryOrBuffChanged();
+        return true;
+    }
+
+    public bool TryCycleOrStartBuffSelection()
+    {
+        if (IsDead || isTeleporting || GameSelectionData.IsPvpModeActive())
+        {
+            return false;
+        }
+
+        if (TotalBuffPotions <= 0)
+        {
+            if (selectedBuffSlot != RandomPotionBuffType.None || pendingBuffActivateTimer > 0f)
+            {
+                selectedBuffSlot = RandomPotionBuffType.None;
+                pendingBuffActivateTimer = 0f;
+                NotifyInventoryOrBuffChanged();
+            }
+            return false;
+        }
+
+        int currentIndex = System.Array.IndexOf(BuffCycleOrder, selectedBuffSlot);
+        RandomPotionBuffType nextSlot = RandomPotionBuffType.None;
+
+        for (int offset = 1; offset <= BuffCycleOrder.Length; offset++)
+        {
+            int idx = currentIndex < 0
+                ? (offset - 1) % BuffCycleOrder.Length
+                : (currentIndex + offset) % BuffCycleOrder.Length;
+
+            RandomPotionBuffType candidate = BuffCycleOrder[idx];
+            if (GetBuffPotionCount(candidate) > 0)
+            {
+                nextSlot = candidate;
+                break;
+            }
+        }
+
+        if (nextSlot == RandomPotionBuffType.None)
+        {
+            return false;
+        }
+
+        selectedBuffSlot = nextSlot;
+        pendingBuffActivateTimer = BuffActivateDelay;
+        NotifyInventoryOrBuffChanged();
+        return true;
+    }
+
+    public bool TryUseHeldRandomPotion()
+    {
+        if (IsDead || isTeleporting || GameSelectionData.IsPvpModeActive())
+        {
+            return false;
+        }
+
+        RandomPotionBuffType buffToActivate =
+            selectedBuffSlot != RandomPotionBuffType.None && GetBuffPotionCount(selectedBuffSlot) > 0
+                ? selectedBuffSlot
+                : GetFirstAvailableBuffSlot();
+
+        if (buffToActivate == RandomPotionBuffType.None)
+        {
+            return false;
+        }
+
+        SetBuffPotionCount(buffToActivate, GetBuffPotionCount(buffToActivate) - 1);
+        selectedBuffSlot = RandomPotionBuffType.None;
+        pendingBuffActivateTimer = 0f;
+        ActivateRandomBuff(buffToActivate);
+        NotifyInventoryOrBuffChanged();
+        return true;
+    }
+
+    public bool TryUseFullHealthPotion()
+    {
+        if (IsDead || isTeleporting || GameSelectionData.IsPvpModeActive())
+        {
+            return false;
+        }
+
+        if (fullHealthPotions <= 0)
+        {
+            return false;
+        }
+
+        if (!allowUsePotionAtFull && currentHealth >= maxHealth)
+        {
+            return false;
+        }
+
+        fullHealthPotions--;
+        currentHealth = maxHealth;
+        UpdateHealthUI(false);
+        NotifyInventoryOrBuffChanged();
+        return true;
+    }
+
+    public bool TryUseFullManaPotion()
+    {
+        if (IsDead || isTeleporting || GameSelectionData.IsPvpModeActive())
+        {
+            return false;
+        }
+
+        if (fullManaPotions <= 0)
+        {
+            return false;
+        }
+
+        if (!allowUsePotionAtFull && currentMana >= maxMana)
+        {
+            return false;
+        }
+
+        fullManaPotions--;
+        currentMana = maxMana;
+        UpdateManaUI(false);
+        NotifyInventoryOrBuffChanged();
+        return true;
+    }
+
+    public string GetActiveBuffSummary()
+    {
+        System.Text.StringBuilder builder = new System.Text.StringBuilder();
+        if (damageBoostTimer > 0f)
+        {
+            builder.Append($"DMG x{DamageMultiplier:0.#} ({damageBoostTimer:0.0}s)");
+        }
+
+        if (hitboxExpandTimer > 0f)
+        {
+            if (builder.Length > 0) builder.Append(" | ");
+            builder.Append($"RANGE+ ({hitboxExpandTimer:0.0}s)");
+        }
+
+        if (potionInvulTimer > 0f)
+        {
+            if (builder.Length > 0) builder.Append(" | ");
+            builder.Append($"SHIELD ({potionInvulTimer:0.0}s)");
+        }
+
+        return builder.ToString();
+    }
+
+    private void HandleLootAndPotionInputs()
+    {
+        if (GameSelectionData.IsPvpModeActive())
+        {
+            return;
+        }
+
+        if (Input.GetKeyDown(useRandomPotionKey))
+        {
+            TryCycleOrStartBuffSelection();
+        }
+
+        if (Input.GetKeyDown(useFullHpKey))
+        {
+            TryUseFullHealthPotion();
+        }
+
+        if (Input.GetKeyDown(useFullMpKey))
+        {
+            TryUseFullManaPotion();
+        }
+    }
+
+    private void ActivateRandomBuff(RandomPotionBuffType buffType)
+    {
+        switch (buffType)
+        {
+            case RandomPotionBuffType.DamageBoost:
+                damageBoostTimer = Mathf.Max(damageBoostTimer, damageBoostDuration);
+                break;
+
+            case RandomPotionBuffType.HitboxExpand:
+                ActivateHitboxExpand(hitboxExpandDuration);
+                break;
+
+            case RandomPotionBuffType.Invulnerable:
+                potionInvulTimer = Mathf.Max(potionInvulTimer, invulnerableBuffDuration);
+                break;
+        }
+
+        UpdateBuffVisuals();
+    }
+
+    private void UpdateBuffTimers()
+    {
+        bool changed = false;
+
+        if (selectedBuffSlot != RandomPotionBuffType.None)
+        {
+            if (GetBuffPotionCount(selectedBuffSlot) <= 0)
+            {
+                selectedBuffSlot = RandomPotionBuffType.None;
+                pendingBuffActivateTimer = 0f;
+                changed = true;
+            }
+            else if (pendingBuffActivateTimer > 0f)
+            {
+                pendingBuffActivateTimer = Mathf.Max(0f, pendingBuffActivateTimer - Time.deltaTime);
+                if (pendingBuffActivateTimer <= 0f)
+                {
+                    RandomPotionBuffType buffToActivate = selectedBuffSlot;
+                    SetBuffPotionCount(buffToActivate, GetBuffPotionCount(buffToActivate) - 1);
+                    selectedBuffSlot = RandomPotionBuffType.None;
+                    pendingBuffActivateTimer = 0f;
+                    ActivateRandomBuff(buffToActivate);
+                    changed = true;
+                }
+            }
+        }
+
+        if (damageBoostTimer > 0f)
+        {
+            damageBoostTimer = Mathf.Max(0f, damageBoostTimer - Time.deltaTime);
+            if (damageBoostTimer <= 0f)
+            {
+                changed = true;
+            }
+        }
+
+        if (hitboxExpandTimer > 0f)
+        {
+            hitboxExpandTimer = Mathf.Max(0f, hitboxExpandTimer - Time.deltaTime);
+            if (hitboxExpandTimer <= 0f)
+            {
+                RestoreHitboxes();
+                changed = true;
+            }
+        }
+
+        if (potionInvulTimer > 0f)
+        {
+            potionInvulTimer = Mathf.Max(0f, potionInvulTimer - Time.deltaTime);
+            if (potionInvulTimer <= 0f)
+            {
+                changed = true;
+            }
+        }
+
+        UpdateBuffVisuals();
+        if (changed)
+        {
+            NotifyInventoryOrBuffChanged();
+        }
+    }
+
+    private void UpdateBuffVisuals()
+    {
+        if (spriteRend == null || invulTimer > 0f)
+        {
+            return;
+        }
+
+        if (potionInvulTimer > 0f)
+        {
+            float pulse = 0.5f + 0.5f * Mathf.Sin(Time.time * 16f);
+            spriteRend.color = Color.Lerp(new Color(0.55f, 0.9f, 1f, 0.85f), Color.white, pulse);
+        }
+        else if (damageBoostTimer > 0f)
+        {
+            spriteRend.color = new Color(1f, 0.85f, 0.65f, 1f);
+        }
+        else
+        {
+            spriteRend.color = Color.white;
+        }
+    }
+
+    private void CacheCombatHitboxes()
+    {
+        hitboxCache.Clear();
+        HashSet<BoxCollider2D> seen = new HashSet<BoxCollider2D>();
+
+        if (combatHitboxColliders != null && combatHitboxColliders.Length > 0)
+        {
+            for (int i = 0; i < combatHitboxColliders.Length; i++)
+            {
+                AddHitboxToCache(combatHitboxColliders[i], seen);
+            }
+            return;
+        }
+
+        BoxCollider2D[] allChildBoxes = GetComponentsInChildren<BoxCollider2D>(true);
+        for (int nameIdx = 0; nameIdx < DefaultCombatHitboxNames.Length; nameIdx++)
+        {
+            string expectedName = DefaultCombatHitboxNames[nameIdx];
+            for (int i = 0; i < allChildBoxes.Length; i++)
+            {
+                BoxCollider2D box = allChildBoxes[i];
+                if (box != null && string.Equals(box.gameObject.name, expectedName, System.StringComparison.OrdinalIgnoreCase))
+                {
+                    AddHitboxToCache(box, seen);
+                }
+            }
+        }
+
+        if (hitboxCache.Count == 0)
+        {
+            HitboxDamage[] damageHitboxes = GetComponentsInChildren<HitboxDamage>(true);
+            for (int i = 0; i < damageHitboxes.Length; i++)
+            {
+                if (damageHitboxes[i] != null)
+                {
+                    AddHitboxToCache(damageHitboxes[i].GetComponent<BoxCollider2D>(), seen);
+                }
+            }
+        }
+    }
+
+    private void AddHitboxToCache(BoxCollider2D box, HashSet<BoxCollider2D> seen)
+    {
+        if (box == null || !seen.Add(box))
+        {
+            return;
+        }
+
+        hitboxCache.Add(new HitboxOriginalState
+        {
+            collider = box,
+            originalSize = box.size,
+            originalOffset = box.offset
+        });
+    }
+
+    private void ActivateHitboxExpand(float duration)
+    {
+        if (hitboxCache.Count == 0)
+        {
+            CacheCombatHitboxes();
+        }
+
+        hitboxExpandTimer = Mathf.Max(hitboxExpandTimer, duration);
+        if (!isHitboxExpanded)
+        {
+            isHitboxExpanded = true;
+            ApplyExpandedHitboxes();
+        }
+    }
+
+    private void ApplyExpandedHitboxes()
+    {
+        float facing = transform.localScale.x < 0f ? -1f : 1f;
+
+        for (int i = 0; i < hitboxCache.Count; i++)
+        {
+            HitboxOriginalState entry = hitboxCache[i];
+            if (entry.collider == null)
+            {
+                continue;
+            }
+
+            float scaleX = Mathf.Max(0.1f, hitboxExpandScale.x);
+            float scaleY = Mathf.Max(0.1f, hitboxExpandScale.y);
+
+            entry.collider.size = new Vector2(
+                entry.originalSize.x * scaleX,
+                entry.originalSize.y * scaleY);
+
+            // BoxCollider2D.offset nằm trong local space nên tự lật theo localScale.x của Player.
+            // Giữ đúng dấu của originalOffset.x (chỉ bù chiều nếu child không lật theo localScale.x).
+            float childWorldSign = entry.collider.transform.lossyScale.x < 0f ? -1f : 1f;
+            float facingCompensation = (childWorldSign * facing) >= 0f ? 1f : facing;
+            float localForwardSign = Mathf.Abs(entry.originalOffset.x) > 0.001f
+                ? Mathf.Sign(entry.originalOffset.x)
+                : 1f;
+            float expandedOffsetX =
+                (entry.originalOffset.x * scaleX + hitboxExpandForwardOffset * localForwardSign) * facingCompensation;
+
+            entry.collider.offset = new Vector2(expandedOffsetX, entry.originalOffset.y);
+        }
+    }
+
+    private void RestoreHitboxes()
+    {
+        for (int i = 0; i < hitboxCache.Count; i++)
+        {
+            HitboxOriginalState entry = hitboxCache[i];
+            if (entry.collider != null)
+            {
+                entry.collider.size = entry.originalSize;
+                entry.collider.offset = entry.originalOffset;
+            }
+        }
+
+        isHitboxExpanded = false;
+    }
+
+    private void ResetActiveBuffsAndHitboxes()
+    {
+        selectedBuffSlot = RandomPotionBuffType.None;
+        pendingBuffActivateTimer = 0f;
+        damageBoostTimer = 0f;
+        hitboxExpandTimer = 0f;
+        potionInvulTimer = 0f;
+        invulTimer = 0f;
+
+        if (hitboxCache.Count > 0)
+        {
+            RestoreHitboxes();
+        }
+
+        if (spriteRend != null)
+        {
+            spriteRend.color = Color.white;
+        }
+    }
+
+    private void ClearCoroutineReferences()
+    {
+        teleportCoroutine = null;
+        flashCoroutine = null;
+        healthBarDamageTrailCoroutine = null;
+        healthBarShakeCoroutine = null;
+        healthBarFlashCoroutine = null;
+        manaBarDamageTrailCoroutine = null;
+        manaBarShakeCoroutine = null;
+        manaBarFlashCoroutine = null;
+    }
+
+    private void NotifyInventoryOrBuffChanged()
+    {
+        InventoryOrBuffChanged?.Invoke();
+    }
+
     public void Die()
     {
+        FinalizeDeath();
+    }
+
+    private void FinalizeDeath()
+    {
         if (isTeleporting) CancelTeleport();
-        anim.SetBool("isDead", true);
-        rb.linearVelocity = Vector2.zero;
+
+        CancelInvoke();
+        StopAllCoroutines();
+        ClearCoroutineReferences();
+        ResetActiveBuffsAndHitboxes();
+
+        if (anim != null) anim.SetBool("isDead", true);
+        if (rb != null) rb.linearVelocity = Vector2.zero;
+
         this.enabled = false; // Tắt script 
         Died?.Invoke(this);
 

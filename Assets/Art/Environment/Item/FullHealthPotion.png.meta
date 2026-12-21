@@ -1,0 +1,211 @@
+fileFormatVersion: 2
+guid: 1df1c7ddecd427844a1ec73c7f2e93b1
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -9000154533414871864
+    second: FullHealthPotion_0
+  - first:
+      213: 6296932807104503565
+    second: FullHealthPotion_1
+  - first:
+      213: -72406697404762297
+    second: FullHealthPotion_2
+  - first:
+      213: -5100049585469649352
+    second: FullHealthPotion_3
+  - first:
+      213: 4068700719522905061
+    second: FullHealthPotion_4
+  - first:
+      213: 5124495977948374416
+    second: FullHealthPotion_5
+  - first:
+      213: -5512713371031537458
+    second: FullHealthPotion_6
+  - first:
+      213: -4414157948498243344
+    second: FullHealthPotion_7
+  - first:
+      213: -4993016491777750597
+    second: FullHealthPotion_8
+  - first:
+      213: -9044873962680709217
+    second: FullHealthPotion_9
+  - first:
+      213: -4785061385512285190
+    second: FullHealthPotion_10
+  - first:
+      213: 3201716257133065628
+    second: FullHealthPotion_11
+  - first:
+      213: -552736926834129695
+    second: FullHealthPotion_12
+  - first:
+      213: 6427700948557608539
+    second: FullHealthPotion_13
+  - first:
+      213: 1055362951662986818
+    second: FullHealthPotion_14
+  - first:
+      213: 3603422968509152909
+    second: FullHealthPotion_15
+  - first:
+      213: -6196681007603751181
+    second: FullHealthPotion_16
+  - first:
+      213: -4790328143274250705
+    second: FullHealthPotion_17
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 1000
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: FullHealthPotion_0
+      rect:
+        serializedVersion: 2
+        x: 186
+        y: 86
+        width: 623
+        height: 869
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8cc5f200327091380800000000000000
+      internalID: -9000154533414871864
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: f80ff4aa8ca736c4d9a15549b75e2f50
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      FullHealthPotion_0: -9000154533414871864
+      FullHealthPotion_1: 6296932807104503565
+      FullHealthPotion_10: -4785061385512285190
+      FullHealthPotion_11: 3201716257133065628
+      FullHealthPotion_12: -552736926834129695
+      FullHealthPotion_13: 6427700948557608539
+      FullHealthPotion_14: 1055362951662986818
+      FullHealthPotion_15: 3603422968509152909
+      FullHealthPotion_16: -6196681007603751181
+      FullHealthPotion_17: -4790328143274250705
+      FullHealthPotion_2: -72406697404762297
+      FullHealthPotion_3: -5100049585469649352
+      FullHealthPotion_4: 4068700719522905061
+      FullHealthPotion_5: 5124495977948374416
+      FullHealthPotion_6: -5512713371031537458
+      FullHealthPotion_7: -4414157948498243344
+      FullHealthPotion_8: -4993016491777750597
+      FullHealthPotion_9: -9044873962680709217
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

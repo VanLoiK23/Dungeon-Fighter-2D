@@ -1,0 +1,1027 @@
+fileFormatVersion: 2
+guid: f3c241be62e44514081eb9045510605d
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 830939177689068406
+    second: ReviveCoin_0
+  - first:
+      213: -4434310931167351756
+    second: ReviveCoin_1
+  - first:
+      213: -4811314803032182709
+    second: ReviveCoin_2
+  - first:
+      213: 574460413785842662
+    second: ReviveCoin_3
+  - first:
+      213: 8411350259080910245
+    second: ReviveCoin_4
+  - first:
+      213: -5943301747066522969
+    second: ReviveCoin_5
+  - first:
+      213: 3117905357363191358
+    second: ReviveCoin_6
+  - first:
+      213: 8513696726714557764
+    second: ReviveCoin_7
+  - first:
+      213: -3188446899930218549
+    second: ReviveCoin_8
+  - first:
+      213: -1092306294635314079
+    second: ReviveCoin_9
+  - first:
+      213: -1042034495617542250
+    second: ReviveCoin_10
+  - first:
+      213: -6189927699811168214
+    second: ReviveCoin_11
+  - first:
+      213: 5430148868297812882
+    second: ReviveCoin_12
+  - first:
+      213: -8366014437644288191
+    second: ReviveCoin_13
+  - first:
+      213: -7699704002813829460
+    second: ReviveCoin_14
+  - first:
+      213: 6000595231029507272
+    second: ReviveCoin_15
+  - first:
+      213: -5836598211241960332
+    second: ReviveCoin_16
+  - first:
+      213: 342457782062389796
+    second: ReviveCoin_17
+  - first:
+      213: -9002508536360517361
+    second: ReviveCoin_18
+  - first:
+      213: -636345042098720019
+    second: ReviveCoin_19
+  - first:
+      213: 153237885671250082
+    second: ReviveCoin_20
+  - first:
+      213: -4832316394809604200
+    second: ReviveCoin_21
+  - first:
+      213: 6220869092286531144
+    second: ReviveCoin_22
+  - first:
+      213: 1423405445677788867
+    second: ReviveCoin_23
+  - first:
+      213: 3837392112568236044
+    second: ReviveCoin_24
+  - first:
+      213: 6862073489257241516
+    second: ReviveCoin_25
+  - first:
+      213: 5673821619123350481
+    second: ReviveCoin_26
+  - first:
+      213: 112531533753362164
+    second: ReviveCoin_27
+  - first:
+      213: 4574285927075755090
+    second: ReviveCoin_28
+  - first:
+      213: -6530620855752565627
+    second: ReviveCoin_29
+  - first:
+      213: -1948072189125585004
+    second: ReviveCoin_30
+  - first:
+      213: -8393430930591023849
+    second: ReviveCoin_31
+  - first:
+      213: -5283893651576410086
+    second: ReviveCoin_32
+  - first:
+      213: 655074199046352849
+    second: ReviveCoin_33
+  - first:
+      213: 7897198799752547088
+    second: ReviveCoin_34
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 1000
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: ReviveCoin_0
+      rect:
+        serializedVersion: 2
+        x: 65
+        y: 110
+        width: 876
+        height: 842
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 673bc1497c6188b00800000000000000
+      internalID: 830939177689068406
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReviveCoin_1
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 174
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43c632cb3b92672c0800000000000000
+      internalID: -4434310931167351756
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReviveCoin_2
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 178
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4030b69da6ca3db0800000000000000
+      internalID: -4811314803032182709
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReviveCoin_3
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 124
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e3aa35e3b4e8f700800000000000000
+      internalID: 574460413785842662
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReviveCoin_4
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 130
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a558e1de7e1bb470800000000000000
+      internalID: 8411350259080910245
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReviveCoin_5
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 99
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a2342dcc86258da0800000000000000
+      internalID: -5943301747066522969
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReviveCoin_6
+      rect:
+        serializedVersion: 2
+        x: 46
+        y: 80
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3e9be43766054b20800000000000000
+      internalID: 3117905357363191358
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReviveCoin_7
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 48
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4452a31c01ab62670800000000000000
+      internalID: 8513696726714557764
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReviveCoin_8
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 57
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bcfb678007c50c3d0800000000000000
+      internalID: -3188446899930218549
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReviveCoin_9
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 56
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 164c65a563957d0f0800000000000000
+      internalID: -1092306294635314079
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReviveCoin_10
+      rect:
+        serializedVersion: 2
+        x: 47
+        y: 56
+        width: 17
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 697530da523f981f0800000000000000
+      internalID: -1042034495617542250
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReviveCoin_11
+      rect:
+        serializedVersion: 2
+        x: 902
+        y: 58
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a20976b7d85f81aa0800000000000000
+      internalID: -6189927699811168214
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReviveCoin_12
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 47
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29b616420a3cb5b40800000000000000
+      internalID: 5430148868297812882
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReviveCoin_13
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 44
+        width: 5
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14f3c6aa132f5eb80800000000000000
+      internalID: -8366014437644288191
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReviveCoin_14
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 40
+        width: 14
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: caed0a41108252590800000000000000
+      internalID: -7699704002813829460
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReviveCoin_15
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 31
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c4ba62f195664350800000000000000
+      internalID: 6000595231029507272
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReviveCoin_16
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 34
+        width: 18
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47c1e3ab9dc300fa0800000000000000
+      internalID: -5836598211241960332
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReviveCoin_17
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 26
+        width: 22
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42a9562d987a0c400800000000000000
+      internalID: 342457782062389796
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReviveCoin_18
+      rect:
+        serializedVersion: 2
+        x: 55
+        y: 37
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f014fcafe2aa01380800000000000000
+      internalID: -9002508536360517361
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReviveCoin_19
+      rect:
+        serializedVersion: 2
+        x: 67
+        y: 38
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de2ff134e8f3b27f0800000000000000
+      internalID: -636345042098720019
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReviveCoin_20
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 10
+        width: 21
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a8119d8b09602200800000000000000
+      internalID: 153237885671250082
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReviveCoin_21
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 26
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 897c31577d920fcb0800000000000000
+      internalID: -4832316394809604200
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReviveCoin_22
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 27
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84602f7da77f45650800000000000000
+      internalID: 6220869092286531144
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReviveCoin_23
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 10
+        width: 17
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ce2bf816b3f0c310800000000000000
+      internalID: 1423405445677788867
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReviveCoin_24
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 9
+        width: 19
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c08f3858bc7214530800000000000000
+      internalID: 3837392112568236044
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReviveCoin_25
+      rect:
+        serializedVersion: 2
+        x: 49
+        y: 14
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cab9dcd4b7bfa3f50800000000000000
+      internalID: 6862073489257241516
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReviveCoin_26
+      rect:
+        serializedVersion: 2
+        x: 55
+        y: 14
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1db67ce83b67dbe40800000000000000
+      internalID: 5673821619123350481
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReviveCoin_27
+      rect:
+        serializedVersion: 2
+        x: 59
+        y: 18
+        width: 12
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f6266f65dacf8100800000000000000
+      internalID: 112531533753362164
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReviveCoin_28
+      rect:
+        serializedVersion: 2
+        x: 66
+        y: 13
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2543b68a0d02b7f30800000000000000
+      internalID: 4574285927075755090
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReviveCoin_29
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 5
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58c5c12bee29e55a0800000000000000
+      internalID: -6530620855752565627
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReviveCoin_30
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 0
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4971a525aae07f4e0800000000000000
+      internalID: -1948072189125585004
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReviveCoin_31
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 0
+        width: 20
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71d7857f90b848b80800000000000000
+      internalID: -8393430930591023849
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReviveCoin_32
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 0
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a10b8da18b6dba6b0800000000000000
+      internalID: -5283893651576410086
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReviveCoin_33
+      rect:
+        serializedVersion: 2
+        x: 55
+        y: 5
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1df6ea7638a471900800000000000000
+      internalID: 655074199046352849
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReviveCoin_34
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 10
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01b44eb977c789d60800000000000000
+      internalID: 7897198799752547088
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: c1c6cb5c531e0f849832646687f67d31
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      ReviveCoin_0: 830939177689068406
+      ReviveCoin_1: -4434310931167351756
+      ReviveCoin_10: -1042034495617542250
+      ReviveCoin_11: -6189927699811168214
+      ReviveCoin_12: 5430148868297812882
+      ReviveCoin_13: -8366014437644288191
+      ReviveCoin_14: -7699704002813829460
+      ReviveCoin_15: 6000595231029507272
+      ReviveCoin_16: -5836598211241960332
+      ReviveCoin_17: 342457782062389796
+      ReviveCoin_18: -9002508536360517361
+      ReviveCoin_19: -636345042098720019
+      ReviveCoin_2: -4811314803032182709
+      ReviveCoin_20: 153237885671250082
+      ReviveCoin_21: -4832316394809604200
+      ReviveCoin_22: 6220869092286531144
+      ReviveCoin_23: 1423405445677788867
+      ReviveCoin_24: 3837392112568236044
+      ReviveCoin_25: 6862073489257241516
+      ReviveCoin_26: 5673821619123350481
+      ReviveCoin_27: 112531533753362164
+      ReviveCoin_28: 4574285927075755090
+      ReviveCoin_29: -6530620855752565627
+      ReviveCoin_3: 574460413785842662
+      ReviveCoin_30: -1948072189125585004
+      ReviveCoin_31: -8393430930591023849
+      ReviveCoin_32: -5283893651576410086
+      ReviveCoin_33: 655074199046352849
+      ReviveCoin_34: 7897198799752547088
+      ReviveCoin_4: 8411350259080910245
+      ReviveCoin_5: -5943301747066522969
+      ReviveCoin_6: 3117905357363191358
+      ReviveCoin_7: 8513696726714557764
+      ReviveCoin_8: -3188446899930218549
+      ReviveCoin_9: -1092306294635314079
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

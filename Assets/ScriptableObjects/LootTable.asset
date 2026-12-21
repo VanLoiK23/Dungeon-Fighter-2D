@@ -1,0 +1,55 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0a491f6549aac364fbb151f860f09c50, type: 3}
+  m_Name: LootTable
+  m_EditorClassIdentifier: Assembly-CSharp::LootTable
+  healthOrbPrefab: {fileID: 5002045192221839882, guid: 95b53a4dcda9a9d4986e8570699bdf93, type: 3}
+  manaOrbPrefab: {fileID: 9093901587367612964, guid: 1a616a3d4d691cd4cb9d6947b19014e7, type: 3}
+  reviveCoinPrefab: {fileID: 7022804100983796315, guid: 6a7985080e6c60a4b8de368d6950033e, type: 3}
+  fullHealthPotionPrefab: {fileID: 8481084624228444633, guid: 0755dbf2715462d4c850e6e96c95dcad, type: 3}
+  fullManaPotionPrefab: {fileID: 164478988609828970, guid: 402b98f6867a73041b925c242948abfa, type: 3}
+  randomPotionPrefab: {fileID: 0}
+  damageBoostPotionPrefab: {fileID: 2800008797238776366, guid: 41d0e4e50b1b7ca47936fb324e952c6c, type: 3}
+  hitboxExpandPotionPrefab: {fileID: 5176549647508900539, guid: 6dca4372a56ddf34884e34560baa45ad, type: 3}
+  invulnerablePotionPrefab: {fileID: 9016072342257947827, guid: 19d5f12bac44c6747be3c78d106e5312, type: 3}
+  easyConfig:
+    dropChance: 1
+    minDropCount: 3
+    maxDropCount: 5
+    healthOrbWeight: 12
+    manaOrbWeight: 12
+    reviveCoinWeight: 12
+    fullHealthPotionWeight: 45
+    fullManaPotionWeight: 45
+    randomPotionWeight: 50
+  hardConfig:
+    dropChance: 0.55
+    minDropCount: 1
+    maxDropCount: 1
+    healthOrbWeight: 24
+    manaOrbWeight: 38
+    reviveCoinWeight: 15
+    fullHealthPotionWeight: 7
+    fullManaPotionWeight: 6
+    randomPotionWeight: 10
+  hellConfig:
+    dropChance: 0.45
+    minDropCount: 1
+    maxDropCount: 2
+    healthOrbWeight: 20
+    manaOrbWeight: 32
+    reviveCoinWeight: 18
+    fullHealthPotionWeight: 8
+    fullManaPotionWeight: 7
+    randomPotionWeight: 15
+  spawnOffsetY: 0.35
+  horizontalScatter: 0.35

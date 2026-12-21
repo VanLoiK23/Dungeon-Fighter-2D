@@ -39,6 +39,11 @@ public class HitboxDamage : MonoBehaviour
         playerHitboxLayer = LayerMask.NameToLayer("PlayerHitbox");
     }
 
+    private void OnTriggerEnter2D(Collider2D collision)
+    {
+        OnTriggerStay2D(collision);
+    }
+
     // Giữ OnTriggerStay2D của bạn để bắt va chạm chuẩn hơn khi hitbox bật
     private void OnTriggerStay2D(Collider2D collision)
     {
@@ -80,7 +85,8 @@ public class HitboxDamage : MonoBehaviour
                 if (hitPvpTargets.Contains(otherPlayer.gameObject))
                     return;
 
-                PlayerController.DamageHitResult hitResult = otherPlayer.TryTakeDamage(damage, sourceObject);
+                int effectiveDamage = GetEffectiveDamage();
+                PlayerController.DamageHitResult hitResult = otherPlayer.TryTakeDamage(effectiveDamage, sourceObject);
                 hitEnemies.Add(collision);
                 hitPvpTargets.Add(otherPlayer.gameObject);
                 RestartClearMemoryRoutine();
@@ -110,7 +116,7 @@ public class HitboxDamage : MonoBehaviour
             EnemyAIMap2 map2Enemy = collision.GetComponentInParent<EnemyAIMap2>();
             if (map2Enemy != null)
             {
-                map2Enemy.TakeDamage(damage, sourceObject);
+                map2Enemy.TakeDamage(GetEffectiveDamage(), sourceObject);
                 hitEnemies.Add(collision);
                 RestartClearMemoryRoutine();
                 return;
@@ -120,7 +126,7 @@ public class HitboxDamage : MonoBehaviour
             EnemyAI enemy = collision.GetComponentInParent<EnemyAI>();
             if (enemy != null)
             {
-                enemy.TakeDamage(damage, sourceObject);
+                enemy.TakeDamage(GetEffectiveDamage(), sourceObject);
                 hitEnemies.Add(collision);
                 RestartClearMemoryRoutine();
             }
@@ -168,6 +174,28 @@ public class HitboxDamage : MonoBehaviour
             return PlayerController.PvpAttackSource.OtherSkill;
 
         return PlayerController.PvpAttackSource.BasicAttack;
+    }
+
+    private int GetEffectiveDamage()
+    {
+        if (ownerPlayer == null)
+        {
+            ownerPlayer = GetComponentInParent<PlayerController>();
+        }
+
+        return ownerPlayer != null ? ownerPlayer.GetModifiedDamage(damage) : damage;
+    }
+
+    private void OnDisable()
+    {
+        if (clearMemoryCoroutine != null)
+        {
+            StopCoroutine(clearMemoryCoroutine);
+            clearMemoryCoroutine = null;
+        }
+
+        ClearHitBuffers();
+        wasCanDamage = false;
     }
 
     private void RestartClearMemoryRoutine()

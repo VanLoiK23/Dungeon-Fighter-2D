@@ -29,6 +29,11 @@ public class EnemyAIMap2 : MonoBehaviour
     [Header("Death")]
     [Min(0f)] public float deathDestroyDelay = 2f;
 
+    [Header("Loot Drop (PvE Only)")]
+    [SerializeField] private LootTable lootTable;
+    [SerializeField] private bool overrideDifficultyForTest = false;
+    [SerializeField] private PvEDifficulty testDifficulty = PvEDifficulty.Easy;
+
     private int currentHealth;
     private float nextAttackTime;
     private float attackStartedAt;
@@ -276,12 +281,25 @@ public class EnemyAIMap2 : MonoBehaviour
             healthFill.fillAmount = (float)currentHealth / Mathf.Max(1, maxHealth);
     }
 
+    private void OnDisable()
+    {
+        CancelInvoke();
+        StopAllCoroutines();
+    }
+
     private void Die()
     {
+        if (isDead)
+            return;
+
         isDead = true;
-        anim.SetBool("isDead", true);
-        rb.linearVelocity = Vector2.zero;
-        rb.simulated = false;
+        if (anim != null)
+            anim.SetBool("isDead", true);
+        if (rb != null)
+        {
+            rb.linearVelocity = Vector2.zero;
+            rb.simulated = false;
+        }
 
         foreach (Collider2D enemyCollider in GetComponents<Collider2D>())
             enemyCollider.enabled = false;
@@ -289,7 +307,23 @@ public class EnemyAIMap2 : MonoBehaviour
         if (healthCanvas != null)
             healthCanvas.enabled = false;
 
+        if (lootTable != null && !GameSelectionData.IsPvpModeActive())
+        {
+            PvEDifficulty difficulty = overrideDifficultyForTest ? testDifficulty : GameSelectionData.Difficulty;
+            lootTable.TryDropLoot(transform.position, difficulty);
+        }
+
         Destroy(gameObject, Mathf.Max(0f, deathDestroyDelay));
     }
+
+    public void ConfigureLootDrop(LootTable overrideTable, bool overrideDiff, PvEDifficulty diff)
+{
+    if (overrideTable != null)
+    {
+        lootTable = overrideTable;
+    }
+    overrideDifficultyForTest = overrideDiff;
+    testDifficulty = diff;
+}
 
 }
