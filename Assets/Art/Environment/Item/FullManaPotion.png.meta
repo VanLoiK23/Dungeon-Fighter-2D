@@ -1,0 +1,825 @@
+fileFormatVersion: 2
+guid: 7a96efd86d35a5546b1ed6d1b7240e4b
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 5448937797644581570
+    second: FullManaPotion_0
+  - first:
+      213: 5491506511175348723
+    second: FullManaPotion_1
+  - first:
+      213: 7487522245535903348
+    second: FullManaPotion_2
+  - first:
+      213: 3026152486197796047
+    second: FullManaPotion_3
+  - first:
+      213: -762419405411024390
+    second: FullManaPotion_4
+  - first:
+      213: -9095100803762780570
+    second: FullManaPotion_5
+  - first:
+      213: -525025227921964386
+    second: FullManaPotion_6
+  - first:
+      213: 1523573237894103423
+    second: FullManaPotion_7
+  - first:
+      213: 662267522857939665
+    second: FullManaPotion_8
+  - first:
+      213: -4419776043475455459
+    second: FullManaPotion_9
+  - first:
+      213: -4946774359339262603
+    second: FullManaPotion_10
+  - first:
+      213: 5643408018036373444
+    second: FullManaPotion_11
+  - first:
+      213: -1980745234772464654
+    second: FullManaPotion_12
+  - first:
+      213: -1798397765696747865
+    second: FullManaPotion_13
+  - first:
+      213: 614148229904064331
+    second: FullManaPotion_14
+  - first:
+      213: 8443853120041429467
+    second: FullManaPotion_15
+  - first:
+      213: -7992025510591312140
+    second: FullManaPotion_16
+  - first:
+      213: 140169010572866581
+    second: FullManaPotion_17
+  - first:
+      213: 3832582850144507254
+    second: FullManaPotion_18
+  - first:
+      213: 7821901492356418246
+    second: FullManaPotion_19
+  - first:
+      213: -7147567307108241792
+    second: FullManaPotion_20
+  - first:
+      213: -2076671991966296487
+    second: FullManaPotion_21
+  - first:
+      213: -1176855968331925981
+    second: FullManaPotion_22
+  - first:
+      213: 2194319888199709802
+    second: FullManaPotion_23
+  - first:
+      213: -5335659401244897696
+    second: FullManaPotion_24
+  - first:
+      213: 7960960644416842315
+    second: FullManaPotion_25
+  - first:
+      213: 1780116917746151014
+    second: FullManaPotion_26
+  - first:
+      213: -4174555536824664015
+    second: FullManaPotion_27
+  - first:
+      213: 2956626140559831706
+    second: FullManaPotion_28
+  - first:
+      213: -4936726329640492185
+    second: FullManaPotion_29
+  - first:
+      213: -2435062869847081547
+    second: FullManaPotion_30
+  - first:
+      213: 8976742974435710725
+    second: FullManaPotion_31
+  - first:
+      213: -8165457147571448428
+    second: FullManaPotion_32
+  - first:
+      213: 6705144251535304622
+    second: FullManaPotion_33
+  - first:
+      213: -7234708501805670335
+    second: FullManaPotion_34
+  - first:
+      213: 1594861027010260174
+    second: FullManaPotion_35
+  - first:
+      213: -2888054767310244262
+    second: FullManaPotion_36
+  - first:
+      213: -8341816842106642631
+    second: FullManaPotion_37
+  - first:
+      213: 7490991209186899199
+    second: FullManaPotion_38
+  - first:
+      213: -4778289946155724690
+    second: FullManaPotion_39
+  - first:
+      213: -4679789427763483027
+    second: FullManaPotion_40
+  - first:
+      213: 7279304006814751570
+    second: FullManaPotion_41
+  - first:
+      213: 6468148490881227250
+    second: FullManaPotion_42
+  - first:
+      213: -8436912420581202554
+    second: FullManaPotion_43
+  - first:
+      213: -6086150104103123591
+    second: FullManaPotion_44
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 1000
+  spriteBorder: {x: 190, y: 0, z: 188, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: FullManaPotion_4
+      rect:
+        serializedVersion: 2
+        x: 507
+        y: 1012
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af18c9a17975b65f0800000000000000
+      internalID: -762419405411024390
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FullManaPotion_6
+      rect:
+        serializedVersion: 2
+        x: 539
+        y: 1018
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e92c79f365cb6b8f0800000000000000
+      internalID: -525025227921964386
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FullManaPotion_7
+      rect:
+        serializedVersion: 2
+        x: 557
+        y: 1013
+        width: 16
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7148f1a9c1d42510800000000000000
+      internalID: 1523573237894103423
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FullManaPotion_9
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 1000
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d123dddfa1dc9a2c0800000000000000
+      internalID: -4419776043475455459
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FullManaPotion_11
+      rect:
+        serializedVersion: 2
+        x: 538
+        y: 1008
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c736ad31b9615e40800000000000000
+      internalID: 5643408018036373444
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FullManaPotion_15
+      rect:
+        serializedVersion: 2
+        x: 607
+        y: 1003
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd9a4abdca79e2570800000000000000
+      internalID: 8443853120041429467
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FullManaPotion_19
+      rect:
+        serializedVersion: 2
+        x: 485
+        y: 993
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ca800017f9fc8c60800000000000000
+      internalID: 7821901492356418246
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FullManaPotion_20
+      rect:
+        serializedVersion: 2
+        x: 490
+        y: 999
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08e2e93576dbecc90800000000000000
+      internalID: -7147567307108241792
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FullManaPotion_21
+      rect:
+        serializedVersion: 2
+        x: 547
+        y: 992
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95698d373dd2e23e0800000000000000
+      internalID: -2076671991966296487
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FullManaPotion_22
+      rect:
+        serializedVersion: 2
+        x: 551
+        y: 996
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 326f6c76bb7faafe0800000000000000
+      internalID: -1176855968331925981
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FullManaPotion_24
+      rect:
+        serializedVersion: 2
+        x: 593
+        y: 990
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06e035a4b0ee3f5b0800000000000000
+      internalID: -5335659401244897696
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FullManaPotion_25
+      rect:
+        serializedVersion: 2
+        x: 598
+        y: 997
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4aa451f6830b7e60800000000000000
+      internalID: 7960960644416842315
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FullManaPotion_26
+      rect:
+        serializedVersion: 2
+        x: 607
+        y: 994
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66e2cecb7ee34b810800000000000000
+      internalID: 1780116917746151014
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FullManaPotion_30
+      rect:
+        serializedVersion: 2
+        x: 554
+        y: 992
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5bd750da83be43ed0800000000000000
+      internalID: -2435062869847081547
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FullManaPotion_31
+      rect:
+        serializedVersion: 2
+        x: 923
+        y: 514
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5075937ac2cc39c70800000000000000
+      internalID: 8976742974435710725
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FullManaPotion_32
+      rect:
+        serializedVersion: 2
+        x: 904
+        y: 506
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 495545a9cf77eae80800000000000000
+      internalID: -8165457147571448428
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FullManaPotion_34
+      rect:
+        serializedVersion: 2
+        x: 922
+        y: 486
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 140ef50e2f6299b90800000000000000
+      internalID: -7234708501805670335
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FullManaPotion_37
+      rect:
+        serializedVersion: 2
+        x: 918
+        y: 448
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93fdcd867c9eb3c80800000000000000
+      internalID: -8341816842106642631
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FullManaPotion_38
+      rect:
+        serializedVersion: 2
+        x: 923
+        y: 451
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff4b827d0d855f760800000000000000
+      internalID: 7490991209186899199
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FullManaPotion_39
+      rect:
+        serializedVersion: 2
+        x: 907
+        y: 437
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6051954c9a10bdb0800000000000000
+      internalID: -4778289946155724690
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FullManaPotion_42
+      rect:
+        serializedVersion: 2
+        x: 907
+        y: 424
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f9547168ca73c950800000000000000
+      internalID: 6468148490881227250
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FullManaPotion_43
+      rect:
+        serializedVersion: 2
+        x: 907
+        y: 366
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6852d2aaad01aea80800000000000000
+      internalID: -8436912420581202554
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FullManaPotion_44
+      rect:
+        serializedVersion: 2
+        x: 879
+        y: 95
+        width: 50
+        height: 50
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9750a33e9b6a98ba0800000000000000
+      internalID: -6086150104103123591
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FullManaPotion_0
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 86
+        width: 636
+        height: 869
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e2ce4867b9dd82b478ee5059fe9b4f74
+      internalID: 5448937797644581570
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 1537655665
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      FullManaPotion_0: 5448937797644581570
+      FullManaPotion_1: 5491506511175348723
+      FullManaPotion_10: -4946774359339262603
+      FullManaPotion_11: 5643408018036373444
+      FullManaPotion_12: -1980745234772464654
+      FullManaPotion_13: -1798397765696747865
+      FullManaPotion_14: 614148229904064331
+      FullManaPotion_15: 8443853120041429467
+      FullManaPotion_16: -7992025510591312140
+      FullManaPotion_17: 140169010572866581
+      FullManaPotion_18: 3832582850144507254
+      FullManaPotion_19: 7821901492356418246
+      FullManaPotion_2: 7487522245535903348
+      FullManaPotion_20: -7147567307108241792
+      FullManaPotion_21: -2076671991966296487
+      FullManaPotion_22: -1176855968331925981
+      FullManaPotion_23: 2194319888199709802
+      FullManaPotion_24: -5335659401244897696
+      FullManaPotion_25: 7960960644416842315
+      FullManaPotion_26: 1780116917746151014
+      FullManaPotion_27: -4174555536824664015
+      FullManaPotion_28: 2956626140559831706
+      FullManaPotion_29: -4936726329640492185
+      FullManaPotion_3: 3026152486197796047
+      FullManaPotion_30: -2435062869847081547
+      FullManaPotion_31: 8976742974435710725
+      FullManaPotion_32: -8165457147571448428
+      FullManaPotion_33: 6705144251535304622
+      FullManaPotion_34: -7234708501805670335
+      FullManaPotion_35: 1594861027010260174
+      FullManaPotion_36: -2888054767310244262
+      FullManaPotion_37: -8341816842106642631
+      FullManaPotion_38: 7490991209186899199
+      FullManaPotion_39: -4778289946155724690
+      FullManaPotion_4: -762419405411024390
+      FullManaPotion_40: -4679789427763483027
+      FullManaPotion_41: 7279304006814751570
+      FullManaPotion_42: 6468148490881227250
+      FullManaPotion_43: -8436912420581202554
+      FullManaPotion_44: -6086150104103123591
+      FullManaPotion_5: -9095100803762780570
+      FullManaPotion_6: -525025227921964386
+      FullManaPotion_7: 1523573237894103423
+      FullManaPotion_8: 662267522857939665
+      FullManaPotion_9: -4419776043475455459
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

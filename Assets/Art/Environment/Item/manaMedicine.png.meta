@@ -1,0 +1,4329 @@
+fileFormatVersion: 2
+guid: 51b74ba652fc3974ebafcdf2aabd0b2a
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 2308811366670460314
+    second: manaMedicine_0
+  - first:
+      213: -3649931382184153151
+    second: manaMedicine_1
+  - first:
+      213: -433101019134334109
+    second: manaMedicine_2
+  - first:
+      213: 3042389217561826700
+    second: manaMedicine_3
+  - first:
+      213: 946018600025859818
+    second: manaMedicine_4
+  - first:
+      213: 8218243632253425986
+    second: manaMedicine_5
+  - first:
+      213: -5387661526495124711
+    second: manaMedicine_6
+  - first:
+      213: 1722640497528660979
+    second: manaMedicine_7
+  - first:
+      213: 8731008930860086345
+    second: manaMedicine_8
+  - first:
+      213: 2302369525908729561
+    second: manaMedicine_9
+  - first:
+      213: -9182802131638151125
+    second: manaMedicine_10
+  - first:
+      213: 7122263420458315479
+    second: manaMedicine_11
+  - first:
+      213: 1557939879606938321
+    second: manaMedicine_12
+  - first:
+      213: -3420806858561811991
+    second: manaMedicine_13
+  - first:
+      213: 1837845816323877016
+    second: manaMedicine_14
+  - first:
+      213: 4709670763702359633
+    second: manaMedicine_15
+  - first:
+      213: 435395084957529666
+    second: manaMedicine_16
+  - first:
+      213: 6915455375782482590
+    second: manaMedicine_17
+  - first:
+      213: 6813164268799826336
+    second: manaMedicine_18
+  - first:
+      213: 7289087684174037183
+    second: manaMedicine_19
+  - first:
+      213: -1190004021490694083
+    second: manaMedicine_20
+  - first:
+      213: 5344181564915017598
+    second: manaMedicine_21
+  - first:
+      213: 7788315757498724682
+    second: manaMedicine_22
+  - first:
+      213: -3493407945956925077
+    second: manaMedicine_23
+  - first:
+      213: 6393237694851485234
+    second: manaMedicine_24
+  - first:
+      213: -6110041654496442667
+    second: manaMedicine_25
+  - first:
+      213: -8692912463143207464
+    second: manaMedicine_26
+  - first:
+      213: 5997009872654569394
+    second: manaMedicine_27
+  - first:
+      213: -8541038992483942381
+    second: manaMedicine_28
+  - first:
+      213: -7602888116069033834
+    second: manaMedicine_29
+  - first:
+      213: -5283908125260824695
+    second: manaMedicine_30
+  - first:
+      213: 2117727408503023665
+    second: manaMedicine_31
+  - first:
+      213: 4798530498791470577
+    second: manaMedicine_32
+  - first:
+      213: -3439351770763974064
+    second: manaMedicine_33
+  - first:
+      213: -2595169617393746083
+    second: manaMedicine_34
+  - first:
+      213: 3711682081986258165
+    second: manaMedicine_35
+  - first:
+      213: -857075226812343443
+    second: manaMedicine_36
+  - first:
+      213: 581736913345314444
+    second: manaMedicine_37
+  - first:
+      213: -8952818392504047117
+    second: manaMedicine_38
+  - first:
+      213: 813966779645905192
+    second: manaMedicine_39
+  - first:
+      213: 5086422279122375088
+    second: manaMedicine_40
+  - first:
+      213: -7113459240413311765
+    second: manaMedicine_41
+  - first:
+      213: 8968918375153216619
+    second: manaMedicine_42
+  - first:
+      213: 5009409947945697157
+    second: manaMedicine_43
+  - first:
+      213: -6793259043317979463
+    second: manaMedicine_44
+  - first:
+      213: -6292398161750579519
+    second: manaMedicine_45
+  - first:
+      213: -272776663273313157
+    second: manaMedicine_46
+  - first:
+      213: -4056714030010140262
+    second: manaMedicine_47
+  - first:
+      213: -119069879333917911
+    second: manaMedicine_48
+  - first:
+      213: 2025355105681050000
+    second: manaMedicine_49
+  - first:
+      213: -2148562429111634162
+    second: manaMedicine_50
+  - first:
+      213: 1972450377121620390
+    second: manaMedicine_51
+  - first:
+      213: -2967248190594859379
+    second: manaMedicine_52
+  - first:
+      213: 318042810541306915
+    second: manaMedicine_53
+  - first:
+      213: -2075104716255502288
+    second: manaMedicine_54
+  - first:
+      213: 2745728516353202317
+    second: manaMedicine_55
+  - first:
+      213: -6474627831414065545
+    second: manaMedicine_56
+  - first:
+      213: -2929789770759699591
+    second: manaMedicine_57
+  - first:
+      213: -5889796691242443312
+    second: manaMedicine_58
+  - first:
+      213: 7687393494730446001
+    second: manaMedicine_59
+  - first:
+      213: -7261548940186904948
+    second: manaMedicine_60
+  - first:
+      213: -8799734620092417281
+    second: manaMedicine_61
+  - first:
+      213: -9208377304162041362
+    second: manaMedicine_62
+  - first:
+      213: -1521052317115221833
+    second: manaMedicine_63
+  - first:
+      213: -3352708513923671377
+    second: manaMedicine_64
+  - first:
+      213: -2480326511183007914
+    second: manaMedicine_65
+  - first:
+      213: -8188925257925804489
+    second: manaMedicine_66
+  - first:
+      213: -9116253653833257610
+    second: manaMedicine_67
+  - first:
+      213: -9132885784401830206
+    second: manaMedicine_68
+  - first:
+      213: 6698095093304056561
+    second: manaMedicine_69
+  - first:
+      213: -8491913879031698227
+    second: manaMedicine_70
+  - first:
+      213: -2603392771284381612
+    second: manaMedicine_71
+  - first:
+      213: 7377029810144894702
+    second: manaMedicine_72
+  - first:
+      213: -5275208974865121336
+    second: manaMedicine_73
+  - first:
+      213: 440308464166315952
+    second: manaMedicine_74
+  - first:
+      213: 3112030623154298446
+    second: manaMedicine_75
+  - first:
+      213: 8918720037550766458
+    second: manaMedicine_76
+  - first:
+      213: -9050090757316764426
+    second: manaMedicine_77
+  - first:
+      213: 1445330782392111556
+    second: manaMedicine_78
+  - first:
+      213: 5119698528202929097
+    second: manaMedicine_79
+  - first:
+      213: 6023813414303334104
+    second: manaMedicine_80
+  - first:
+      213: -7484016946330055395
+    second: manaMedicine_81
+  - first:
+      213: 8577396707597468276
+    second: manaMedicine_82
+  - first:
+      213: -3700894040291737255
+    second: manaMedicine_83
+  - first:
+      213: 5825446932080527267
+    second: manaMedicine_84
+  - first:
+      213: -7957409941795151587
+    second: manaMedicine_85
+  - first:
+      213: -9222212573754723774
+    second: manaMedicine_86
+  - first:
+      213: 6006155400577661330
+    second: manaMedicine_87
+  - first:
+      213: -4428904201256610313
+    second: manaMedicine_88
+  - first:
+      213: 4466156752996666243
+    second: manaMedicine_89
+  - first:
+      213: -3555011818920882131
+    second: manaMedicine_90
+  - first:
+      213: 5923105221968983814
+    second: manaMedicine_91
+  - first:
+      213: 7414323900296882082
+    second: manaMedicine_92
+  - first:
+      213: 1273019879602746195
+    second: manaMedicine_93
+  - first:
+      213: -6322387779816086344
+    second: manaMedicine_94
+  - first:
+      213: -3963557828418491649
+    second: manaMedicine_95
+  - first:
+      213: 3343852570024600240
+    second: manaMedicine_96
+  - first:
+      213: -4364658781784517126
+    second: manaMedicine_97
+  - first:
+      213: 1871928183144209265
+    second: manaMedicine_98
+  - first:
+      213: 3990246141288407722
+    second: manaMedicine_99
+  - first:
+      213: -9092187906553663414
+    second: manaMedicine_100
+  - first:
+      213: 5060698146394340821
+    second: manaMedicine_101
+  - first:
+      213: 3504519005783829590
+    second: manaMedicine_102
+  - first:
+      213: 2216968199109959735
+    second: manaMedicine_103
+  - first:
+      213: 5791380038187678483
+    second: manaMedicine_104
+  - first:
+      213: -7354539186897110454
+    second: manaMedicine_105
+  - first:
+      213: 7594638697739844538
+    second: manaMedicine_106
+  - first:
+      213: 2416484294366698681
+    second: manaMedicine_107
+  - first:
+      213: 5933376062175374033
+    second: manaMedicine_108
+  - first:
+      213: -7956545543677631888
+    second: manaMedicine_109
+  - first:
+      213: -605988500882690811
+    second: manaMedicine_110
+  - first:
+      213: 6258635250639711071
+    second: manaMedicine_111
+  - first:
+      213: 218493378316293986
+    second: manaMedicine_112
+  - first:
+      213: -8746095732927394660
+    second: manaMedicine_113
+  - first:
+      213: -4847222718775127100
+    second: manaMedicine_114
+  - first:
+      213: -509760240803764467
+    second: manaMedicine_115
+  - first:
+      213: -7008708726703393308
+    second: manaMedicine_116
+  - first:
+      213: -1676798497491734676
+    second: manaMedicine_117
+  - first:
+      213: 6825865324437866544
+    second: manaMedicine_118
+  - first:
+      213: 5180745245116368384
+    second: manaMedicine_119
+  - first:
+      213: -7800618547447898815
+    second: manaMedicine_120
+  - first:
+      213: -1100165627481027283
+    second: manaMedicine_121
+  - first:
+      213: 1791600078032892555
+    second: manaMedicine_122
+  - first:
+      213: 6010749172866483642
+    second: manaMedicine_123
+  - first:
+      213: -6978275748231178696
+    second: manaMedicine_124
+  - first:
+      213: 1664429309134105950
+    second: manaMedicine_125
+  - first:
+      213: 6201960878334924713
+    second: manaMedicine_126
+  - first:
+      213: 6199431700854642439
+    second: manaMedicine_127
+  - first:
+      213: -5818375291123454804
+    second: manaMedicine_128
+  - first:
+      213: -5225623779143692274
+    second: manaMedicine_129
+  - first:
+      213: -4002122462432205219
+    second: manaMedicine_130
+  - first:
+      213: 3026026107211150866
+    second: manaMedicine_131
+  - first:
+      213: 404181996419156443
+    second: manaMedicine_132
+  - first:
+      213: 3882278318116384078
+    second: manaMedicine_133
+  - first:
+      213: 6118420244073566297
+    second: manaMedicine_134
+  - first:
+      213: -6277033712582263079
+    second: manaMedicine_135
+  - first:
+      213: 4336761788994348322
+    second: manaMedicine_136
+  - first:
+      213: -3552414225934717410
+    second: manaMedicine_137
+  - first:
+      213: 7326417310028470710
+    second: manaMedicine_138
+  - first:
+      213: 7639822447051575621
+    second: manaMedicine_139
+  - first:
+      213: 2601029277979365804
+    second: manaMedicine_140
+  - first:
+      213: -6228955583356328414
+    second: manaMedicine_141
+  - first:
+      213: -3302168475090258245
+    second: manaMedicine_142
+  - first:
+      213: -1646247666576497993
+    second: manaMedicine_143
+  - first:
+      213: 8595266659941026125
+    second: manaMedicine_144
+  - first:
+      213: 8674877922638366737
+    second: manaMedicine_145
+  - first:
+      213: 4965183251328439531
+    second: manaMedicine_146
+  - first:
+      213: -4845949979417541402
+    second: manaMedicine_147
+  - first:
+      213: -2873068161386961223
+    second: manaMedicine_148
+  - first:
+      213: 8811391793014256751
+    second: manaMedicine_149
+  - first:
+      213: -2362763275720355575
+    second: manaMedicine_150
+  - first:
+      213: 5707546214670724803
+    second: manaMedicine_151
+  - first:
+      213: 5370726521416267257
+    second: manaMedicine_152
+  - first:
+      213: -4977686899121916438
+    second: manaMedicine_153
+  - first:
+      213: -2640688537940688220
+    second: manaMedicine_154
+  - first:
+      213: -8523432476735219348
+    second: manaMedicine_155
+  - first:
+      213: 6203950429806990962
+    second: manaMedicine_156
+  - first:
+      213: 6215787582090215172
+    second: manaMedicine_157
+  - first:
+      213: 7844973440313052658
+    second: manaMedicine_158
+  - first:
+      213: 7181953096325307728
+    second: manaMedicine_159
+  - first:
+      213: -3039215864609280576
+    second: manaMedicine_160
+  - first:
+      213: -742441145094883703
+    second: manaMedicine_161
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 1000
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: manaMedicine_0
+      rect:
+        serializedVersion: 2
+        x: 485
+        y: 1003
+        width: 68
+        height: 21
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a95e6c394bb8a0020800000000000000
+      internalID: 2308811366670460314
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: manaMedicine_1
+      rect:
+        serializedVersion: 2
+        x: 552
+        y: 1012
+        width: 33
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1cfec5efeb6d85dc0800000000000000
+      internalID: -3649931382184153151
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: manaMedicine_2
+      rect:
+        serializedVersion: 2
+        x: 586
+        y: 1008
+        width: 35
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36b63a2fae05df9f0800000000000000
+      internalID: -433101019134334109
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: manaMedicine_3
+      rect:
+        serializedVersion: 2
+        x: 617
+        y: 1016
+        width: 16
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c855045cfdcb83a20800000000000000
+      internalID: 3042389217561826700
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: manaMedicine_4
+      rect:
+        serializedVersion: 2
+        x: 633
+        y: 1012
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae6247d87eee02d00800000000000000
+      internalID: 946018600025859818
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: manaMedicine_5
+      rect:
+        serializedVersion: 2
+        x: 643
+        y: 1014
+        width: 14
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 249d41a9a011d0270800000000000000
+      internalID: 8218243632253425986
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: manaMedicine_6
+      rect:
+        serializedVersion: 2
+        x: 654
+        y: 997
+        width: 47
+        height: 27
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 913283ff26e2b35b0800000000000000
+      internalID: -5387661526495124711
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: manaMedicine_7
+      rect:
+        serializedVersion: 2
+        x: 695
+        y: 1019
+        width: 6
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f3e5e2d76c08e710800000000000000
+      internalID: 1722640497528660979
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: manaMedicine_8
+      rect:
+        serializedVersion: 2
+        x: 700
+        y: 1012
+        width: 72
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 944bdae1d56ca2970800000000000000
+      internalID: 8731008930860086345
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: manaMedicine_9
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 134
+        width: 487
+        height: 756
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9de6975a2e8a3ff10800000000000000
+      internalID: 2302369525908729561
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: manaMedicine_10
+      rect:
+        serializedVersion: 2
+        x: 583
+        y: 1009
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2812052d12209080800000000000000
+      internalID: -9182802131638151125
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: manaMedicine_11
+      rect:
+        serializedVersion: 2
+        x: 611
+        y: 1010
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7de2d2578dc57d260800000000000000
+      internalID: 7122263420458315479
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: manaMedicine_12
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 1005
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1dae261f01aee9510800000000000000
+      internalID: 1557939879606938321
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: manaMedicine_13
+      rect:
+        serializedVersion: 2
+        x: 633
+        y: 1002
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e9043e494ad680d0800000000000000
+      internalID: -3420806858561811991
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: manaMedicine_14
+      rect:
+        serializedVersion: 2
+        x: 635
+        y: 993
+        width: 24
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8982ce95807518910800000000000000
+      internalID: 1837845816323877016
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: manaMedicine_15
+      rect:
+        serializedVersion: 2
+        x: 703
+        y: 1004
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 156958f4b9c1c5140800000000000000
+      internalID: 4709670763702359633
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: manaMedicine_16
+      rect:
+        serializedVersion: 2
+        x: 562
+        y: 998
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24638dfd585da0600800000000000000
+      internalID: 435395084957529666
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: manaMedicine_17
+      rect:
+        serializedVersion: 2
+        x: 568
+        y: 996
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e92949d4602a8ff50800000000000000
+      internalID: 6915455375782482590
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: manaMedicine_18
+      rect:
+        serializedVersion: 2
+        x: 596
+        y: 997
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a992360ec83d8e50800000000000000
+      internalID: 6813164268799826336
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: manaMedicine_19
+      rect:
+        serializedVersion: 2
+        x: 616
+        y: 985
+        width: 19
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb04ed721aa082560800000000000000
+      internalID: 7289087684174037183
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: manaMedicine_20
+      rect:
+        serializedVersion: 2
+        x: 656
+        y: 991
+        width: 17
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d38c2c9b5a14c7fe0800000000000000
+      internalID: -1190004021490694083
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: manaMedicine_21
+      rect:
+        serializedVersion: 2
+        x: 683
+        y: 991
+        width: 18
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7763ff81d85a2a40800000000000000
+      internalID: 5344181564915017598
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: manaMedicine_22
+      rect:
+        serializedVersion: 2
+        x: 709
+        y: 1001
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a41f94ccae7a51c60800000000000000
+      internalID: 7788315757498724682
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: manaMedicine_23
+      rect:
+        serializedVersion: 2
+        x: 712
+        y: 987
+        width: 20
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b61e5b56bfbe48fc0800000000000000
+      internalID: -3493407945956925077
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: manaMedicine_24
+      rect:
+        serializedVersion: 2
+        x: 724
+        y: 996
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23e82468fc759b850800000000000000
+      internalID: 6393237694851485234
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: manaMedicine_25
+      rect:
+        serializedVersion: 2
+        x: 554
+        y: 994
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d646e4dc75c43ba0800000000000000
+      internalID: -6110041654496442667
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: manaMedicine_26
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 988
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8dd78cafb229c5780800000000000000
+      internalID: -8692912463143207464
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: manaMedicine_27
+      rect:
+        serializedVersion: 2
+        x: 565
+        y: 976
+        width: 16
+        height: 21
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2bf0616a4b8a93350800000000000000
+      internalID: 5997009872654569394
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: manaMedicine_28
+      rect:
+        serializedVersion: 2
+        x: 570
+        y: 991
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3100c38e942287980800000000000000
+      internalID: -8541038992483942381
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: manaMedicine_29
+      rect:
+        serializedVersion: 2
+        x: 577
+        y: 986
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6989aae4a8d1d7690800000000000000
+      internalID: -7602888116069033834
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: manaMedicine_30
+      rect:
+        serializedVersion: 2
+        x: 589
+        y: 990
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98f37003e89cba6b0800000000000000
+      internalID: -5283908125260824695
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: manaMedicine_31
+      rect:
+        serializedVersion: 2
+        x: 595
+        y: 991
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1386eea9bdda36d10800000000000000
+      internalID: 2117727408503023665
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: manaMedicine_32
+      rect:
+        serializedVersion: 2
+        x: 602
+        y: 991
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f5f750a01ec79240800000000000000
+      internalID: 4798530498791470577
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: manaMedicine_33
+      rect:
+        serializedVersion: 2
+        x: 615
+        y: 992
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05aa00679c7f440d0800000000000000
+      internalID: -3439351770763974064
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: manaMedicine_34
+      rect:
+        serializedVersion: 2
+        x: 633
+        y: 991
+        width: 18
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5ffb579bfa1cfbd0800000000000000
+      internalID: -2595169617393746083
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: manaMedicine_35
+      rect:
+        serializedVersion: 2
+        x: 686
+        y: 979
+        width: 20
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f429ff203b828330800000000000000
+      internalID: 3711682081986258165
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: manaMedicine_36
+      rect:
+        serializedVersion: 2
+        x: 701
+        y: 992
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6b10184f9e0b14f0800000000000000
+      internalID: -857075226812343443
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: manaMedicine_37
+      rect:
+        serializedVersion: 2
+        x: 489
+        y: 980
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8efda8f3aeb21800800000000000000
+      internalID: 581736913345314444
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: manaMedicine_38
+      rect:
+        serializedVersion: 2
+        x: 520
+        y: 980
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f966382b1331c380800000000000000
+      internalID: -8952818392504047117
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: manaMedicine_39
+      rect:
+        serializedVersion: 2
+        x: 522
+        y: 985
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82943c7397acb4b00800000000000000
+      internalID: 813966779645905192
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: manaMedicine_40
+      rect:
+        serializedVersion: 2
+        x: 527
+        y: 979
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b1d8b42d1a969640800000000000000
+      internalID: 5086422279122375088
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: manaMedicine_41
+      rect:
+        serializedVersion: 2
+        x: 542
+        y: 978
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: becc1f2728ae74d90800000000000000
+      internalID: -7113459240413311765
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: manaMedicine_42
+      rect:
+        serializedVersion: 2
+        x: 587
+        y: 982
+        width: 6
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6c2b7a2ebff77c70800000000000000
+      internalID: 8968918375153216619
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: manaMedicine_43
+      rect:
+        serializedVersion: 2
+        x: 599
+        y: 979
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58f7c918ecff48540800000000000000
+      internalID: 5009409947945697157
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: manaMedicine_44
+      rect:
+        serializedVersion: 2
+        x: 602
+        y: 981
+        width: 6
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b662df64ee79b1a0800000000000000
+      internalID: -6793259043317979463
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: manaMedicine_45
+      rect:
+        serializedVersion: 2
+        x: 612
+        y: 979
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c6298fd539eca8a0800000000000000
+      internalID: -6292398161750579519
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: manaMedicine_46
+      rect:
+        serializedVersion: 2
+        x: 618
+        y: 982
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7ce39ae117e63cf0800000000000000
+      internalID: -272776663273313157
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: manaMedicine_47
+      rect:
+        serializedVersion: 2
+        x: 639
+        y: 984
+        width: 18
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a99f6e54518a3b7c0800000000000000
+      internalID: -4056714030010140262
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: manaMedicine_48
+      rect:
+        serializedVersion: 2
+        x: 646
+        y: 973
+        width: 20
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92b6ada539af85ef0800000000000000
+      internalID: -119069879333917911
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: manaMedicine_49
+      rect:
+        serializedVersion: 2
+        x: 662
+        y: 977
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0998422ecb18b1c10800000000000000
+      internalID: 2025355105681050000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: manaMedicine_50
+      rect:
+        serializedVersion: 2
+        x: 669
+        y: 972
+        width: 19
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e07fc03bad5ce22e0800000000000000
+      internalID: -2148562429111634162
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: manaMedicine_51
+      rect:
+        serializedVersion: 2
+        x: 680
+        y: 986
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a16b61ea2d8f5b10800000000000000
+      internalID: 1972450377121620390
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: manaMedicine_52
+      rect:
+        serializedVersion: 2
+        x: 703
+        y: 981
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8e3c27ed7732d6d0800000000000000
+      internalID: -2967248190594859379
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: manaMedicine_53
+      rect:
+        serializedVersion: 2
+        x: 715
+        y: 985
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3247ea9404ae96400800000000000000
+      internalID: 318042810541306915
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: manaMedicine_54
+      rect:
+        serializedVersion: 2
+        x: 495
+        y: 978
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0306ad3414fb333e0800000000000000
+      internalID: -2075104716255502288
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: manaMedicine_55
+      rect:
+        serializedVersion: 2
+        x: 502
+        y: 976
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8894e2c989ca1620800000000000000
+      internalID: 2745728516353202317
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: manaMedicine_56
+      rect:
+        serializedVersion: 2
+        x: 506
+        y: 972
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 776f4b79a408526a0800000000000000
+      internalID: -6474627831414065545
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: manaMedicine_57
+      rect:
+        serializedVersion: 2
+        x: 530
+        y: 972
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9738b47e9bb4757d0800000000000000
+      internalID: -2929789770759699591
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: manaMedicine_58
+      rect:
+        serializedVersion: 2
+        x: 549
+        y: 976
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0dd19336d1d334ea0800000000000000
+      internalID: -5889796691242443312
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: manaMedicine_59
+      rect:
+        serializedVersion: 2
+        x: 591
+        y: 977
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b49e0667ab1faa60800000000000000
+      internalID: 7687393494730446001
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: manaMedicine_60
+      rect:
+        serializedVersion: 2
+        x: 635
+        y: 974
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c869b0556bbc93b90800000000000000
+      internalID: -7261548940186904948
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: manaMedicine_61
+      rect:
+        serializedVersion: 2
+        x: 639
+        y: 970
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ffa3fab6cff01e580800000000000000
+      internalID: -8799734620092417281
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: manaMedicine_62
+      rect:
+        serializedVersion: 2
+        x: 664
+        y: 972
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee107a341a5453080800000000000000
+      internalID: -9208377304162041362
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: manaMedicine_63
+      rect:
+        serializedVersion: 2
+        x: 667
+        y: 960
+        width: 27
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b8ff89f9f224eae0800000000000000
+      internalID: -1521052317115221833
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: manaMedicine_64
+      rect:
+        serializedVersion: 2
+        x: 700
+        y: 974
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: faad628be59c871d0800000000000000
+      internalID: -3352708513923671377
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: manaMedicine_65
+      rect:
+        serializedVersion: 2
+        x: 715
+        y: 977
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65fe3fded2c149dd0800000000000000
+      internalID: -2480326511183007914
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: manaMedicine_66
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 810
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73ebb1d5dd71b5e80800000000000000
+      internalID: -8188925257925804489
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: manaMedicine_67
+      rect:
+        serializedVersion: 2
+        x: 153
+        y: 551
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67d69e01a9f8c7180800000000000000
+      internalID: -9116253653833257610
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: manaMedicine_68
+      rect:
+        serializedVersion: 2
+        x: 851
+        y: 558
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ce938664c8714180800000000000000
+      internalID: -9132885784401830206
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: manaMedicine_69
+      rect:
+        serializedVersion: 2
+        x: 860
+        y: 543
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1fadc24dff964fc50800000000000000
+      internalID: 6698095093304056561
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: manaMedicine_70
+      rect:
+        serializedVersion: 2
+        x: 156
+        y: 506
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dcc2b11b159a62a80800000000000000
+      internalID: -8491913879031698227
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: manaMedicine_71
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 512
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45056c06114eedbd0800000000000000
+      internalID: -2603392771284381612
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: manaMedicine_72
+      rect:
+        serializedVersion: 2
+        x: 854
+        y: 512
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eee5723f689706660800000000000000
+      internalID: 7377029810144894702
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: manaMedicine_73
+      rect:
+        serializedVersion: 2
+        x: 157
+        y: 481
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8cf3639f261bac6b0800000000000000
+      internalID: -5275208974865121336
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: manaMedicine_74
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 487
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b72b3e173a4c1600800000000000000
+      internalID: 440308464166315952
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: manaMedicine_75
+      rect:
+        serializedVersion: 2
+        x: 858
+        y: 488
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4edf3f0d57203b20800000000000000
+      internalID: 3112030623154298446
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: manaMedicine_76
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 476
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a793f59ee98a5cb70800000000000000
+      internalID: 8918720037550766458
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: manaMedicine_77
+      rect:
+        serializedVersion: 2
+        x: 166
+        y: 469
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6fc9619d76e976280800000000000000
+      internalID: -9050090757316764426
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: manaMedicine_78
+      rect:
+        serializedVersion: 2
+        x: 155
+        y: 447
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c15b6b50b8de0410800000000000000
+      internalID: 1445330782392111556
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: manaMedicine_79
+      rect:
+        serializedVersion: 2
+        x: 164
+        y: 455
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c330a2afa2dc0740800000000000000
+      internalID: 5119698528202929097
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: manaMedicine_80
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 417
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8de78c08262e89350800000000000000
+      internalID: 6023813414303334104
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: manaMedicine_81
+      rect:
+        serializedVersion: 2
+        x: 164
+        y: 418
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1d4ef44d3e632890800000000000000
+      internalID: -7484016946330055395
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: manaMedicine_82
+      rect:
+        serializedVersion: 2
+        x: 153
+        y: 405
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 472c3fd4cd8090770800000000000000
+      internalID: 8577396707597468276
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: manaMedicine_83
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 407
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9510d018a78c3acc0800000000000000
+      internalID: -3700894040291737255
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: manaMedicine_84
+      rect:
+        serializedVersion: 2
+        x: 149
+        y: 392
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a78c84ce1528d050800000000000000
+      internalID: 5825446932080527267
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: manaMedicine_85
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 352
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d11632f61d9919190800000000000000
+      internalID: -7957409941795151587
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: manaMedicine_86
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 356
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 242753a868e140080800000000000000
+      internalID: -9222212573754723774
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: manaMedicine_87
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 353
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 299b93dc3862a5350800000000000000
+      internalID: 6006155400577661330
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: manaMedicine_88
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 338
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f55dd3281f5982c0800000000000000
+      internalID: -4428904201256610313
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: manaMedicine_89
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 309
+        width: 18
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38b049577e9fafd30800000000000000
+      internalID: 4466156752996666243
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: manaMedicine_90
+      rect:
+        serializedVersion: 2
+        x: 21
+        y: 325
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d20d7e0069f0aaec0800000000000000
+      internalID: -3555011818920882131
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: manaMedicine_91
+      rect:
+        serializedVersion: 2
+        x: 27
+        y: 318
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 607f8b241d8133250800000000000000
+      internalID: 5923105221968983814
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: manaMedicine_92
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 318
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a762e6fd48f4e660800000000000000
+      internalID: 7414323900296882082
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: manaMedicine_93
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 314
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3537bb3f5dcaaa110800000000000000
+      internalID: 1273019879602746195
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: manaMedicine_94
+      rect:
+        serializedVersion: 2
+        x: 27
+        y: 306
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b4aacbcfcd5248a0800000000000000
+      internalID: -6322387779816086344
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: manaMedicine_95
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 312
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ffaa566a72d9ef8c0800000000000000
+      internalID: -3963557828418491649
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: manaMedicine_96
+      rect:
+        serializedVersion: 2
+        x: 37
+        y: 314
+        width: 13
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b2e7992230c76e20800000000000000
+      internalID: 3343852570024600240
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: manaMedicine_97
+      rect:
+        serializedVersion: 2
+        x: 45
+        y: 304
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af5d1f186fd9d63c0800000000000000
+      internalID: -4364658781784517126
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: manaMedicine_98
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 313
+        width: 12
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17b5a51c3cc6af910800000000000000
+      internalID: 1871928183144209265
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: manaMedicine_99
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 292
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa26ed969b3306730800000000000000
+      internalID: 3990246141288407722
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: manaMedicine_100
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 289
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4034ce754f02d180800000000000000
+      internalID: -9092187906553663414
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: manaMedicine_101
+      rect:
+        serializedVersion: 2
+        x: 21
+        y: 293
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ddff43c6263b3640800000000000000
+      internalID: 5060698146394340821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: manaMedicine_102
+      rect:
+        serializedVersion: 2
+        x: 27
+        y: 294
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65ca950d77d82a030800000000000000
+      internalID: 3504519005783829590
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: manaMedicine_103
+      rect:
+        serializedVersion: 2
+        x: 854
+        y: 290
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7306942c4d044ce10800000000000000
+      internalID: 2216968199109959735
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: manaMedicine_104
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 258
+        width: 30
+        height: 35
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31bf67fe57d1f5050800000000000000
+      internalID: 5791380038187678483
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: manaMedicine_105
+      rect:
+        serializedVersion: 2
+        x: 29
+        y: 283
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4abe46539d6fe990800000000000000
+      internalID: -7354539186897110454
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: manaMedicine_106
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 279
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: abbf73058a3956960800000000000000
+      internalID: 7594638697739844538
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: manaMedicine_107
+      rect:
+        serializedVersion: 2
+        x: 36
+        y: 278
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9bc9903a9a3198120800000000000000
+      internalID: 2416484294366698681
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: manaMedicine_108
+      rect:
+        serializedVersion: 2
+        x: 857
+        y: 285
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1dae4c89716975250800000000000000
+      internalID: 5933376062175374033
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: manaMedicine_109
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 270
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 072a0edcbfba49190800000000000000
+      internalID: -7956545543677631888
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: manaMedicine_110
+      rect:
+        serializedVersion: 2
+        x: 851
+        y: 272
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50d6aea4ba81797f0800000000000000
+      internalID: -605988500882690811
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: manaMedicine_111
+      rect:
+        serializedVersion: 2
+        x: 853
+        y: 278
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5b2e1dc9932bd650800000000000000
+      internalID: 6258635250639711071
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: manaMedicine_112
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 264
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2675158e19e380300800000000000000
+      internalID: 218493378316293986
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: manaMedicine_113
+      rect:
+        serializedVersion: 2
+        x: 850
+        y: 263
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9c8d4b0540af9680800000000000000
+      internalID: -8746095732927394660
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: manaMedicine_114
+      rect:
+        serializedVersion: 2
+        x: 854
+        y: 268
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c394347e943bbcb0800000000000000
+      internalID: -4847222718775127100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: manaMedicine_115
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 259
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d07264603c7fce8f0800000000000000
+      internalID: -509760240803764467
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: manaMedicine_116
+      rect:
+        serializedVersion: 2
+        x: 854
+        y: 254
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e5f9aafb801cbe90800000000000000
+      internalID: -7008708726703393308
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: manaMedicine_117
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 247
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6fa81d86a0dab8e0800000000000000
+      internalID: -1676798497491734676
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: manaMedicine_118
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 223
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03886cbf8585abe50800000000000000
+      internalID: 6825865324437866544
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: manaMedicine_119
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 235
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00684f60a54b5e740800000000000000
+      internalID: 5180745245116368384
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: manaMedicine_120
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 230
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14d5b03b2c2aeb390800000000000000
+      internalID: -7800618547447898815
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: manaMedicine_121
+      rect:
+        serializedVersion: 2
+        x: 37
+        y: 227
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2d06e3d03d6bb0f0800000000000000
+      internalID: -1100165627481027283
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: manaMedicine_122
+      rect:
+        serializedVersion: 2
+        x: 852
+        y: 227
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8276b657ca0dd810800000000000000
+      internalID: 1791600078032892555
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: manaMedicine_123
+      rect:
+        serializedVersion: 2
+        x: 21
+        y: 184
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab50ea2c6887a6350800000000000000
+      internalID: 6010749172866483642
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: manaMedicine_124
+      rect:
+        serializedVersion: 2
+        x: 874
+        y: 180
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83615f1fd2f282f90800000000000000
+      internalID: -6978275748231178696
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: manaMedicine_125
+      rect:
+        serializedVersion: 2
+        x: 856
+        y: 176
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5defac53ad391710800000000000000
+      internalID: 1664429309134105950
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: manaMedicine_126
+      rect:
+        serializedVersion: 2
+        x: 890
+        y: 148
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a7d5083f8ac11650800000000000000
+      internalID: 6201960878334924713
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: manaMedicine_127
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 134
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7079cb2394ec80650800000000000000
+      internalID: 6199431700854642439
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: manaMedicine_128
+      rect:
+        serializedVersion: 2
+        x: 879
+        y: 95
+        width: 50
+        height: 51
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cac2da2ff7af04fa0800000000000000
+      internalID: -5818375291123454804
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: manaMedicine_129
+      rect:
+        serializedVersion: 2
+        x: 451
+        y: 30
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e005e420cdada77b0800000000000000
+      internalID: -5225623779143692274
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: manaMedicine_130
+      rect:
+        serializedVersion: 2
+        x: 460
+        y: 31
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d56ed1713da9578c0800000000000000
+      internalID: -4002122462432205219
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: manaMedicine_131
+      rect:
+        serializedVersion: 2
+        x: 469
+        y: 36
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 216f06146ba9ef920800000000000000
+      internalID: 3026026107211150866
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: manaMedicine_132
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 31
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd90c216261fb9500800000000000000
+      internalID: 404181996419156443
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: manaMedicine_133
+      rect:
+        serializedVersion: 2
+        x: 483
+        y: 41
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4d2786af8f90e530800000000000000
+      internalID: 3882278318116384078
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: manaMedicine_134
+      rect:
+        serializedVersion: 2
+        x: 487
+        y: 42
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95050929bcef8e450800000000000000
+      internalID: 6118420244073566297
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: manaMedicine_135
+      rect:
+        serializedVersion: 2
+        x: 492
+        y: 20
+        width: 13
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9def166781f73e8a0800000000000000
+      internalID: -6277033712582263079
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: manaMedicine_136
+      rect:
+        serializedVersion: 2
+        x: 499
+        y: 0
+        width: 37
+        height: 54
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 225ee74bed54f2c30800000000000000
+      internalID: 4336761788994348322
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: manaMedicine_137
+      rect:
+        serializedVersion: 2
+        x: 521
+        y: 37
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1eed10451a43bec0800000000000000
+      internalID: -3552414225934717410
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: manaMedicine_138
+      rect:
+        serializedVersion: 2
+        x: 530
+        y: 34
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b91588f9b9aca560800000000000000
+      internalID: 7326417310028470710
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: manaMedicine_139
+      rect:
+        serializedVersion: 2
+        x: 536
+        y: 32
+        width: 15
+        height: 21
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 541909fb90a160a60800000000000000
+      internalID: 7639822447051575621
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: manaMedicine_140
+      rect:
+        serializedVersion: 2
+        x: 547
+        y: 35
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca1d954f856b81420800000000000000
+      internalID: 2601029277979365804
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: manaMedicine_141
+      rect:
+        serializedVersion: 2
+        x: 552
+        y: 32
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2262c5c36ed4e89a0800000000000000
+      internalID: -6228955583356328414
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: manaMedicine_142
+      rect:
+        serializedVersion: 2
+        x: 559
+        y: 36
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb670cd74475c22d0800000000000000
+      internalID: -3302168475090258245
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: manaMedicine_143
+      rect:
+        serializedVersion: 2
+        x: 583
+        y: 28
+        width: 11
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b2646d287a5729e0800000000000000
+      internalID: -1646247666576497993
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: manaMedicine_144
+      rect:
+        serializedVersion: 2
+        x: 595
+        y: 34
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d490b8fcc75884770800000000000000
+      internalID: 8595266659941026125
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: manaMedicine_145
+      rect:
+        serializedVersion: 2
+        x: 626
+        y: 24
+        width: 16
+        height: 21
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1180db8528b536870800000000000000
+      internalID: 8674877922638366737
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: manaMedicine_146
+      rect:
+        serializedVersion: 2
+        x: 433
+        y: 34
+        width: 11
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be496244cdfd7e440800000000000000
+      internalID: 4965183251328439531
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: manaMedicine_147
+      rect:
+        serializedVersion: 2
+        x: 464
+        y: 22
+        width: 21
+        height: 19
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e4818d2b2abfbcb0800000000000000
+      internalID: -4845949979417541402
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: manaMedicine_148
+      rect:
+        serializedVersion: 2
+        x: 527
+        y: 29
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b6ab09babfc028d0800000000000000
+      internalID: -2873068161386961223
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: manaMedicine_149
+      rect:
+        serializedVersion: 2
+        x: 535
+        y: 16
+        width: 17
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f643867a62a584a70800000000000000
+      internalID: 8811391793014256751
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: manaMedicine_150
+      rect:
+        serializedVersion: 2
+        x: 567
+        y: 28
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9019956b157c53fd0800000000000000
+      internalID: -2362763275720355575
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: manaMedicine_151
+      rect:
+        serializedVersion: 2
+        x: 621
+        y: 27
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3cee298da07453f40800000000000000
+      internalID: 5707546214670724803
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: manaMedicine_152
+      rect:
+        serializedVersion: 2
+        x: 468
+        y: 12
+        width: 15
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f539ced057a88a40800000000000000
+      internalID: 5370726521416267257
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: manaMedicine_153
+      rect:
+        serializedVersion: 2
+        x: 479
+        y: 18
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae5f8be5324bbeab0800000000000000
+      internalID: -4977686899121916438
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: manaMedicine_154
+      rect:
+        serializedVersion: 2
+        x: 516
+        y: 14
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a2899504c36a5bd0800000000000000
+      internalID: -2640688537940688220
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: manaMedicine_155
+      rect:
+        serializedVersion: 2
+        x: 557
+        y: 18
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c695b2d425fa6b980800000000000000
+      internalID: -8523432476735219348
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: manaMedicine_156
+      rect:
+        serializedVersion: 2
+        x: 563
+        y: 8
+        width: 20
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27617c4cb0cd81650800000000000000
+      internalID: 6203950429806990962
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: manaMedicine_157
+      rect:
+        serializedVersion: 2
+        x: 636
+        y: 18
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40f75cd8fd9e24650800000000000000
+      internalID: 6215787582090215172
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: manaMedicine_158
+      rect:
+        serializedVersion: 2
+        x: 499
+        y: 0
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2fdcb3e87c1fedc60800000000000000
+      internalID: 7844973440313052658
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: manaMedicine_159
+      rect:
+        serializedVersion: 2
+        x: 504
+        y: 4
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05d9cfb1a4c6ba360800000000000000
+      internalID: 7181953096325307728
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: manaMedicine_160
+      rect:
+        serializedVersion: 2
+        x: 567
+        y: 2
+        width: 12
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0cd6b3a064982d5d0800000000000000
+      internalID: -3039215864609280576
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: manaMedicine_161
+      rect:
+        serializedVersion: 2
+        x: 630
+        y: 3
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9863cff46b152b5f0800000000000000
+      internalID: -742441145094883703
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: c3c63f3f099482a499a983c1dcb4cd65
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      manaMedicine_0: 2308811366670460314
+      manaMedicine_1: -3649931382184153151
+      manaMedicine_10: -9182802131638151125
+      manaMedicine_100: -9092187906553663414
+      manaMedicine_101: 5060698146394340821
+      manaMedicine_102: 3504519005783829590
+      manaMedicine_103: 2216968199109959735
+      manaMedicine_104: 5791380038187678483
+      manaMedicine_105: -7354539186897110454
+      manaMedicine_106: 7594638697739844538
+      manaMedicine_107: 2416484294366698681
+      manaMedicine_108: 5933376062175374033
+      manaMedicine_109: -7956545543677631888
+      manaMedicine_11: 7122263420458315479
+      manaMedicine_110: -605988500882690811
+      manaMedicine_111: 6258635250639711071
+      manaMedicine_112: 218493378316293986
+      manaMedicine_113: -8746095732927394660
+      manaMedicine_114: -4847222718775127100
+      manaMedicine_115: -509760240803764467
+      manaMedicine_116: -7008708726703393308
+      manaMedicine_117: -1676798497491734676
+      manaMedicine_118: 6825865324437866544
+      manaMedicine_119: 5180745245116368384
+      manaMedicine_12: 1557939879606938321
+      manaMedicine_120: -7800618547447898815
+      manaMedicine_121: -1100165627481027283
+      manaMedicine_122: 1791600078032892555
+      manaMedicine_123: 6010749172866483642
+      manaMedicine_124: -6978275748231178696
+      manaMedicine_125: 1664429309134105950
+      manaMedicine_126: 6201960878334924713
+      manaMedicine_127: 6199431700854642439
+      manaMedicine_128: -5818375291123454804
+      manaMedicine_129: -5225623779143692274
+      manaMedicine_13: -3420806858561811991
+      manaMedicine_130: -4002122462432205219
+      manaMedicine_131: 3026026107211150866
+      manaMedicine_132: 404181996419156443
+      manaMedicine_133: 3882278318116384078
+      manaMedicine_134: 6118420244073566297
+      manaMedicine_135: -6277033712582263079
+      manaMedicine_136: 4336761788994348322
+      manaMedicine_137: -3552414225934717410
+      manaMedicine_138: 7326417310028470710
+      manaMedicine_139: 7639822447051575621
+      manaMedicine_14: 1837845816323877016
+      manaMedicine_140: 2601029277979365804
+      manaMedicine_141: -6228955583356328414
+      manaMedicine_142: -3302168475090258245
+      manaMedicine_143: -1646247666576497993
+      manaMedicine_144: 8595266659941026125
+      manaMedicine_145: 8674877922638366737
+      manaMedicine_146: 4965183251328439531
+      manaMedicine_147: -4845949979417541402
+      manaMedicine_148: -2873068161386961223
+      manaMedicine_149: 8811391793014256751
+      manaMedicine_15: 4709670763702359633
+      manaMedicine_150: -2362763275720355575
+      manaMedicine_151: 5707546214670724803
+      manaMedicine_152: 5370726521416267257
+      manaMedicine_153: -4977686899121916438
+      manaMedicine_154: -2640688537940688220
+      manaMedicine_155: -8523432476735219348
+      manaMedicine_156: 6203950429806990962
+      manaMedicine_157: 6215787582090215172
+      manaMedicine_158: 7844973440313052658
+      manaMedicine_159: 7181953096325307728
+      manaMedicine_16: 435395084957529666
+      manaMedicine_160: -3039215864609280576
+      manaMedicine_161: -742441145094883703
+      manaMedicine_17: 6915455375782482590
+      manaMedicine_18: 6813164268799826336
+      manaMedicine_19: 7289087684174037183
+      manaMedicine_2: -433101019134334109
+      manaMedicine_20: -1190004021490694083
+      manaMedicine_21: 5344181564915017598
+      manaMedicine_22: 7788315757498724682
+      manaMedicine_23: -3493407945956925077
+      manaMedicine_24: 6393237694851485234
+      manaMedicine_25: -6110041654496442667
+      manaMedicine_26: -8692912463143207464
+      manaMedicine_27: 5997009872654569394
+      manaMedicine_28: -8541038992483942381
+      manaMedicine_29: -7602888116069033834
+      manaMedicine_3: 3042389217561826700
+      manaMedicine_30: -5283908125260824695
+      manaMedicine_31: 2117727408503023665
+      manaMedicine_32: 4798530498791470577
+      manaMedicine_33: -3439351770763974064
+      manaMedicine_34: -2595169617393746083
+      manaMedicine_35: 3711682081986258165
+      manaMedicine_36: -857075226812343443
+      manaMedicine_37: 581736913345314444
+      manaMedicine_38: -8952818392504047117
+      manaMedicine_39: 813966779645905192
+      manaMedicine_4: 946018600025859818
+      manaMedicine_40: 5086422279122375088
+      manaMedicine_41: -7113459240413311765
+      manaMedicine_42: 8968918375153216619
+      manaMedicine_43: 5009409947945697157
+      manaMedicine_44: -6793259043317979463
+      manaMedicine_45: -6292398161750579519
+      manaMedicine_46: -272776663273313157
+      manaMedicine_47: -4056714030010140262
+      manaMedicine_48: -119069879333917911
+      manaMedicine_49: 2025355105681050000
+      manaMedicine_5: 8218243632253425986
+      manaMedicine_50: -2148562429111634162
+      manaMedicine_51: 1972450377121620390
+      manaMedicine_52: -2967248190594859379
+      manaMedicine_53: 318042810541306915
+      manaMedicine_54: -2075104716255502288
+      manaMedicine_55: 2745728516353202317
+      manaMedicine_56: -6474627831414065545
+      manaMedicine_57: -2929789770759699591
+      manaMedicine_58: -5889796691242443312
+      manaMedicine_59: 7687393494730446001
+      manaMedicine_6: -5387661526495124711
+      manaMedicine_60: -7261548940186904948
+      manaMedicine_61: -8799734620092417281
+      manaMedicine_62: -9208377304162041362
+      manaMedicine_63: -1521052317115221833
+      manaMedicine_64: -3352708513923671377
+      manaMedicine_65: -2480326511183007914
+      manaMedicine_66: -8188925257925804489
+      manaMedicine_67: -9116253653833257610
+      manaMedicine_68: -9132885784401830206
+      manaMedicine_69: 6698095093304056561
+      manaMedicine_7: 1722640497528660979
+      manaMedicine_70: -8491913879031698227
+      manaMedicine_71: -2603392771284381612
+      manaMedicine_72: 7377029810144894702
+      manaMedicine_73: -5275208974865121336
+      manaMedicine_74: 440308464166315952
+      manaMedicine_75: 3112030623154298446
+      manaMedicine_76: 8918720037550766458
+      manaMedicine_77: -9050090757316764426
+      manaMedicine_78: 1445330782392111556
+      manaMedicine_79: 5119698528202929097
+      manaMedicine_8: 8731008930860086345
+      manaMedicine_80: 6023813414303334104
+      manaMedicine_81: -7484016946330055395
+      manaMedicine_82: 8577396707597468276
+      manaMedicine_83: -3700894040291737255
+      manaMedicine_84: 5825446932080527267
+      manaMedicine_85: -7957409941795151587
+      manaMedicine_86: -9222212573754723774
+      manaMedicine_87: 6006155400577661330
+      manaMedicine_88: -4428904201256610313
+      manaMedicine_89: 4466156752996666243
+      manaMedicine_9: 2302369525908729561
+      manaMedicine_90: -3555011818920882131
+      manaMedicine_91: 5923105221968983814
+      manaMedicine_92: 7414323900296882082
+      manaMedicine_93: 1273019879602746195
+      manaMedicine_94: -6322387779816086344
+      manaMedicine_95: -3963557828418491649
+      manaMedicine_96: 3343852570024600240
+      manaMedicine_97: -4364658781784517126
+      manaMedicine_98: 1871928183144209265
+      manaMedicine_99: 3990246141288407722
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
