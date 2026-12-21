@@ -799,6 +799,29 @@ MonoBehaviour:
   globalSkillCooldown: 1
   trapDamage: 10
   invulnerableTime: 1
+  overrideItemKeybinds: 0
+  useRandomPotionKey: 113
+  useFullHpKey: 101
+  useFullMpKey: 102
+  reviveKey: 114
+  p2UseRandomPotionKey: 263
+  p2UseFullHpKey: 264
+  p2UseFullMpKey: 265
+  p2ReviveKey: 256
+  overwriteHeldPotion: 0
+  maxBuffPotionsPerType: 99
+  startingReviveCoins: 0
+  maxFullPotions: 99
+  allowUsePotionAtFull: 0
+  buffAutoActivateDelay: 1
+  damageBoostMultiplier: 2
+  damageBoostDuration: 10
+  hitboxExpandScale: {x: 1.6, y: 1.35}
+  hitboxExpandForwardOffset: 0
+  hitboxExpandDuration: 10
+  invulnerableBuffDuration: 6
+  combatHitboxColliders: []
+  maxRevivesPerStage: 3
   canReceiveInput: 1
   inputReceived: 0
   walkSpeed: 0
