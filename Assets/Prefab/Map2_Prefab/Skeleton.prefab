@@ -186,10 +186,15 @@ MonoBehaviour:
   detectionRange: 6
   attackRange: 1.5
   attackCooldown: 2.5
+  attackWindupDelay: 0.65
+  hitStunCooldown: 0.3
   pointA: {fileID: 0}
   pointB: {fileID: 0}
   healthCanvas: {fileID: 5772852062000450806}
   healthFill: {fileID: 3191782704360325768}
+  lootTable: {fileID: 11400000, guid: 049a2d7813b02c54e9d8ecb0efc105e9, type: 2}
+  overrideDifficultyForTest: 0
+  testDifficulty: 1
 --- !u!61 &7988732694381246062
 BoxCollider2D:
   m_ObjectHideFlags: 0
