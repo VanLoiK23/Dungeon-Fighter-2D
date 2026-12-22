@@ -9,6 +9,7 @@ public class HomeSceneController : MonoBehaviour
     [SerializeField] private GameObject saveMenuPanel;
     [SerializeField] private GameObject characterSelectionPanel;
     [SerializeField] private TextMeshProUGUI characterSelectionTitle;
+    [SerializeField] private TextMeshProUGUI saveStatusText;
     [SerializeField] private string sampleSceneName = "SampleScene";
     [SerializeField] private string versusSceneName = "Arena_Map";
 
@@ -21,6 +22,7 @@ public class HomeSceneController : MonoBehaviour
 
     private void Start()
     {
+        
         if (modePanels == null || modePanels.Length == 0)
         {
             Debug.LogError("Assign the mode panels in the HomeSceneController Inspector.", this);
@@ -92,7 +94,36 @@ public class HomeSceneController : MonoBehaviour
     public void SelectLoadGame()
     {
         isLoadGame = true;
-        StartDungeonCharacterSelection();
+        isVersusSelection = false;
+
+        if (selectedPlayerCount <= 0)
+        {
+            Debug.LogError("Select a player count before loading a game.", this);
+            return;
+        }
+
+        if (!GameSaveManager.TryLoadSave(selectedPlayerCount))
+        {
+            ShowSaveStatus("Không tìm thấy bản lưu phù hợp hoặc dữ liệu lưu bị lỗi.");
+            Debug.LogWarning(
+                $"No valid {selectedPlayerCount}-player save exists.",
+                this);
+            return;
+        }
+
+        int player1Character = GameSaveManager.GetSavedCharacterIndex(1);
+        int player2Character = selectedPlayerCount > 1
+            ? GameSaveManager.GetSavedCharacterIndex(2)
+            : 0;
+
+        GameSelectionData.SetSelection(
+            selectedPlayerCount,
+            false,
+            true,
+            player1Character,
+            player2Character);
+
+        LoadSelectedScene();
     }
 
     public void SelectCharacterOne()
@@ -203,6 +234,12 @@ public class HomeSceneController : MonoBehaviour
 
         int player1Character = selectedCharacters[0];
         int player2Character = selectedPlayerCount > 1 ? selectedCharacters[1] : 0;
+
+        GameSaveManager.StartNewGame(
+            selectedPlayerCount,
+            player1Character,
+            player2Character);
+
         GameSelectionData.SetSelection(
             selectedPlayerCount,
             isVersusSelection,
@@ -232,7 +269,9 @@ public class HomeSceneController : MonoBehaviour
 
     private void LoadSelectedScene()
     {
-        string sceneName = isVersusSelection ? versusSceneName : sampleSceneName;
+        string sceneName = isVersusSelection
+            ? versusSceneName
+            : (isLoadGame ? GameSaveManager.GetSceneToLoad() : sampleSceneName);
         if (string.IsNullOrWhiteSpace(sceneName))
         {
             Debug.LogError("The selected scene name is not configured on HomeSceneController.", this);
@@ -265,6 +304,15 @@ public class HomeSceneController : MonoBehaviour
 
         characterSelectionTitle.text =
             $"CHỌN NHÂN VẬT - P{selectedCharacterCount + 1}";
+    }
+
+    private void ShowSaveStatus(string message)
+    {
+        if (saveStatusText != null)
+        {
+            saveStatusText.text = message;
+            saveStatusText.gameObject.SetActive(true);
+        }
     }
 
     private void HideSubPanels()
