@@ -189603,27 +189603,39 @@ MonoBehaviour:
   - label: Wizard
     prefab: {fileID: 5640719137221808857, guid: 1421f67f21acc2847bba158862aab5f8, type: 3}
     count: 2
-    lootTableOverride: {fileID: 0}
+    lootTableOverride: {fileID: 11400000, guid: 049a2d7813b02c54e9d8ecb0efc105e9, type: 2}
     overrideDifficultyForTest: 0
-    testDifficulty: 0
+    testDifficulty: 1
   - label: Skeleton
     prefab: {fileID: 297041268233401277, guid: b6f756a79a96efc49a1ba8a26c4f4ac4, type: 3}
     count: 3
-    lootTableOverride: {fileID: 0}
+    lootTableOverride: {fileID: 11400000, guid: 049a2d7813b02c54e9d8ecb0efc105e9, type: 2}
     overrideDifficultyForTest: 0
-    testDifficulty: 0
+    testDifficulty: 1
   - label: Goblin
     prefab: {fileID: 1105585269483927984, guid: 751f6ed92f388cb46ae05eb25a3b6335, type: 3}
     count: 4
-    lootTableOverride: {fileID: 0}
+    lootTableOverride: {fileID: 11400000, guid: 049a2d7813b02c54e9d8ecb0efc105e9, type: 2}
     overrideDifficultyForTest: 0
-    testDifficulty: 0
+    testDifficulty: 1
   - label: Flying eye
     prefab: {fileID: 8807373782298677798, guid: db1a318a1d3b5fb4e8eb1bbbc0963598, type: 3}
     count: 2
-    lootTableOverride: {fileID: 0}
+    lootTableOverride: {fileID: 11400000, guid: 049a2d7813b02c54e9d8ecb0efc105e9, type: 2}
     overrideDifficultyForTest: 0
-    testDifficulty: 0
+    testDifficulty: 1
+  - label: Fire worm
+    prefab: {fileID: 8933748494981617946, guid: c1219079bd47f3840a3fec4dd50df3a8, type: 3}
+    count: 3
+    lootTableOverride: {fileID: 11400000, guid: 049a2d7813b02c54e9d8ecb0efc105e9, type: 2}
+    overrideDifficultyForTest: 0
+    testDifficulty: 1
+  - label: SkeletonMap3
+    prefab: {fileID: 3350673559884337165, guid: 1a800e0db3167c6429b30287262e1980, type: 3}
+    count: 2
+    lootTableOverride: {fileID: 11400000, guid: 049a2d7813b02c54e9d8ecb0efc105e9, type: 2}
+    overrideDifficultyForTest: 0
+    testDifficulty: 1
   spacing: 3
   distributeEvenly: 0
   spawnOnStart: 1
@@ -193159,27 +193171,33 @@ MonoBehaviour:
   - label: Wizard
     prefab: {fileID: 5640719137221808857, guid: 1421f67f21acc2847bba158862aab5f8, type: 3}
     count: 2
-    lootTableOverride: {fileID: 0}
+    lootTableOverride: {fileID: 11400000, guid: 049a2d7813b02c54e9d8ecb0efc105e9, type: 2}
     overrideDifficultyForTest: 0
-    testDifficulty: 0
+    testDifficulty: 1
   - label: Skeleton
     prefab: {fileID: 297041268233401277, guid: b6f756a79a96efc49a1ba8a26c4f4ac4, type: 3}
     count: 3
-    lootTableOverride: {fileID: 0}
+    lootTableOverride: {fileID: 11400000, guid: 049a2d7813b02c54e9d8ecb0efc105e9, type: 2}
     overrideDifficultyForTest: 0
-    testDifficulty: 0
+    testDifficulty: 1
   - label: Goblin
     prefab: {fileID: 1105585269483927984, guid: 751f6ed92f388cb46ae05eb25a3b6335, type: 3}
     count: 4
-    lootTableOverride: {fileID: 0}
+    lootTableOverride: {fileID: 11400000, guid: 049a2d7813b02c54e9d8ecb0efc105e9, type: 2}
     overrideDifficultyForTest: 0
-    testDifficulty: 0
+    testDifficulty: 1
   - label: Flying eye
     prefab: {fileID: 8807373782298677798, guid: db1a318a1d3b5fb4e8eb1bbbc0963598, type: 3}
     count: 2
-    lootTableOverride: {fileID: 0}
+    lootTableOverride: {fileID: 11400000, guid: 049a2d7813b02c54e9d8ecb0efc105e9, type: 2}
     overrideDifficultyForTest: 0
-    testDifficulty: 0
+    testDifficulty: 1
+  - label: Fire worm
+    prefab: {fileID: 8933748494981617946, guid: c1219079bd47f3840a3fec4dd50df3a8, type: 3}
+    count: 3
+    lootTableOverride: {fileID: 11400000, guid: 049a2d7813b02c54e9d8ecb0efc105e9, type: 2}
+    overrideDifficultyForTest: 0
+    testDifficulty: 1
   spacing: 3
   distributeEvenly: 0
   spawnOnStart: 1
