@@ -10,15 +10,10 @@ public sealed class ScenePortal : MonoBehaviour
     [SerializeField] private string targetSceneName = "Map_2_Dark";
 
     private readonly HashSet<PlayerController> playersInPortal = new HashSet<PlayerController>();
-    private int requiredPlayerCount;
     private bool isLoading;
 
     private void Awake()
     {
-        requiredPlayerCount = GameSelectionData.HasSelection
-            ? Mathf.Clamp(GameSelectionData.PlayerCount, 1, 2)
-            : 1;
-
         Collider2D portalCollider = GetComponent<Collider2D>();
         if (portalCollider == null)
         {
@@ -27,6 +22,14 @@ public sealed class ScenePortal : MonoBehaviour
         }
 
         portalCollider.isTrigger = true;
+    }
+
+    private void Update()
+    {
+        if (!isLoading && playersInPortal.Count > 0)
+        {
+            TryLoadTargetSceneWhenAllLivingPlayersAreInside();
+        }
     }
 
     private void OnTriggerEnter2D(Collider2D other)
@@ -38,10 +41,7 @@ public sealed class ScenePortal : MonoBehaviour
         }
 
         playersInPortal.Add(player);
-        if (playersInPortal.Count >= requiredPlayerCount)
-        {
-            LoadTargetScene();
-        }
+        TryLoadTargetSceneWhenAllLivingPlayersAreInside();
     }
 
     private void OnTriggerExit2D(Collider2D other)
@@ -50,6 +50,34 @@ public sealed class ScenePortal : MonoBehaviour
         if (player != null)
         {
             playersInPortal.Remove(player);
+        }
+    }
+
+    private void TryLoadTargetSceneWhenAllLivingPlayersAreInside()
+    {
+        playersInPortal.RemoveWhere(player => player == null || player.IsDead);
+
+        PlayerController[] players = FindObjectsByType<PlayerController>(FindObjectsSortMode.None);
+        int livingPlayerCount = 0;
+        int livingPlayersInPortal = 0;
+        for (int i = 0; i < players.Length; i++)
+        {
+            PlayerController player = players[i];
+            if (player == null || player.IsDead)
+            {
+                continue;
+            }
+
+            livingPlayerCount++;
+            if (playersInPortal.Contains(player))
+            {
+                livingPlayersInPortal++;
+            }
+        }
+
+        if (livingPlayerCount > 0 && livingPlayersInPortal >= livingPlayerCount)
+        {
+            LoadTargetScene();
         }
     }
 
@@ -75,6 +103,7 @@ public sealed class ScenePortal : MonoBehaviour
         }
 
         isLoading = true;
+        GameSaveManager.SaveBeforeSceneChange(targetSceneName);
         SceneManager.LoadScene(targetSceneName);
     }
 }

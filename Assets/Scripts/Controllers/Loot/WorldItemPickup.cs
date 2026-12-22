@@ -45,9 +45,17 @@ public class WorldItemPickup : MonoBehaviour
     private bool hasLaunched;
     private float lastFullNoticeTime = -999f;
     private int resolvedGroundMask;
+    private WorldItemSaveIdentity saveIdentity;
 
     private void Awake()
     {
+        saveIdentity = GetComponent<WorldItemSaveIdentity>();
+        if (saveIdentity == null)
+        {
+            saveIdentity = gameObject.AddComponent<WorldItemSaveIdentity>();
+        }
+        saveIdentity.EnsureId();
+
         pickupCollider = GetComponent<Collider2D>();
         if (pickupCollider != null)
         {
@@ -355,6 +363,16 @@ public class WorldItemPickup : MonoBehaviour
         }
 
         isCollected = true;
+        if (saveIdentity == null)
+        {
+            saveIdentity = GetComponent<WorldItemSaveIdentity>();
+        }
+        if (saveIdentity != null)
+        {
+            saveIdentity.EnsureId();
+            GameSaveManager.RecordCollectedItem(saveIdentity.ItemId);
+        }
+
         if (pickupCollider != null)
         {
             pickupCollider.enabled = false;

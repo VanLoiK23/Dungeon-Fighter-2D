@@ -60,9 +60,22 @@ public class EnemyAI : MonoBehaviour
     private int comboIndex = 0;
     private int activeAttackDamage = 10;
     private float activeAttackRange = 1.5f;
+    private EnemySaveIdentity saveIdentity;
 
     void Start()
     {
+        saveIdentity = GetComponent<EnemySaveIdentity>();
+        if (saveIdentity == null)
+        {
+            saveIdentity = gameObject.AddComponent<EnemySaveIdentity>();
+        }
+        saveIdentity.EnsureId();
+        if (GameSaveManager.IsEnemyDefeated(saveIdentity.EnemyId))
+        {
+            gameObject.SetActive(false);
+            return;
+        }
+
         currentHealth = maxHealth;
         rb = GetComponent<Rigidbody2D>();
         anim = GetComponent<Animator>();
@@ -308,6 +321,16 @@ void AttackPlayer()
         if (enemyCollider != null) enemyCollider.enabled = false;
 
         if (healthCanvas != null) healthCanvas.enabled = false;
+
+        if (saveIdentity == null)
+        {
+            saveIdentity = GetComponent<EnemySaveIdentity>();
+        }
+        if (saveIdentity != null)
+        {
+            saveIdentity.EnsureId();
+            GameSaveManager.RecordDefeatedEnemy(saveIdentity.EnemyId);
+        }
 
         if (lootTable != null && !GameSelectionData.IsPvpModeActive())
         {

@@ -85,6 +85,8 @@ public class PlayerController : MonoBehaviour
     public bool IsBlocking => isBlocking;
     public bool IsInvulnerable => invulTimer > 0f || potionInvulTimer > 0f;
     public bool IsPvpManaEnabled => GameSelectionData.IsPvpSceneActive();
+    public int CurrentHealth => currentHealth;
+    public int MaxHealth => maxHealth;
     public float CurrentMana => currentMana;
     public float MaxMana => maxMana;
     public RandomPotionBuffType HeldRandomPotion =>
@@ -323,12 +325,51 @@ public class PlayerController : MonoBehaviour
         reviveCoins = GameSelectionData.IsPvpModeActive() ? 0 : Mathf.Max(0, startingReviveCoins);
         revivesUsedThisStage = 0;
         NotifyInventoryOrBuffChanged();
+        GameSaveManager.ApplyPendingStateToPlayer(this);
     }
 
     public void SetPlayerSlot(int playerSlot)
     {
         isPlayer1 = playerSlot != 2;
         AssignInputs();
+        NotifyInventoryOrBuffChanged();
+    }
+
+    public void ApplySaveState(PlayerSaveData data)
+    {
+        if (data == null)
+        {
+            return;
+        }
+
+        if (data.hasPosition)
+        {
+            transform.position = new Vector3(
+                data.positionX,
+                data.positionY,
+                data.positionZ);
+        }
+
+        if (data.maxHealth > 0)
+        {
+            maxHealth = data.maxHealth;
+            currentHealth = Mathf.Clamp(data.currentHealth, 0, maxHealth);
+        }
+        if (data.maxMana > 0f)
+        {
+            maxMana = data.maxMana;
+            currentMana = Mathf.Clamp(data.currentMana, 0f, maxMana);
+        }
+
+        reviveCoins = Mathf.Max(0, data.reviveCoins);
+        fullHealthPotions = Mathf.Max(0, data.fullHealthPotions);
+        fullManaPotions = Mathf.Max(0, data.fullManaPotions);
+        SetBuffPotionCount(RandomPotionBuffType.DamageBoost, data.damageBoostPotions);
+        SetBuffPotionCount(RandomPotionBuffType.HitboxExpand, data.hitboxExpandPotions);
+        SetBuffPotionCount(RandomPotionBuffType.Invulnerable, data.invulnerablePotions);
+
+        UpdateHealthUI(false);
+        UpdateManaUI(false);
         NotifyInventoryOrBuffChanged();
     }
 
@@ -1810,6 +1851,8 @@ public class PlayerController : MonoBehaviour
 
         if (anim != null) anim.SetBool("isDead", true);
         if (rb != null) rb.linearVelocity = Vector2.zero;
+
+        GameSaveManager.HandlePlayerDeath(this);
 
         this.enabled = false; // Tắt script 
         Died?.Invoke(this);

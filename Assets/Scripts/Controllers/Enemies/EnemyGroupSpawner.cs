@@ -1,6 +1,7 @@
 using System;
 using System.Collections.Generic;
 using UnityEngine;
+using UnityEngine.SceneManagement;
 
 public class EnemyGroupSpawner : MonoBehaviour
 {
@@ -108,6 +109,18 @@ public class EnemyGroupSpawner : MonoBehaviour
             GameObject instance = Instantiate(entry.prefab, spawnPos, Quaternion.identity, parent);
             instance.name = $"{entry.prefab.name}_{i + 1}";
             instance.SetActive(true);
+
+            EnemySaveIdentity saveIdentity = instance.GetComponent<EnemySaveIdentity>();
+            if (saveIdentity == null)
+            {
+                saveIdentity = instance.AddComponent<EnemySaveIdentity>();
+            }
+            string stableId =
+                SceneManager.GetActiveScene().name + "/" +
+                EnemySaveIdentity.BuildHierarchyId(transform).Replace(
+                    SceneManager.GetActiveScene().name + "/", string.Empty) +
+                "/" + (i + 1);
+            saveIdentity.AssignId(stableId);
 
             EnemyAI ai = instance.GetComponent<EnemyAI>();
             if (ai != null)
