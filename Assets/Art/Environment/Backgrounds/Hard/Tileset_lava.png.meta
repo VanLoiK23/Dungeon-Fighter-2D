@@ -1,0 +1,7891 @@
+fileFormatVersion: 2
+guid: e562841e00f0ac844b8b6c070a8b141c
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 5145470948905748421
+    second: Tileset_lava_0
+  - first:
+      213: -6815656525282056196
+    second: Tileset_lava_1
+  - first:
+      213: -1901647594770505988
+    second: Tileset_lava_2
+  - first:
+      213: -7308310412026237777
+    second: Tileset_lava_3
+  - first:
+      213: -8038245127192768520
+    second: Tileset_lava_4
+  - first:
+      213: 2335085426121817609
+    second: Tileset_lava_5
+  - first:
+      213: 8061269479874068371
+    second: Tileset_lava_6
+  - first:
+      213: 4702178543826866497
+    second: Tileset_lava_7
+  - first:
+      213: -5324293066615899420
+    second: Tileset_lava_8
+  - first:
+      213: -7882798318438810581
+    second: Tileset_lava_9
+  - first:
+      213: -1996952305993296155
+    second: Tileset_lava_10
+  - first:
+      213: -3710707562089525080
+    second: Tileset_lava_11
+  - first:
+      213: -7036217375625176601
+    second: Tileset_lava_12
+  - first:
+      213: 6737721497631711380
+    second: Tileset_lava_13
+  - first:
+      213: -5424323541911398244
+    second: Tileset_lava_14
+  - first:
+      213: -2833105839905634054
+    second: Tileset_lava_15
+  - first:
+      213: -804692778694183537
+    second: Tileset_lava_16
+  - first:
+      213: 8932593704758435069
+    second: Tileset_lava_17
+  - first:
+      213: -1769436655421329377
+    second: Tileset_lava_18
+  - first:
+      213: -1761986518748218533
+    second: Tileset_lava_19
+  - first:
+      213: 9135194876248927346
+    second: Tileset_lava_20
+  - first:
+      213: -6276162062027846447
+    second: Tileset_lava_21
+  - first:
+      213: -6619057572364996984
+    second: Tileset_lava_22
+  - first:
+      213: 4010609196641735614
+    second: Tileset_lava_23
+  - first:
+      213: -1443360075463755719
+    second: Tileset_lava_24
+  - first:
+      213: 2526116452120738465
+    second: Tileset_lava_25
+  - first:
+      213: -3225435491917007117
+    second: Tileset_lava_26
+  - first:
+      213: 3685177186771923233
+    second: Tileset_lava_27
+  - first:
+      213: -7120192085975578199
+    second: Tileset_lava_28
+  - first:
+      213: 8424127567640487391
+    second: Tileset_lava_29
+  - first:
+      213: 8122907798409836104
+    second: Tileset_lava_30
+  - first:
+      213: 1481288470603081832
+    second: Tileset_lava_31
+  - first:
+      213: -7051444291966609888
+    second: Tileset_lava_32
+  - first:
+      213: 7088635778162046374
+    second: Tileset_lava_33
+  - first:
+      213: 3095689681622133490
+    second: Tileset_lava_34
+  - first:
+      213: 349809737980064916
+    second: Tileset_lava_35
+  - first:
+      213: 7156606679923624188
+    second: Tileset_lava_36
+  - first:
+      213: 352684219198324707
+    second: Tileset_lava_37
+  - first:
+      213: -8902572944824814558
+    second: Tileset_lava_38
+  - first:
+      213: 773078544276293975
+    second: Tileset_lava_39
+  - first:
+      213: 5827230288366719815
+    second: Tileset_lava_40
+  - first:
+      213: -4380524546287472465
+    second: Tileset_lava_41
+  - first:
+      213: -8952861471448597309
+    second: Tileset_lava_42
+  - first:
+      213: 1141601278601668871
+    second: Tileset_lava_43
+  - first:
+      213: 8920905637290897377
+    second: Tileset_lava_44
+  - first:
+      213: 7596368396945856949
+    second: Tileset_lava_45
+  - first:
+      213: 2134676955722743001
+    second: Tileset_lava_46
+  - first:
+      213: 8635190627120312106
+    second: Tileset_lava_47
+  - first:
+      213: -6926192009940793379
+    second: Tileset_lava_48
+  - first:
+      213: -6630477671818368484
+    second: Tileset_lava_49
+  - first:
+      213: 930604879231135604
+    second: Tileset_lava_50
+  - first:
+      213: 7722831621897468453
+    second: Tileset_lava_51
+  - first:
+      213: -4375158671722943685
+    second: Tileset_lava_52
+  - first:
+      213: -6657715525576218313
+    second: Tileset_lava_53
+  - first:
+      213: 7244578925338164011
+    second: Tileset_lava_54
+  - first:
+      213: 8260570702457432335
+    second: Tileset_lava_55
+  - first:
+      213: -3938111489396344754
+    second: Tileset_lava_56
+  - first:
+      213: 3715120454369339172
+    second: Tileset_lava_57
+  - first:
+      213: 8166392391221977753
+    second: Tileset_lava_58
+  - first:
+      213: -4451350020224119296
+    second: Tileset_lava_59
+  - first:
+      213: 110939299430749839
+    second: Tileset_lava_60
+  - first:
+      213: -5938527110401707954
+    second: Tileset_lava_61
+  - first:
+      213: 7317394116967547133
+    second: Tileset_lava_62
+  - first:
+      213: -3562908360585881298
+    second: Tileset_lava_63
+  - first:
+      213: -8054098227282234749
+    second: Tileset_lava_64
+  - first:
+      213: -5351956714938506918
+    second: Tileset_lava_65
+  - first:
+      213: 8122628815569354756
+    second: Tileset_lava_66
+  - first:
+      213: -2966190590240658712
+    second: Tileset_lava_67
+  - first:
+      213: -1182387608940794859
+    second: Tileset_lava_68
+  - first:
+      213: 1449470630056476501
+    second: Tileset_lava_69
+  - first:
+      213: -1416695696876632392
+    second: Tileset_lava_70
+  - first:
+      213: 1293556654977266507
+    second: Tileset_lava_71
+  - first:
+      213: -4821148641435352453
+    second: Tileset_lava_72
+  - first:
+      213: 7258054970101907908
+    second: Tileset_lava_73
+  - first:
+      213: -3228323513314465824
+    second: Tileset_lava_74
+  - first:
+      213: 2193072540330225723
+    second: Tileset_lava_75
+  - first:
+      213: -3522348285953971688
+    second: Tileset_lava_76
+  - first:
+      213: -173884749316228688
+    second: Tileset_lava_77
+  - first:
+      213: 3001826720637922003
+    second: Tileset_lava_78
+  - first:
+      213: 2388340531976036036
+    second: Tileset_lava_79
+  - first:
+      213: -4792694348370079979
+    second: Tileset_lava_80
+  - first:
+      213: 1260036911395851870
+    second: Tileset_lava_81
+  - first:
+      213: -8765544256310136339
+    second: Tileset_lava_82
+  - first:
+      213: -1853305353555986570
+    second: Tileset_lava_83
+  - first:
+      213: -892512159258431846
+    second: Tileset_lava_84
+  - first:
+      213: 8108528626043168032
+    second: Tileset_lava_85
+  - first:
+      213: -4054413158265757359
+    second: Tileset_lava_86
+  - first:
+      213: -4628525424156255214
+    second: Tileset_lava_87
+  - first:
+      213: -1225855537384741896
+    second: Tileset_lava_88
+  - first:
+      213: 7542142915742726773
+    second: Tileset_lava_89
+  - first:
+      213: -4028444823168432897
+    second: Tileset_lava_90
+  - first:
+      213: -7464991148497150643
+    second: Tileset_lava_91
+  - first:
+      213: 1324960091791615620
+    second: Tileset_lava_92
+  - first:
+      213: -1121194875248400585
+    second: Tileset_lava_93
+  - first:
+      213: -4503833247153032787
+    second: Tileset_lava_94
+  - first:
+      213: -7964240962568802922
+    second: Tileset_lava_95
+  - first:
+      213: 591731351757940345
+    second: Tileset_lava_96
+  - first:
+      213: 7558975426924989511
+    second: Tileset_lava_97
+  - first:
+      213: 3748058167714361326
+    second: Tileset_lava_98
+  - first:
+      213: 2205785253903727189
+    second: Tileset_lava_99
+  - first:
+      213: -1166506694782634648
+    second: Tileset_lava_100
+  - first:
+      213: 5183101406086611298
+    second: Tileset_lava_101
+  - first:
+      213: -4423105300739897425
+    second: Tileset_lava_102
+  - first:
+      213: -5638477847328223353
+    second: Tileset_lava_103
+  - first:
+      213: 2965866134160880955
+    second: Tileset_lava_104
+  - first:
+      213: 4518859114875685857
+    second: Tileset_lava_105
+  - first:
+      213: -8531609634018190607
+    second: Tileset_lava_106
+  - first:
+      213: 5273130421738184715
+    second: Tileset_lava_107
+  - first:
+      213: -1399218900712164448
+    second: Tileset_lava_108
+  - first:
+      213: 761452696018128026
+    second: Tileset_lava_109
+  - first:
+      213: 5413702297008933705
+    second: Tileset_lava_110
+  - first:
+      213: 7187940254319340194
+    second: Tileset_lava_111
+  - first:
+      213: 8049255034353717478
+    second: Tileset_lava_112
+  - first:
+      213: 3382712445660889459
+    second: Tileset_lava_113
+  - first:
+      213: -3220675268678960924
+    second: Tileset_lava_114
+  - first:
+      213: 8922838966049256048
+    second: Tileset_lava_115
+  - first:
+      213: -8715665142449685100
+    second: Tileset_lava_116
+  - first:
+      213: -1033540652384717766
+    second: Tileset_lava_117
+  - first:
+      213: 5909361685902810548
+    second: Tileset_lava_118
+  - first:
+      213: 5580948981085849041
+    second: Tileset_lava_119
+  - first:
+      213: 5523459636314130341
+    second: Tileset_lava_120
+  - first:
+      213: 6426579769282989768
+    second: Tileset_lava_121
+  - first:
+      213: 8985788103078366093
+    second: Tileset_lava_122
+  - first:
+      213: 5362593560303130444
+    second: Tileset_lava_123
+  - first:
+      213: -7056696057186507678
+    second: Tileset_lava_124
+  - first:
+      213: -629680576826724479
+    second: Tileset_lava_125
+  - first:
+      213: -8695454255387070271
+    second: Tileset_lava_126
+  - first:
+      213: 4848064149091694444
+    second: Tileset_lava_127
+  - first:
+      213: 4464344420979234086
+    second: Tileset_lava_128
+  - first:
+      213: 5030418938197963698
+    second: Tileset_lava_129
+  - first:
+      213: -6201289982654840865
+    second: Tileset_lava_130
+  - first:
+      213: -3403593845425596263
+    second: Tileset_lava_131
+  - first:
+      213: -1990266994600266964
+    second: Tileset_lava_132
+  - first:
+      213: -9082306444809123051
+    second: Tileset_lava_133
+  - first:
+      213: -7605947773182324650
+    second: Tileset_lava_134
+  - first:
+      213: 5800574823955029641
+    second: Tileset_lava_135
+  - first:
+      213: -7856455168497072717
+    second: Tileset_lava_136
+  - first:
+      213: -1392762280436037373
+    second: Tileset_lava_137
+  - first:
+      213: -3271220400612642536
+    second: Tileset_lava_138
+  - first:
+      213: -7533559046522253901
+    second: Tileset_lava_139
+  - first:
+      213: -618707175414794733
+    second: Tileset_lava_140
+  - first:
+      213: 3631693829859227152
+    second: Tileset_lava_141
+  - first:
+      213: -1292641926376967601
+    second: Tileset_lava_142
+  - first:
+      213: -7628461345455849967
+    second: Tileset_lava_143
+  - first:
+      213: 52383661898961179
+    second: Tileset_lava_144
+  - first:
+      213: 631284528555972854
+    second: Tileset_lava_145
+  - first:
+      213: 460757354750636609
+    second: Tileset_lava_146
+  - first:
+      213: -605561625562712846
+    second: Tileset_lava_147
+  - first:
+      213: -895432402374803487
+    second: Tileset_lava_148
+  - first:
+      213: 3708048964012430400
+    second: Tileset_lava_149
+  - first:
+      213: 694032242749698411
+    second: Tileset_lava_150
+  - first:
+      213: 6840774458368420213
+    second: Tileset_lava_151
+  - first:
+      213: 7717053088742926009
+    second: Tileset_lava_152
+  - first:
+      213: 5133451145059443546
+    second: Tileset_lava_153
+  - first:
+      213: 5405799448055628203
+    second: Tileset_lava_154
+  - first:
+      213: 4456551861390832630
+    second: Tileset_lava_155
+  - first:
+      213: -1168849464911142485
+    second: Tileset_lava_156
+  - first:
+      213: 4763511808067440927
+    second: Tileset_lava_157
+  - first:
+      213: -3350021284129967502
+    second: Tileset_lava_158
+  - first:
+      213: 7596292648887159397
+    second: Tileset_lava_159
+  - first:
+      213: -4910255417917655743
+    second: Tileset_lava_160
+  - first:
+      213: -7589509187613920682
+    second: Tileset_lava_161
+  - first:
+      213: 3214573902886616658
+    second: Tileset_lava_162
+  - first:
+      213: 3510039736008079756
+    second: Tileset_lava_163
+  - first:
+      213: -7292730252091296726
+    second: Tileset_lava_164
+  - first:
+      213: 967839536974976209
+    second: Tileset_lava_165
+  - first:
+      213: 4253646365391569399
+    second: Tileset_lava_166
+  - first:
+      213: 8635234872833783963
+    second: Tileset_lava_167
+  - first:
+      213: -5397849277221852523
+    second: Tileset_lava_168
+  - first:
+      213: 6693974500559336286
+    second: Tileset_lava_169
+  - first:
+      213: 2037673098953097729
+    second: Tileset_lava_170
+  - first:
+      213: -3400208558012319608
+    second: Tileset_lava_171
+  - first:
+      213: -4745660443068665436
+    second: Tileset_lava_172
+  - first:
+      213: 6843557544945289570
+    second: Tileset_lava_173
+  - first:
+      213: 7769475025171416464
+    second: Tileset_lava_174
+  - first:
+      213: 8171150499675718647
+    second: Tileset_lava_175
+  - first:
+      213: -5547939981241982491
+    second: Tileset_lava_176
+  - first:
+      213: -2784582634679943622
+    second: Tileset_lava_177
+  - first:
+      213: 3065533000069781226
+    second: Tileset_lava_178
+  - first:
+      213: -1533889104202012217
+    second: Tileset_lava_179
+  - first:
+      213: 8412358017958009079
+    second: Tileset_lava_180
+  - first:
+      213: 889800161425046193
+    second: Tileset_lava_181
+  - first:
+      213: -3308734317631529719
+    second: Tileset_lava_182
+  - first:
+      213: 7486459061603344830
+    second: Tileset_lava_183
+  - first:
+      213: -5293008742841378214
+    second: Tileset_lava_184
+  - first:
+      213: -3752655635898425942
+    second: Tileset_lava_185
+  - first:
+      213: -7066916898595210375
+    second: Tileset_lava_186
+  - first:
+      213: 8497433948063709388
+    second: Tileset_lava_187
+  - first:
+      213: 1713158909887113848
+    second: Tileset_lava_188
+  - first:
+      213: -3088287473734663351
+    second: Tileset_lava_189
+  - first:
+      213: -3639554639934628773
+    second: Tileset_lava_190
+  - first:
+      213: 5225175005609740202
+    second: Tileset_lava_191
+  - first:
+      213: -581967119579431435
+    second: Tileset_lava_192
+  - first:
+      213: 2063873705515814418
+    second: Tileset_lava_193
+  - first:
+      213: 1146848745576224000
+    second: Tileset_lava_194
+  - first:
+      213: 2747524143308329398
+    second: Tileset_lava_195
+  - first:
+      213: -1991604082886608397
+    second: Tileset_lava_196
+  - first:
+      213: -5684802487070449650
+    second: Tileset_lava_197
+  - first:
+      213: 4206756599619370526
+    second: Tileset_lava_198
+  - first:
+      213: 7614766437922164772
+    second: Tileset_lava_199
+  - first:
+      213: -5325727625933195134
+    second: Tileset_lava_200
+  - first:
+      213: 8422602907475583932
+    second: Tileset_lava_201
+  - first:
+      213: -7408137639672761145
+    second: Tileset_lava_202
+  - first:
+      213: 312885662137908277
+    second: Tileset_lava_203
+  - first:
+      213: -618243761991200264
+    second: Tileset_lava_204
+  - first:
+      213: 1336055183584301341
+    second: Tileset_lava_205
+  - first:
+      213: 3762643778057277079
+    second: Tileset_lava_206
+  - first:
+      213: -2905456332227883732
+    second: Tileset_lava_207
+  - first:
+      213: 2527934226255016197
+    second: Tileset_lava_208
+  - first:
+      213: -3429085724805491071
+    second: Tileset_lava_209
+  - first:
+      213: -7123304794580896058
+    second: Tileset_lava_210
+  - first:
+      213: -3074998121024667063
+    second: Tileset_lava_211
+  - first:
+      213: -2906730930711935954
+    second: Tileset_lava_212
+  - first:
+      213: 4140516316047484080
+    second: Tileset_lava_213
+  - first:
+      213: -2673080199158923173
+    second: Tileset_lava_214
+  - first:
+      213: 7151797942311844938
+    second: Tileset_lava_215
+  - first:
+      213: 3513172501099457277
+    second: Tileset_lava_216
+  - first:
+      213: -1711568059715031874
+    second: Tileset_lava_217
+  - first:
+      213: 1436932813050315124
+    second: Tileset_lava_218
+  - first:
+      213: -2938884559027854364
+    second: Tileset_lava_219
+  - first:
+      213: 8590582385773658883
+    second: Tileset_lava_220
+  - first:
+      213: 481902678309306858
+    second: Tileset_lava_221
+  - first:
+      213: -8902190413998153136
+    second: Tileset_lava_222
+  - first:
+      213: -1783339779884772881
+    second: Tileset_lava_223
+  - first:
+      213: -7593737833519281892
+    second: Tileset_lava_224
+  - first:
+      213: 5719936335516666551
+    second: Tileset_lava_225
+  - first:
+      213: -4392669693923097247
+    second: Tileset_lava_226
+  - first:
+      213: -3800346596051776018
+    second: Tileset_lava_227
+  - first:
+      213: 2737729559229961129
+    second: Tileset_lava_228
+  - first:
+      213: 954527013651434918
+    second: Tileset_lava_229
+  - first:
+      213: -5080740700877606671
+    second: Tileset_lava_230
+  - first:
+      213: 1784983148533611188
+    second: Tileset_lava_231
+  - first:
+      213: -8810284120148531631
+    second: Tileset_lava_232
+  - first:
+      213: -3866646771701564552
+    second: Tileset_lava_233
+  - first:
+      213: -4274568895392506266
+    second: Tileset_lava_234
+  - first:
+      213: -5130535374146112399
+    second: Tileset_lava_235
+  - first:
+      213: 6861249017312371453
+    second: Tileset_lava_236
+  - first:
+      213: 2567470389704727030
+    second: Tileset_lava_237
+  - first:
+      213: 5076204486531448888
+    second: Tileset_lava_238
+  - first:
+      213: 7242851309587115016
+    second: Tileset_lava_239
+  - first:
+      213: 931142231845712124
+    second: Tileset_lava_240
+  - first:
+      213: -7476443312228652314
+    second: Tileset_lava_241
+  - first:
+      213: -2019385073179246343
+    second: Tileset_lava_242
+  - first:
+      213: 6064377431411713139
+    second: Tileset_lava_243
+  - first:
+      213: 5359178684465380875
+    second: Tileset_lava_244
+  - first:
+      213: 2225851008154579735
+    second: Tileset_lava_245
+  - first:
+      213: -482671672351873275
+    second: Tileset_lava_246
+  - first:
+      213: -3590752971632265758
+    second: Tileset_lava_247
+  - first:
+      213: 478699181853075312
+    second: Tileset_lava_248
+  - first:
+      213: -3683072716923068058
+    second: Tileset_lava_249
+  - first:
+      213: 7844579355966228212
+    second: Tileset_lava_250
+  - first:
+      213: -7356588787385734305
+    second: Tileset_lava_251
+  - first:
+      213: -9186607197304804206
+    second: Tileset_lava_252
+  - first:
+      213: -6863591400983870020
+    second: Tileset_lava_253
+  - first:
+      213: 6143403115617238445
+    second: Tileset_lava_254
+  - first:
+      213: -8581639672549612095
+    second: Tileset_lava_255
+  - first:
+      213: -7312594549967742410
+    second: Tileset_lava_256
+  - first:
+      213: -4034841176626618169
+    second: Tileset_lava_257
+  - first:
+      213: 2745191742562772653
+    second: Tileset_lava_258
+  - first:
+      213: 7541973423769013053
+    second: Tileset_lava_259
+  - first:
+      213: 7271487532840894552
+    second: Tileset_lava_260
+  - first:
+      213: -2492931127682501050
+    second: Tileset_lava_261
+  - first:
+      213: -1348066042096385995
+    second: Tileset_lava_262
+  - first:
+      213: 8765687753857926449
+    second: Tileset_lava_263
+  - first:
+      213: -8755820656744978006
+    second: Tileset_lava_264
+  - first:
+      213: 7882861138829892146
+    second: Tileset_lava_265
+  - first:
+      213: 1901032944196442979
+    second: Tileset_lava_266
+  - first:
+      213: 4254708533918275304
+    second: Tileset_lava_267
+  - first:
+      213: -2890962803833218188
+    second: Tileset_lava_268
+  - first:
+      213: -5146481046363078886
+    second: Tileset_lava_269
+  - first:
+      213: 8497650703512352468
+    second: Tileset_lava_270
+  - first:
+      213: 5646946141148154915
+    second: Tileset_lava_271
+  - first:
+      213: -4997252135363901751
+    second: Tileset_lava_272
+  - first:
+      213: -5356252387505347905
+    second: Tileset_lava_273
+  - first:
+      213: 5417202807196256544
+    second: Tileset_lava_274
+  - first:
+      213: -7628448020476445574
+    second: Tileset_lava_275
+  - first:
+      213: -3033668094884037937
+    second: Tileset_lava_276
+  - first:
+      213: -6985553228900818680
+    second: Tileset_lava_277
+  - first:
+      213: 5423282483986147262
+    second: Tileset_lava_278
+  - first:
+      213: -8176693311904228015
+    second: Tileset_lava_279
+  - first:
+      213: -2964250647675658128
+    second: Tileset_lava_280
+  - first:
+      213: 2663494695761838135
+    second: Tileset_lava_281
+  - first:
+      213: 1078785304957842168
+    second: Tileset_lava_282
+  - first:
+      213: 3838290187137660014
+    second: Tileset_lava_283
+  - first:
+      213: 1764065261691283779
+    second: Tileset_lava_284
+  - first:
+      213: 4721876667467029410
+    second: Tileset_lava_285
+  - first:
+      213: 7362922290252430391
+    second: Tileset_lava_286
+  - first:
+      213: -1287402544195280200
+    second: Tileset_lava_287
+  - first:
+      213: -2008386417968084251
+    second: Tileset_lava_288
+  - first:
+      213: 5890110008233696038
+    second: Tileset_lava_289
+  - first:
+      213: -1538070234842664738
+    second: Tileset_lava_290
+  - first:
+      213: -7809495872865347026
+    second: Tileset_lava_291
+  - first:
+      213: -4617600464629830706
+    second: Tileset_lava_292
+  - first:
+      213: 7219002496157373497
+    second: Tileset_lava_293
+  - first:
+      213: -3961714075064799610
+    second: Tileset_lava_294
+  - first:
+      213: 4512896598029992259
+    second: Tileset_lava_295
+  - first:
+      213: -430972675505930185
+    second: Tileset_lava_296
+  - first:
+      213: -4377281472046976148
+    second: Tileset_lava_297
+  - first:
+      213: -1904756664021608313
+    second: Tileset_lava_298
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 64
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Tileset_lava_0
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 2391
+        width: 78
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c78e9fe092686740800000000000000
+      internalID: 5145470948905748421
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_1
+      rect:
+        serializedVersion: 2
+        x: 103
+        y: 2391
+        width: 79
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf76d7b408ce961a0800000000000000
+      internalID: -6815656525282056196
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_2
+      rect:
+        serializedVersion: 2
+        x: 184
+        y: 2391
+        width: 80
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cfe5ab1869dfb95e0800000000000000
+      internalID: -1901647594770505988
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_3
+      rect:
+        serializedVersion: 2
+        x: 265
+        y: 2391
+        width: 81
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fac23eeb66aa39a90800000000000000
+      internalID: -7308310412026237777
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_4
+      rect:
+        serializedVersion: 2
+        x: 346
+        y: 2392
+        width: 80
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ff092035aa627090800000000000000
+      internalID: -8038245127192768520
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_5
+      rect:
+        serializedVersion: 2
+        x: 427
+        y: 2391
+        width: 80
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90ebe20c2d3e76020800000000000000
+      internalID: 2335085426121817609
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_6
+      rect:
+        serializedVersion: 2
+        x: 510
+        y: 2391
+        width: 80
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39f779aa1e16fdf60800000000000000
+      internalID: 8061269479874068371
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_7
+      rect:
+        serializedVersion: 2
+        x: 590
+        y: 2391
+        width: 81
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 141934fe87e714140800000000000000
+      internalID: 4702178543826866497
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_8
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 2396
+        width: 81
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4eab84c4aaf4c16b0800000000000000
+      internalID: -5324293066615899420
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_9
+      rect:
+        serializedVersion: 2
+        x: 753
+        y: 2399
+        width: 82
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2c7869b1bcaa9290800000000000000
+      internalID: -7882798318438810581
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_10
+      rect:
+        serializedVersion: 2
+        x: 836
+        y: 2390
+        width: 78
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e65fdf35766944e0800000000000000
+      internalID: -1996952305993296155
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_11
+      rect:
+        serializedVersion: 2
+        x: 918
+        y: 2390
+        width: 79
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a05c48e12be08cc0800000000000000
+      internalID: -3710707562089525080
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_12
+      rect:
+        serializedVersion: 2
+        x: 999
+        y: 2391
+        width: 79
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e91e6b83955a5e90800000000000000
+      internalID: -7036217375625176601
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_13
+      rect:
+        serializedVersion: 2
+        x: 1081
+        y: 2391
+        width: 78
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 490e9dd0102318d50800000000000000
+      internalID: 6737721497631711380
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_14
+      rect:
+        serializedVersion: 2
+        x: 1162
+        y: 2391
+        width: 79
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9815995a7ee8b4b0800000000000000
+      internalID: -5424323541911398244
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_15
+      rect:
+        serializedVersion: 2
+        x: 1243
+        y: 2391
+        width: 78
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af80751cf39cea8d0800000000000000
+      internalID: -2833105839905634054
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_16
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 2309
+        width: 78
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f857c946e2825d4f0800000000000000
+      internalID: -804692778694183537
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_17
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 2309
+        width: 78
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dfc5407c5a2f6fb70800000000000000
+      internalID: 8932593704758435069
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_18
+      rect:
+        serializedVersion: 2
+        x: 185
+        y: 2309
+        width: 78
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f107e0d9cb2b177e0800000000000000
+      internalID: -1769436655421329377
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_19
+      rect:
+        serializedVersion: 2
+        x: 265
+        y: 2309
+        width: 79
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5b3cfab89a2c87e0800000000000000
+      internalID: -1761986518748218533
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_20
+      rect:
+        serializedVersion: 2
+        x: 347
+        y: 2309
+        width: 79
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27c29c0f65bb6ce70800000000000000
+      internalID: 9135194876248927346
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_21
+      rect:
+        serializedVersion: 2
+        x: 428
+        y: 2310
+        width: 79
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1dc0c0c6bd796e8a0800000000000000
+      internalID: -6276162062027846447
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_22
+      rect:
+        serializedVersion: 2
+        x: 509
+        y: 2309
+        width: 79
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88e235b05326424a0800000000000000
+      internalID: -6619057572364996984
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_23
+      rect:
+        serializedVersion: 2
+        x: 591
+        y: 2309
+        width: 78
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb3deb2b0db88a730800000000000000
+      internalID: 4010609196641735614
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_24
+      rect:
+        serializedVersion: 2
+        x: 673
+        y: 2310
+        width: 79
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 938700b98a728fbe0800000000000000
+      internalID: -1443360075463755719
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_25
+      rect:
+        serializedVersion: 2
+        x: 754
+        y: 2310
+        width: 79
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1aa3ded77819e0320800000000000000
+      internalID: 2526116452120738465
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_26
+      rect:
+        serializedVersion: 2
+        x: 836
+        y: 2310
+        width: 79
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f6795a5283fc33d0800000000000000
+      internalID: -3225435491917007117
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_27
+      rect:
+        serializedVersion: 2
+        x: 918
+        y: 2309
+        width: 79
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 121f9ef5021642330800000000000000
+      internalID: 3685177186771923233
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_28
+      rect:
+        serializedVersion: 2
+        x: 1010
+        y: 2308
+        width: 138
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a9c0eea50fff2d90800000000000000
+      internalID: -7120192085975578199
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_29
+      rect:
+        serializedVersion: 2
+        x: 1173
+        y: 2308
+        width: 139
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd569cbc36388e470800000000000000
+      internalID: 8424127567640487391
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_30
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 2228
+        width: 78
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 846f77b0b9d5ab070800000000000000
+      internalID: 8122907798409836104
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_31
+      rect:
+        serializedVersion: 2
+        x: 103
+        y: 2228
+        width: 78
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 868ad2c04089e8410800000000000000
+      internalID: 1481288470603081832
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_32
+      rect:
+        serializedVersion: 2
+        x: 185
+        y: 2228
+        width: 78
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 026dfdfc6cc342e90800000000000000
+      internalID: -7051444291966609888
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_33
+      rect:
+        serializedVersion: 2
+        x: 266
+        y: 2228
+        width: 78
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a5397bdea4ef5260800000000000000
+      internalID: 7088635778162046374
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_34
+      rect:
+        serializedVersion: 2
+        x: 347
+        y: 2228
+        width: 79
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2faedef1d5916fa20800000000000000
+      internalID: 3095689681622133490
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_35
+      rect:
+        serializedVersion: 2
+        x: 430
+        y: 2235
+        width: 75
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49436437a16cad400800000000000000
+      internalID: 349809737980064916
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_36
+      rect:
+        serializedVersion: 2
+        x: 511
+        y: 2235
+        width: 75
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf8090aabdf515360800000000000000
+      internalID: 7156606679923624188
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_37
+      rect:
+        serializedVersion: 2
+        x: 591
+        y: 2227
+        width: 79
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3efb333cd6cf4e400800000000000000
+      internalID: 352684219198324707
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_38
+      rect:
+        serializedVersion: 2
+        x: 675
+        y: 2228
+        width: 72
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 224b6b41315b37480800000000000000
+      internalID: -8902572944824814558
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_39
+      rect:
+        serializedVersion: 2
+        x: 757
+        y: 2228
+        width: 71
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 759801f07d68aba00800000000000000
+      internalID: 773078544276293975
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_40
+      rect:
+        serializedVersion: 2
+        x: 838
+        y: 2228
+        width: 77
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 743de72c21b7ed050800000000000000
+      internalID: 5827230288366719815
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_41
+      rect:
+        serializedVersion: 2
+        x: 917
+        y: 2228
+        width: 77
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa0f7a852204533c0800000000000000
+      internalID: -4380524546287472465
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_42
+      rect:
+        serializedVersion: 2
+        x: 1000
+        y: 2235
+        width: 76
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3cc760f0deb01c380800000000000000
+      internalID: -8952861471448597309
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_43
+      rect:
+        serializedVersion: 2
+        x: 1082
+        y: 2235
+        width: 76
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7092f2e7058c7df00800000000000000
+      internalID: 1141601278601668871
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_44
+      rect:
+        serializedVersion: 2
+        x: 1173
+        y: 2227
+        width: 138
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1efe081896c6dcb70800000000000000
+      internalID: 8920905637290897377
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_45
+      rect:
+        serializedVersion: 2
+        x: 25
+        y: 2137
+        width: 75
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b916fa4fc8bb6960800000000000000
+      internalID: 7596368396945856949
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_46
+      rect:
+        serializedVersion: 2
+        x: 103
+        y: 2185
+        width: 79
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9dcf0189165ef9d10800000000000000
+      internalID: 2134676955722743001
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_47
+      rect:
+        serializedVersion: 2
+        x: 185
+        y: 2137
+        width: 76
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2fe949cf1c56d770800000000000000
+      internalID: 8635190627120312106
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_48
+      rect:
+        serializedVersion: 2
+        x: 266
+        y: 2137
+        width: 74
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd78451401931ef90800000000000000
+      internalID: -6926192009940793379
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_49
+      rect:
+        serializedVersion: 2
+        x: 349
+        y: 2137
+        width: 76
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1a6b10ffafcbf3a0800000000000000
+      internalID: -6630477671818368484
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_50
+      rect:
+        serializedVersion: 2
+        x: 429
+        y: 2055
+        width: 78
+        height: 160
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47f21d4053c2aec00800000000000000
+      internalID: 930604879231135604
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_51
+      rect:
+        serializedVersion: 2
+        x: 546
+        y: 2148
+        width: 43
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52a3a5b51720d2b60800000000000000
+      internalID: 7722831621897468453
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_52
+      rect:
+        serializedVersion: 2
+        x: 592
+        y: 2160
+        width: 47
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3bebff5e505843c0800000000000000
+      internalID: -4375158671722943685
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_53
+      rect:
+        serializedVersion: 2
+        x: 633
+        y: 2137
+        width: 32
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7392d6ae00b0b93a0800000000000000
+      internalID: -6657715525576218313
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_54
+      rect:
+        serializedVersion: 2
+        x: 673
+        y: 2137
+        width: 79
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2bff00362ae98460800000000000000
+      internalID: 7244578925338164011
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_55
+      rect:
+        serializedVersion: 2
+        x: 758
+        y: 2138
+        width: 72
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0969f9994173a270800000000000000
+      internalID: 8260570702457432335
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_56
+      rect:
+        serializedVersion: 2
+        x: 841
+        y: 2138
+        width: 69
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4875a427740959c0800000000000000
+      internalID: -3938111489396344754
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_57
+      rect:
+        serializedVersion: 2
+        x: 918
+        y: 2137
+        width: 76
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 427e874ae52ce8330800000000000000
+      internalID: 3715120454369339172
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_58
+      rect:
+        serializedVersion: 2
+        x: 1000
+        y: 2137
+        width: 77
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9922d37cc9ad45170800000000000000
+      internalID: 8166392391221977753
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_59
+      rect:
+        serializedVersion: 2
+        x: 1081
+        y: 2136
+        width: 79
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00e0d99adb0a932c0800000000000000
+      internalID: -4451350020224119296
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_60
+      rect:
+        serializedVersion: 2
+        x: 1162
+        y: 2136
+        width: 79
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f86533e74b22a8100800000000000000
+      internalID: 110939299430749839
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_61
+      rect:
+        serializedVersion: 2
+        x: 1244
+        y: 2136
+        width: 76
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e40ba778e0d169da0800000000000000
+      internalID: -5938527110401707954
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_62
+      rect:
+        serializedVersion: 2
+        x: 517
+        y: 2137
+        width: 33
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df0426f1e2b9c8560800000000000000
+      internalID: 7317394116967547133
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_63
+      rect:
+        serializedVersion: 2
+        x: 25
+        y: 2056
+        width: 75
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e29520029b10e8ec0800000000000000
+      internalID: -3562908360585881298
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_64
+      rect:
+        serializedVersion: 2
+        x: 185
+        y: 2058
+        width: 76
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3823db0b5581a3090800000000000000
+      internalID: -8054098227282234749
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_65
+      rect:
+        serializedVersion: 2
+        x: 267
+        y: 2056
+        width: 74
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a51e2d049b70ab5b0800000000000000
+      internalID: -5351956714938506918
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_66
+      rect:
+        serializedVersion: 2
+        x: 350
+        y: 2056
+        width: 75
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4000d5a4fdf59b070800000000000000
+      internalID: 8122628815569354756
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_67
+      rect:
+        serializedVersion: 2
+        x: 511
+        y: 2056
+        width: 75
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ea699caf59f5d6d0800000000000000
+      internalID: -2966190590240658712
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_68
+      rect:
+        serializedVersion: 2
+        x: 590
+        y: 2055
+        width: 80
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51ca246fbb0579fe0800000000000000
+      internalID: -1182387608940794859
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_69
+      rect:
+        serializedVersion: 2
+        x: 633
+        y: 2102
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55fb0e0cbdd8d1410800000000000000
+      internalID: 1449470630056476501
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_70
+      rect:
+        serializedVersion: 2
+        x: 673
+        y: 2055
+        width: 78
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b608d805c2e65ce0800000000000000
+      internalID: -1416695696876632392
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_71
+      rect:
+        serializedVersion: 2
+        x: 754
+        y: 2055
+        width: 79
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4333c49ce2a3f110800000000000000
+      internalID: 1293556654977266507
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_72
+      rect:
+        serializedVersion: 2
+        x: 836
+        y: 2055
+        width: 79
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7283e9aad6d71db0800000000000000
+      internalID: -4821148641435352453
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_73
+      rect:
+        serializedVersion: 2
+        x: 918
+        y: 2055
+        width: 78
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c1ce2d5a8ac9b460800000000000000
+      internalID: 7258054970101907908
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_74
+      rect:
+        serializedVersion: 2
+        x: 999
+        y: 2055
+        width: 79
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e7a9d87ed0b233d0800000000000000
+      internalID: -3228323513314465824
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_75
+      rect:
+        serializedVersion: 2
+        x: 1081
+        y: 2054
+        width: 79
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b30fb052bdb5f6e10800000000000000
+      internalID: 2193072540330225723
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_76
+      rect:
+        serializedVersion: 2
+        x: 1162
+        y: 2054
+        width: 79
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81ae18865ea1e1fc0800000000000000
+      internalID: -3522348285953971688
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_77
+      rect:
+        serializedVersion: 2
+        x: 1244
+        y: 2052
+        width: 77
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b9f525edbc369df0800000000000000
+      internalID: -173884749316228688
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_78
+      rect:
+        serializedVersion: 2
+        x: 103
+        y: 2056
+        width: 79
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3da26e08f71a8a920800000000000000
+      internalID: 3001826720637922003
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_79
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 1974
+        width: 77
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ce59135f07152120800000000000000
+      internalID: 2388340531976036036
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_80
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 1972
+        width: 77
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51f016802edec7db0800000000000000
+      internalID: -4792694348370079979
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_81
+      rect:
+        serializedVersion: 2
+        x: 186
+        y: 1972
+        width: 76
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5e41ab15ec8c7110800000000000000
+      internalID: 1260036911395851870
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_82
+      rect:
+        serializedVersion: 2
+        x: 269
+        y: 1968
+        width: 73
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de13ba3d0f78a5680800000000000000
+      internalID: -8765544256310136339
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_83
+      rect:
+        serializedVersion: 2
+        x: 351
+        y: 1970
+        width: 72
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67737f4a99cb746e0800000000000000
+      internalID: -1853305353555986570
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_84
+      rect:
+        serializedVersion: 2
+        x: 429
+        y: 1968
+        width: 77
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9e2fad7be82d93f0800000000000000
+      internalID: -892512159258431846
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_85
+      rect:
+        serializedVersion: 2
+        x: 516
+        y: 1968
+        width: 66
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 025a36613d7478070800000000000000
+      internalID: 8108528626043168032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_86
+      rect:
+        serializedVersion: 2
+        x: 592
+        y: 1967
+        width: 76
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15166e8b6b4dbb7c0800000000000000
+      internalID: -4054413158265757359
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_87
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 1965
+        width: 82
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21c5d4356ac24cfb0800000000000000
+      internalID: -4628525424156255214
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_88
+      rect:
+        serializedVersion: 2
+        x: 753
+        y: 1966
+        width: 80
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f3ac3432e2ecfee0800000000000000
+      internalID: -1225855537384741896
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_89
+      rect:
+        serializedVersion: 2
+        x: 835
+        y: 1965
+        width: 81
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57af21a95031ba860800000000000000
+      internalID: 7542142915742726773
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_90
+      rect:
+        serializedVersion: 2
+        x: 916
+        y: 1885
+        width: 81
+        height: 148
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff4c8c5e6c61818c0800000000000000
+      internalID: -4028444823168432897
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_91
+      rect:
+        serializedVersion: 2
+        x: 999
+        y: 1967
+        width: 65
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4d54660a16076890800000000000000
+      internalID: -7464991148497150643
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_92
+      rect:
+        serializedVersion: 2
+        x: 1081
+        y: 1991
+        width: 79
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 486eeccfe24336210800000000000000
+      internalID: 1324960091791615620
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_93
+      rect:
+        serializedVersion: 2
+        x: 1162
+        y: 1989
+        width: 80
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 737a4d88337b070f0800000000000000
+      internalID: -1121194875248400585
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_94
+      rect:
+        serializedVersion: 2
+        x: 1254
+        y: 1967
+        width: 58
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da179d7268b2f71c0800000000000000
+      internalID: -4503833247153032787
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_95
+      rect:
+        serializedVersion: 2
+        x: 21
+        y: 1884
+        width: 81
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69da8787a05597190800000000000000
+      internalID: -7964240962568802922
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_96
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 1884
+        width: 82
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9766eff7780463800800000000000000
+      internalID: 591731351757940345
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_97
+      rect:
+        serializedVersion: 2
+        x: 183
+        y: 1884
+        width: 82
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74c45c30a10e6e860800000000000000
+      internalID: 7558975426924989511
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_98
+      rect:
+        serializedVersion: 2
+        x: 265
+        y: 1802
+        width: 81
+        height: 161
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eefad14ab07c30430800000000000000
+      internalID: 3748058167714361326
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_99
+      rect:
+        serializedVersion: 2
+        x: 347
+        y: 1884
+        width: 80
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55af9bd60068c9e10800000000000000
+      internalID: 2205785253903727189
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_100
+      rect:
+        serializedVersion: 2
+        x: 427
+        y: 1883
+        width: 82
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 865bd5d675cbfcfe0800000000000000
+      internalID: -1166506694782634648
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_101
+      rect:
+        serializedVersion: 2
+        x: 508
+        y: 1883
+        width: 83
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 261ce9084431ee740800000000000000
+      internalID: 5183101406086611298
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_102
+      rect:
+        serializedVersion: 2
+        x: 590
+        y: 1886
+        width: 82
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa74041e929fd92c0800000000000000
+      internalID: -4423105300739897425
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_103
+      rect:
+        serializedVersion: 2
+        x: 674
+        y: 1892
+        width: 78
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78f8714954a10c1b0800000000000000
+      internalID: -5638477847328223353
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_104
+      rect:
+        serializedVersion: 2
+        x: 754
+        y: 1892
+        width: 79
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b353502098fd82920800000000000000
+      internalID: 2965866134160880955
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_105
+      rect:
+        serializedVersion: 2
+        x: 845
+        y: 1885
+        width: 54
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1eb833c4c6636be30800000000000000
+      internalID: 4518859114875685857
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_106
+      rect:
+        serializedVersion: 2
+        x: 1015
+        y: 1895
+        width: 140
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1fa9b028d32a99980800000000000000
+      internalID: -8531609634018190607
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_107
+      rect:
+        serializedVersion: 2
+        x: 1167
+        y: 1761
+        width: 178
+        height: 208
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b00a20a2e2ced2940800000000000000
+      internalID: 5273130421738184715
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_108
+      rect:
+        serializedVersion: 2
+        x: 21
+        y: 1802
+        width: 81
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a3f90cb2d9f49ce0800000000000000
+      internalID: -1399218900712164448
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_109
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 1802
+        width: 82
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9c8c635139319a00800000000000000
+      internalID: 761452696018128026
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_110
+      rect:
+        serializedVersion: 2
+        x: 183
+        y: 1802
+        width: 82
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94b0fec5e85512b40800000000000000
+      internalID: 5413702297008933705
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_111
+      rect:
+        serializedVersion: 2
+        x: 346
+        y: 1802
+        width: 81
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2aa6f65f391b0c360800000000000000
+      internalID: 7187940254319340194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_112
+      rect:
+        serializedVersion: 2
+        x: 428
+        y: 1803
+        width: 80
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e09d259ec2b4bf60800000000000000
+      internalID: 8049255034353717478
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_113
+      rect:
+        serializedVersion: 2
+        x: 508
+        y: 1804
+        width: 82
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37109e40c0fc1fe20800000000000000
+      internalID: 3382712445660889459
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_114
+      rect:
+        serializedVersion: 2
+        x: 590
+        y: 1803
+        width: 82
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e8318138ecdd43d0800000000000000
+      internalID: -3220675268678960924
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_115
+      rect:
+        serializedVersion: 2
+        x: 673
+        y: 1802
+        width: 80
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 072316fa3ca44db70800000000000000
+      internalID: 8922838966049256048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_116
+      rect:
+        serializedVersion: 2
+        x: 753
+        y: 1802
+        width: 80
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49d38030bbcbb0780800000000000000
+      internalID: -8715665142449685100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_117
+      rect:
+        serializedVersion: 2
+        x: 835
+        y: 1808
+        width: 79
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a34fea9a04028a1f0800000000000000
+      internalID: -1033540652384717766
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_118
+      rect:
+        serializedVersion: 2
+        x: 918
+        y: 1804
+        width: 77
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4bd5a89e425420250800000000000000
+      internalID: 5909361685902810548
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_119
+      rect:
+        serializedVersion: 2
+        x: 999
+        y: 1803
+        width: 78
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d543377783837d40800000000000000
+      internalID: 5580948981085849041
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_120
+      rect:
+        serializedVersion: 2
+        x: 1081
+        y: 1804
+        width: 78
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a746b1564547ac40800000000000000
+      internalID: 5523459636314130341
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_121
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 1610
+        width: 79
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ce03dc204ccf2950800000000000000
+      internalID: 6426579769282989768
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_122
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 1626
+        width: 78
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8bcae6cbaee3bc70800000000000000
+      internalID: 8985788103078366093
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_123
+      rect:
+        serializedVersion: 2
+        x: 177
+        y: 1620
+        width: 78
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c475aac4e62cb6a40800000000000000
+      internalID: 5362593560303130444
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_124
+      rect:
+        serializedVersion: 2
+        x: 257
+        y: 1609
+        width: 80
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 264af7fe254911e90800000000000000
+      internalID: -7056696057186507678
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_125
+      rect:
+        serializedVersion: 2
+        x: 339
+        y: 1609
+        width: 79
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18fa7400adce247f0800000000000000
+      internalID: -629680576826724479
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_126
+      rect:
+        serializedVersion: 2
+        x: 419
+        y: 1608
+        width: 81
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c0befadc6a835780800000000000000
+      internalID: -8695454255387070271
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_127
+      rect:
+        serializedVersion: 2
+        x: 507
+        y: 1653
+        width: 68
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c67baee48a8c74340800000000000000
+      internalID: 4848064149091694444
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_128
+      rect:
+        serializedVersion: 2
+        x: 518
+        y: 1608
+        width: 46
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 625d677099984fd30800000000000000
+      internalID: 4464344420979234086
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_129
+      rect:
+        serializedVersion: 2
+        x: 587
+        y: 1526
+        width: 71
+        height: 155
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b3ffaa3f53afc540800000000000000
+      internalID: 5030418938197963698
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_130
+      rect:
+        serializedVersion: 2
+        x: 682
+        y: 1526
+        width: 42
+        height: 154
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fdf7baadd9790f9a0800000000000000
+      internalID: -6201289982654840865
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_131
+      rect:
+        serializedVersion: 2
+        x: 763
+        y: 1531
+        width: 44
+        height: 150
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99893bb3e6104c0d0800000000000000
+      internalID: -3403593845425596263
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_132
+      rect:
+        serializedVersion: 2
+        x: 845
+        y: 1531
+        width: 44
+        height: 152
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c23baaa96b62164e0800000000000000
+      internalID: -1990266994600266964
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_133
+      rect:
+        serializedVersion: 2
+        x: 917
+        y: 1523
+        width: 65
+        height: 158
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51b49e7986a25f180800000000000000
+      internalID: -9082306444809123051
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_134
+      rect:
+        serializedVersion: 2
+        x: 993
+        y: 1529
+        width: 154
+        height: 155
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6505b4f5cce327690800000000000000
+      internalID: -7605947773182324650
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_135
+      rect:
+        serializedVersion: 2
+        x: 1156
+        y: 1537
+        width: 156
+        height: 147
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98ed9e2d118cf7050800000000000000
+      internalID: 5800574823955029641
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_136
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 1525
+        width: 142
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b543f746a348f290800000000000000
+      internalID: -7856455168497072717
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_137
+      rect:
+        serializedVersion: 2
+        x: 187
+        y: 1532
+        width: 141
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3090c0ac51aebace0800000000000000
+      internalID: -1392762280436037373
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_138
+      rect:
+        serializedVersion: 2
+        x: 339
+        y: 1522
+        width: 80
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 811f877906a4a92d0800000000000000
+      internalID: -3271220400612642536
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_139
+      rect:
+        serializedVersion: 2
+        x: 418
+        y: 1521
+        width: 82
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3bd4c9136fb637790800000000000000
+      internalID: -7533559046522253901
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_140
+      rect:
+        serializedVersion: 2
+        x: 511
+        y: 1522
+        width: 59
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3167a6d1a19e967f0800000000000000
+      internalID: -618707175414794733
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_141
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 1430
+        width: 160
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 016bcb5fb4e566230800000000000000
+      internalID: 3631693829859227152
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_142
+      rect:
+        serializedVersion: 2
+        x: 180
+        y: 1430
+        width: 155
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f423684440d9f0ee0800000000000000
+      internalID: -1292641926376967601
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_143
+      rect:
+        serializedVersion: 2
+        x: 341
+        y: 1439
+        width: 157
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11e3e49d2d2422690800000000000000
+      internalID: -7628461345455849967
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_144
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 1430
+        width: 60
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b119587b9aa1ab000800000000000000
+      internalID: 52383661898961179
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_145
+      rect:
+        serializedVersion: 2
+        x: 590
+        y: 1430
+        width: 63
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f857cc1fe5c2c800800000000000000
+      internalID: 631284528555972854
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_146
+      rect:
+        serializedVersion: 2
+        x: 669
+        y: 1429
+        width: 69
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1427f897f50f46600800000000000000
+      internalID: 460757354750636609
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_147
+      rect:
+        serializedVersion: 2
+        x: 751
+        y: 1430
+        width: 68
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f4f9b2f8ec9897f0800000000000000
+      internalID: -605561625562712846
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_148
+      rect:
+        serializedVersion: 2
+        x: 836
+        y: 1430
+        width: 80
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ef331869f8c293f0800000000000000
+      internalID: -895432402374803487
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_149
+      rect:
+        serializedVersion: 2
+        x: 917
+        y: 1430
+        width: 62
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04457bdf2e2a57330800000000000000
+      internalID: 3708048964012430400
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_150
+      rect:
+        serializedVersion: 2
+        x: 993
+        y: 1431
+        width: 74
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6173cbc5a2b1a900800000000000000
+      internalID: 694032242749698411
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_151
+      rect:
+        serializedVersion: 2
+        x: 1071
+        y: 1432
+        width: 77
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5796d9b30205fee50800000000000000
+      internalID: 6840774458368420213
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_152
+      rect:
+        serializedVersion: 2
+        x: 1157
+        y: 1434
+        width: 73
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b66a53c5ea781b60800000000000000
+      internalID: 7717053088742926009
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_153
+      rect:
+        serializedVersion: 2
+        x: 1239
+        y: 1433
+        width: 74
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5327154e9ead3740800000000000000
+      internalID: 5133451145059443546
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_154
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 1342
+        width: 158
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba1cb54f4f1450b40800000000000000
+      internalID: 5405799448055628203
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_155
+      rect:
+        serializedVersion: 2
+        x: 179
+        y: 1363
+        width: 66
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f37e4d5e4ad8dd30800000000000000
+      internalID: 4456551861390832630
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_156
+      rect:
+        serializedVersion: 2
+        x: 257
+        y: 1360
+        width: 79
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba1e010ca9967cfe0800000000000000
+      internalID: -1168849464911142485
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_157
+      rect:
+        serializedVersion: 2
+        x: 353
+        y: 1351
+        width: 56
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f111d3350c46b1240800000000000000
+      internalID: 4763511808067440927
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_158
+      rect:
+        serializedVersion: 2
+        x: 424
+        y: 1349
+        width: 71
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2727f6924655281d0800000000000000
+      internalID: -3350021284129967502
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_159
+      rect:
+        serializedVersion: 2
+        x: 504
+        y: 1383
+        width: 158
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56a84d2dae37b6960800000000000000
+      internalID: 7596292648887159397
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_160
+      rect:
+        serializedVersion: 2
+        x: 668
+        y: 1385
+        width: 155
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 145b49a86b44bdbb0800000000000000
+      internalID: -4910255417917655743
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_161
+      rect:
+        serializedVersion: 2
+        x: 847
+        y: 1341
+        width: 40
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65275b4da95aca690800000000000000
+      internalID: -7589509187613920682
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_162
+      rect:
+        serializedVersion: 2
+        x: 922
+        y: 1338
+        width: 54
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25e3cc1eee57c9c20800000000000000
+      internalID: 3214573902886616658
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_163
+      rect:
+        serializedVersion: 2
+        x: 1004
+        y: 1338
+        width: 53
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c89744cfa8a26b030800000000000000
+      internalID: 3510039736008079756
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_164
+      rect:
+        serializedVersion: 2
+        x: 1076
+        y: 1349
+        width: 74
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a247a5969740bca90800000000000000
+      internalID: -7292730252091296726
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_165
+      rect:
+        serializedVersion: 2
+        x: 1158
+        y: 1354
+        width: 73
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d4d8f85ee47e6d00800000000000000
+      internalID: 967839536974976209
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_166
+      rect:
+        serializedVersion: 2
+        x: 1244
+        y: 1352
+        width: 60
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f1cb4125dcf70b30800000000000000
+      internalID: 4253646365391569399
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_167
+      rect:
+        serializedVersion: 2
+        x: 505
+        y: 1343
+        width: 45
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b98b25b8d5486d770800000000000000
+      internalID: 8635234872833783963
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_168
+      rect:
+        serializedVersion: 2
+        x: 618
+        y: 1343
+        width: 44
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59aa7107eacf615b0800000000000000
+      internalID: -5397849277221852523
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_169
+      rect:
+        serializedVersion: 2
+        x: 668
+        y: 1341
+        width: 156
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e53bc519756c5ec50800000000000000
+      internalID: 6693974500559336286
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_170
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 1235
+        width: 73
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 102087f23e4474c10800000000000000
+      internalID: 2037673098953097729
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_171
+      rect:
+        serializedVersion: 2
+        x: 97
+        y: 1237
+        width: 74
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 888be61e45800d0d0800000000000000
+      internalID: -3400208558012319608
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_172
+      rect:
+        serializedVersion: 2
+        x: 181
+        y: 1230
+        width: 69
+        height: 107
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a1f44a78f6042eb0800000000000000
+      internalID: -4745660443068665436
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_173
+      rect:
+        serializedVersion: 2
+        x: 259
+        y: 1229
+        width: 75
+        height: 105
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2698862145339fe50800000000000000
+      internalID: 6843557544945289570
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_174
+      rect:
+        serializedVersion: 2
+        x: 348
+        y: 1250
+        width: 65
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0958c96fe58b2db60800000000000000
+      internalID: 7769475025171416464
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_175
+      rect:
+        serializedVersion: 2
+        x: 350
+        y: 1298
+        width: 17
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f34d6b3612c56170800000000000000
+      internalID: 8171150499675718647
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_176
+      rect:
+        serializedVersion: 2
+        x: 378
+        y: 1303
+        width: 16
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e162e63bf1c103b0800000000000000
+      internalID: -5547939981241982491
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_177
+      rect:
+        serializedVersion: 2
+        x: 424
+        y: 1246
+        width: 71
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3e3e2cd8dc2b59d0800000000000000
+      internalID: -2784582634679943622
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_178
+      rect:
+        serializedVersion: 2
+        x: 505
+        y: 1244
+        width: 73
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae6956c8506fa8a20800000000000000
+      internalID: 3065533000069781226
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_179
+      rect:
+        serializedVersion: 2
+        x: 585
+        y: 1250
+        width: 76
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c962339cf786bae0800000000000000
+      internalID: -1533889104202012217
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_180
+      rect:
+        serializedVersion: 2
+        x: 677
+        y: 1248
+        width: 58
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f8dbc7fb03beb470800000000000000
+      internalID: 8412358017958009079
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_181
+      rect:
+        serializedVersion: 2
+        x: 746
+        y: 1249
+        width: 80
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ba33de4884395c00800000000000000
+      internalID: 889800161425046193
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_182
+      rect:
+        serializedVersion: 2
+        x: 829
+        y: 1249
+        width: 79
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90d9d652ba30512d0800000000000000
+      internalID: -3308734317631529719
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_183
+      rect:
+        serializedVersion: 2
+        x: 912
+        y: 1249
+        width: 75
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb12f500ade35e760800000000000000
+      internalID: 7486459061603344830
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_184
+      rect:
+        serializedVersion: 2
+        x: 993
+        y: 1270
+        width: 75
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5a17e987947b86b0800000000000000
+      internalID: -5293008742841378214
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_185
+      rect:
+        serializedVersion: 2
+        x: 1082
+        y: 1249
+        width: 60
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aad18e1e493ebebc0800000000000000
+      internalID: -3752655635898425942
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_186
+      rect:
+        serializedVersion: 2
+        x: 1166
+        y: 1249
+        width: 56
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97bf60ad5844ded90800000000000000
+      internalID: -7066916898595210375
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_187
+      rect:
+        serializedVersion: 2
+        x: 1247
+        y: 1249
+        width: 62
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc8bea88723fce570800000000000000
+      internalID: 8497433948063709388
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_188
+      rect:
+        serializedVersion: 2
+        x: 377
+        y: 1243
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87aed9ba3fc56c710800000000000000
+      internalID: 1713158909887113848
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_189
+      rect:
+        serializedVersion: 2
+        x: 1023
+        y: 1249
+        width: 16
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 943c1c3b7e23425d0800000000000000
+      internalID: -3088287473734663351
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_190
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 1163
+        width: 68
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5c52129654bd7dc0800000000000000
+      internalID: -3639554639934628773
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_191
+      rect:
+        serializedVersion: 2
+        x: 101
+        y: 1164
+        width: 66
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa74e92cbfc838840800000000000000
+      internalID: 5225175005609740202
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_192
+      rect:
+        serializedVersion: 2
+        x: 181
+        y: 1163
+        width: 69
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5fdb286fcff6ce7f0800000000000000
+      internalID: -581967119579431435
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_193
+      rect:
+        serializedVersion: 2
+        x: 258
+        y: 1164
+        width: 77
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21e0a86433a54ac10800000000000000
+      internalID: 2063873705515814418
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_194
+      rect:
+        serializedVersion: 2
+        x: 339
+        y: 1158
+        width: 79
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0055c2b9bdc6aef00800000000000000
+      internalID: 1146848745576224000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_195
+      rect:
+        serializedVersion: 2
+        x: 420
+        y: 1158
+        width: 79
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b1d3bdb6aa212620800000000000000
+      internalID: 2747524143308329398
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_196
+      rect:
+        serializedVersion: 2
+        x: 502
+        y: 1152
+        width: 161
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f9735a73a66c54e0800000000000000
+      internalID: -1991604082886608397
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_197
+      rect:
+        serializedVersion: 2
+        x: 667
+        y: 1158
+        width: 75
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e00a8e3e1468b11b0800000000000000
+      internalID: -5684802487070449650
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_198
+      rect:
+        serializedVersion: 2
+        x: 750
+        y: 1161
+        width: 74
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1eb7d8c6d6616a30800000000000000
+      internalID: 4206756599619370526
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_199
+      rect:
+        serializedVersion: 2
+        x: 831
+        y: 1156
+        width: 73
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 420dae30bb51da960800000000000000
+      internalID: 7614766437922164772
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_200
+      rect:
+        serializedVersion: 2
+        x: 913
+        y: 1160
+        width: 75
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28874cde0f63716b0800000000000000
+      internalID: -5325727625933195134
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_201
+      rect:
+        serializedVersion: 2
+        x: 996
+        y: 1161
+        width: 67
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb3214038b813e470800000000000000
+      internalID: 8422602907475583932
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_202
+      rect:
+        serializedVersion: 2
+        x: 1081
+        y: 1154
+        width: 62
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c4ba141112013990800000000000000
+      internalID: -7408137639672761145
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_203
+      rect:
+        serializedVersion: 2
+        x: 1164
+        y: 1150
+        width: 60
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53cfa0b1ad7975400800000000000000
+      internalID: 312885662137908277
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_204
+      rect:
+        serializedVersion: 2
+        x: 1243
+        y: 1155
+        width: 64
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f1d9e5f29e8b67f0800000000000000
+      internalID: -618243761991200264
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_205
+      rect:
+        serializedVersion: 2
+        x: 452
+        y: 1152
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d119cd95c1f9a8210800000000000000
+      internalID: 1336055183584301341
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_206
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 1078
+        width: 72
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79e007fa498973430800000000000000
+      internalID: 3762643778057277079
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_207
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 1078
+        width: 69
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2dc52f0cdebda7d0800000000000000
+      internalID: -2905456332227883732
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_208
+      rect:
+        serializedVersion: 2
+        x: 189
+        y: 1074
+        width: 54
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5017b7309c6051320800000000000000
+      internalID: 2527934226255016197
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_209
+      rect:
+        serializedVersion: 2
+        x: 269
+        y: 1074
+        width: 56
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1861b9c83b07960d0800000000000000
+      internalID: -3429085724805491071
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_210
+      rect:
+        serializedVersion: 2
+        x: 339
+        y: 1078
+        width: 81
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c63b2cb700f42d90800000000000000
+      internalID: -7123304794580896058
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_211
+      rect:
+        serializedVersion: 2
+        x: 430
+        y: 1078
+        width: 71
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 942c45f30896355d0800000000000000
+      internalID: -3074998121024667063
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_212
+      rect:
+        serializedVersion: 2
+        x: 502
+        y: 1069
+        width: 69
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2446497e9739a7d0800000000000000
+      internalID: -2906730930711935954
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_213
+      rect:
+        serializedVersion: 2
+        x: 584
+        y: 1069
+        width: 78
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b428bce6a1167930800000000000000
+      internalID: 4140516316047484080
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_214
+      rect:
+        serializedVersion: 2
+        x: 700
+        y: 1069
+        width: 41
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b508001b8bf47ead0800000000000000
+      internalID: -2673080199158923173
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_215
+      rect:
+        serializedVersion: 2
+        x: 753
+        y: 1074
+        width: 68
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4cfdd0365a404360800000000000000
+      internalID: 7151797942311844938
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_216
+      rect:
+        serializedVersion: 2
+        x: 834
+        y: 1074
+        width: 72
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dfa24b2b6cb41c030800000000000000
+      internalID: 3513172501099457277
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_217
+      rect:
+        serializedVersion: 2
+        x: 915
+        y: 1078
+        width: 66
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebce7cffae94f38e0800000000000000
+      internalID: -1711568059715031874
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_218
+      rect:
+        serializedVersion: 2
+        x: 998
+        y: 1075
+        width: 65
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47187ffb7c201f310800000000000000
+      internalID: 1436932813050315124
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_219
+      rect:
+        serializedVersion: 2
+        x: 1081
+        y: 1068
+        width: 62
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e3a34f701cf637d0800000000000000
+      internalID: -2938884559027854364
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_220
+      rect:
+        serializedVersion: 2
+        x: 1150
+        y: 959
+        width: 187
+        height: 191
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30344cd3a21e73770800000000000000
+      internalID: 8590582385773658883
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_221
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 993
+        width: 140
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae18fe4ceef00b600800000000000000
+      internalID: 481902678309306858
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_222
+      rect:
+        serializedVersion: 2
+        x: 177
+        y: 985
+        width: 78
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 052a0cafbf0157480800000000000000
+      internalID: -8902190413998153136
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_223
+      rect:
+        serializedVersion: 2
+        x: 260
+        y: 982
+        width: 65
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe115223bed4047e0800000000000000
+      internalID: -1783339779884772881
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_224
+      rect:
+        serializedVersion: 2
+        x: 360
+        y: 984
+        width: 124
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1983ab7caf9d9690800000000000000
+      internalID: -7593737833519281892
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_225
+      rect:
+        serializedVersion: 2
+        x: 510
+        y: 977
+        width: 141
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ba0258aacb416f40800000000000000
+      internalID: 5719936335516666551
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_226
+      rect:
+        serializedVersion: 2
+        x: 667
+        y: 983
+        width: 75
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 165071ecf2a1a03c0800000000000000
+      internalID: -4392669693923097247
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_227
+      rect:
+        serializedVersion: 2
+        x: 749
+        y: 983
+        width: 74
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eed08fee7e4724bc0800000000000000
+      internalID: -3800346596051776018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_228
+      rect:
+        serializedVersion: 2
+        x: 841
+        y: 981
+        width: 54
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a31dfc678e5ef520800000000000000
+      internalID: 2737729559229961129
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_229
+      rect:
+        serializedVersion: 2
+        x: 914
+        y: 947
+        width: 67
+        height: 109
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ad4539f2492f3d00800000000000000
+      internalID: 954527013651434918
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_230
+      rect:
+        serializedVersion: 2
+        x: 994
+        y: 986
+        width: 73
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f0325060459d79b0800000000000000
+      internalID: -5080740700877606671
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_231
+      rect:
+        serializedVersion: 2
+        x: 1077
+        y: 989
+        width: 70
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ba776267b885c810800000000000000
+      internalID: 1784983148533611188
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_232
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 774
+        width: 1346
+        height: 105
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 156284885459bb580800000000000000
+      internalID: -8810284120148531631
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_233
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 636
+        width: 61
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87b31dc5f39e65ac0800000000000000
+      internalID: -3866646771701564552
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_234
+      rect:
+        serializedVersion: 2
+        x: 142
+        y: 638
+        width: 65
+        height: 124
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66e123ebc3eada4c0800000000000000
+      internalID: -4274568895392506266
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_235
+      rect:
+        serializedVersion: 2
+        x: 216
+        y: 644
+        width: 154
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 174f17c824dacc8b0800000000000000
+      internalID: -5130535374146112399
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_236
+      rect:
+        serializedVersion: 2
+        x: 379
+        y: 636
+        width: 63
+        height: 115
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df2e668f0ad083f50800000000000000
+      internalID: 6861249017312371453
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_237
+      rect:
+        serializedVersion: 2
+        x: 459
+        y: 646
+        width: 77
+        height: 125
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f91fa567bc71a320800000000000000
+      internalID: 2567470389704727030
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_238
+      rect:
+        serializedVersion: 2
+        x: 549
+        y: 637
+        width: 78
+        height: 134
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83083fae51d427640800000000000000
+      internalID: 5076204486531448888
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_239
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 644
+        width: 77
+        height: 127
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80ca9ec44e6c38460800000000000000
+      internalID: 7242851309587115016
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_240
+      rect:
+        serializedVersion: 2
+        x: 742
+        y: 634
+        width: 75
+        height: 135
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf0378c2de41cec00800000000000000
+      internalID: 931142231845712124
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_241
+      rect:
+        serializedVersion: 2
+        x: 832
+        y: 634
+        width: 81
+        height: 135
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ea244f5b665e3890800000000000000
+      internalID: -7476443312228652314
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_242
+      rect:
+        serializedVersion: 2
+        x: 928
+        y: 634
+        width: 75
+        height: 135
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f0cc60a9f3b9f3e0800000000000000
+      internalID: -2019385073179246343
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_243
+      rect:
+        serializedVersion: 2
+        x: 1033
+        y: 649
+        width: 23
+        height: 118
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 374e037b42ff82450800000000000000
+      internalID: 6064377431411713139
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_244
+      rect:
+        serializedVersion: 2
+        x: 1079
+        y: 650
+        width: 24
+        height: 117
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0e776f8e90af5a40800000000000000
+      internalID: 5359178684465380875
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_245
+      rect:
+        serializedVersion: 2
+        x: 1113
+        y: 678
+        width: 66
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 713bff7e2bfc3ee10800000000000000
+      internalID: 2225851008154579735
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_246
+      rect:
+        serializedVersion: 2
+        x: 1188
+        y: 648
+        width: 32
+        height: 119
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 507a25adba43d49f0800000000000000
+      internalID: -482671672351873275
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_247
+      rect:
+        serializedVersion: 2
+        x: 1239
+        y: 658
+        width: 40
+        height: 105
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e53ea962351b2ec0800000000000000
+      internalID: -3590752971632265758
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_248
+      rect:
+        serializedVersion: 2
+        x: 1296
+        y: 646
+        width: 39
+        height: 116
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0776f90ae5ea4a600800000000000000
+      internalID: 478699181853075312
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_249
+      rect:
+        serializedVersion: 2
+        x: 68
+        y: 523
+        width: 54
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6612ed1b0e813ecc0800000000000000
+      internalID: -3683072716923068058
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_250
+      rect:
+        serializedVersion: 2
+        x: 124
+        y: 524
+        width: 54
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f6cab4ac5b8ddc60800000000000000
+      internalID: 7844579355966228212
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_251
+      rect:
+        serializedVersion: 2
+        x: 182
+        y: 524
+        width: 58
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5b6049897528e990800000000000000
+      internalID: -7356588787385734305
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_252
+      rect:
+        serializedVersion: 2
+        x: 257
+        y: 570
+        width: 71
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29ca9914d6d928080800000000000000
+      internalID: -9186607197304804206
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_253
+      rect:
+        serializedVersion: 2
+        x: 340
+        y: 571
+        width: 75
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb54ee45cff9fb0a0800000000000000
+      internalID: -6863591400983870020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_254
+      rect:
+        serializedVersion: 2
+        x: 424
+        y: 571
+        width: 76
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dadb462a590c14550800000000000000
+      internalID: 6143403115617238445
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_255
+      rect:
+        serializedVersion: 2
+        x: 516
+        y: 569
+        width: 55
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c5e74f6f24e7e880800000000000000
+      internalID: -8581639672549612095
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_256
+      rect:
+        serializedVersion: 2
+        x: 595
+        y: 505
+        width: 91
+        height: 113
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63a17b62002748a90800000000000000
+      internalID: -7312594549967742410
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_257
+      rect:
+        serializedVersion: 2
+        x: 700
+        y: 505
+        width: 95
+        height: 113
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c02d0ec35d5108c0800000000000000
+      internalID: -4034841176626618169
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_258
+      rect:
+        serializedVersion: 2
+        x: 805
+        y: 505
+        width: 92
+        height: 113
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da62acf5851e81620800000000000000
+      internalID: 2745191742562772653
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_259
+      rect:
+        serializedVersion: 2
+        x: 920
+        y: 502
+        width: 52
+        height: 114
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3b403daed87aa860800000000000000
+      internalID: 7541973423769013053
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_260
+      rect:
+        serializedVersion: 2
+        x: 979
+        y: 502
+        width: 67
+        height: 118
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 850c9a7926389e460800000000000000
+      internalID: 7271487532840894552
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_261
+      rect:
+        serializedVersion: 2
+        x: 1067
+        y: 485
+        width: 57
+        height: 138
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64678f4f854576dd0800000000000000
+      internalID: -2492931127682501050
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_262
+      rect:
+        serializedVersion: 2
+        x: 1136
+        y: 486
+        width: 57
+        height: 137
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 530041bb315ba4de0800000000000000
+      internalID: -1348066042096385995
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_263
+      rect:
+        serializedVersion: 2
+        x: 1206
+        y: 560
+        width: 138
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13581bcc19af5a970800000000000000
+      internalID: 8765687753857926449
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_264
+      rect:
+        serializedVersion: 2
+        x: 253
+        y: 506
+        width: 81
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa920b5c0831d7680800000000000000
+      internalID: -8755820656744978006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_265
+      rect:
+        serializedVersion: 2
+        x: 341
+        y: 509
+        width: 74
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23adfa9c07c856d60800000000000000
+      internalID: 7882861138829892146
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_266
+      rect:
+        serializedVersion: 2
+        x: 422
+        y: 506
+        width: 81
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36bd4210463d16a10800000000000000
+      internalID: 1901032944196442979
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_267
+      rect:
+        serializedVersion: 2
+        x: 510
+        y: 504
+        width: 66
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e695038ed2cb0b30800000000000000
+      internalID: 4254708533918275304
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_268
+      rect:
+        serializedVersion: 2
+        x: 1201
+        y: 485
+        width: 147
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47b57aa95ac31e7d0800000000000000
+      internalID: -2890962803833218188
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_269
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 396
+        width: 75
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1f7f3c61c60498b0800000000000000
+      internalID: -5146481046363078886
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_270
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 396
+        width: 65
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d6b338da48bde570800000000000000
+      internalID: 8497650703512352468
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_271
+      rect:
+        serializedVersion: 2
+        x: 217
+        y: 396
+        width: 81
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32c06e8b89bfd5e40800000000000000
+      internalID: 5646946141148154915
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_272
+      rect:
+        serializedVersion: 2
+        x: 310
+        y: 398
+        width: 85
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c68292d8a136aab0800000000000000
+      internalID: -4997252135363901751
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_273
+      rect:
+        serializedVersion: 2
+        x: 409
+        y: 396
+        width: 104
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb2e76b05d4caa5b0800000000000000
+      internalID: -5356252387505347905
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_274
+      rect:
+        serializedVersion: 2
+        x: 524
+        y: 396
+        width: 106
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0298e276045cd2b40800000000000000
+      internalID: 5417202807196256544
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_275
+      rect:
+        serializedVersion: 2
+        x: 646
+        y: 394
+        width: 73
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7c38ff41fe422690800000000000000
+      internalID: -7628448020476445574
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_276
+      rect:
+        serializedVersion: 2
+        x: 726
+        y: 394
+        width: 73
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fca3006d0fe36e5d0800000000000000
+      internalID: -3033668094884037937
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_277
+      rect:
+        serializedVersion: 2
+        x: 804
+        y: 394
+        width: 77
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 801a8cf69545e0f90800000000000000
+      internalID: -6985553228900818680
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_278
+      rect:
+        serializedVersion: 2
+        x: 888
+        y: 396
+        width: 85
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb7a7967fae534b40800000000000000
+      internalID: 5423282483986147262
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_279
+      rect:
+        serializedVersion: 2
+        x: 979
+        y: 397
+        width: 86
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15dd2aa31cc868e80800000000000000
+      internalID: -8176693311904228015
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_280
+      rect:
+        serializedVersion: 2
+        x: 1017
+        y: 461
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0702210cdbddcd6d0800000000000000
+      internalID: -2964250647675658128
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_281
+      rect:
+        serializedVersion: 2
+        x: 1078
+        y: 397
+        width: 91
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73085026052a6f420800000000000000
+      internalID: 2663494695761838135
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_282
+      rect:
+        serializedVersion: 2
+        x: 1179
+        y: 290
+        width: 103
+        height: 174
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f27ceae48d98fe00800000000000000
+      internalID: 1078785304957842168
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_283
+      rect:
+        serializedVersion: 2
+        x: 1283
+        y: 403
+        width: 58
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e64353dc698544530800000000000000
+      internalID: 3838290187137660014
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_284
+      rect:
+        serializedVersion: 2
+        x: 174
+        y: 314
+        width: 56
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34927b352083b7810800000000000000
+      internalID: 1764065261691283779
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_285
+      rect:
+        serializedVersion: 2
+        x: 225
+        y: 290
+        width: 90
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2abd39dbfc9778140800000000000000
+      internalID: 4721876667467029410
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_286
+      rect:
+        serializedVersion: 2
+        x: 331
+        y: 292
+        width: 70
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73c3d4300da5e2660800000000000000
+      internalID: 7362922290252430391
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_287
+      rect:
+        serializedVersion: 2
+        x: 412
+        y: 291
+        width: 72
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b26e4ef43a322ee0800000000000000
+      internalID: -1287402544195280200
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_288
+      rect:
+        serializedVersion: 2
+        x: 495
+        y: 291
+        width: 77
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ea0b499137c024e0800000000000000
+      internalID: -2008386417968084251
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_289
+      rect:
+        serializedVersion: 2
+        x: 588
+        y: 292
+        width: 69
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62b1eb868dfddb150800000000000000
+      internalID: 5890110008233696038
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_290
+      rect:
+        serializedVersion: 2
+        x: 710
+        y: 372
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed0f99c354da7aae0800000000000000
+      internalID: -1538070234842664738
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_291
+      rect:
+        serializedVersion: 2
+        x: 773
+        y: 291
+        width: 77
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2a5bfe41e81f9390800000000000000
+      internalID: -7809495872865347026
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_292
+      rect:
+        serializedVersion: 2
+        x: 958
+        y: 295
+        width: 72
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ecb6f0fa7dcfaefb0800000000000000
+      internalID: -4617600464629830706
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_293
+      rect:
+        serializedVersion: 2
+        x: 1049
+        y: 290
+        width: 57
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9345e18b58c0f2460800000000000000
+      internalID: 7219002496157373497
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_294
+      rect:
+        serializedVersion: 2
+        x: 1279
+        y: 289
+        width: 63
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68ee81ee90a2509c0800000000000000
+      internalID: -3961714075064799610
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_295
+      rect:
+        serializedVersion: 2
+        x: 66
+        y: 292
+        width: 96
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34185a9ab8701ae30800000000000000
+      internalID: 4512896598029992259
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_296
+      rect:
+        serializedVersion: 2
+        x: 673
+        y: 291
+        width: 90
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 730c19092a0e40af0800000000000000
+      internalID: -430972675505930185
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_297
+      rect:
+        serializedVersion: 2
+        x: 868
+        y: 291
+        width: 76
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c63bdb861b5c043c0800000000000000
+      internalID: -4377281472046976148
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_lava_298
+      rect:
+        serializedVersion: 2
+        x: 1112
+        y: 285
+        width: 60
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7881f69e7e1f095e0800000000000000
+      internalID: -1904756664021608313
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Tileset_lava_0: 5145470948905748421
+      Tileset_lava_1: -6815656525282056196
+      Tileset_lava_10: -1996952305993296155
+      Tileset_lava_100: -1166506694782634648
+      Tileset_lava_101: 5183101406086611298
+      Tileset_lava_102: -4423105300739897425
+      Tileset_lava_103: -5638477847328223353
+      Tileset_lava_104: 2965866134160880955
+      Tileset_lava_105: 4518859114875685857
+      Tileset_lava_106: -8531609634018190607
+      Tileset_lava_107: 5273130421738184715
+      Tileset_lava_108: -1399218900712164448
+      Tileset_lava_109: 761452696018128026
+      Tileset_lava_11: -3710707562089525080
+      Tileset_lava_110: 5413702297008933705
+      Tileset_lava_111: 7187940254319340194
+      Tileset_lava_112: 8049255034353717478
+      Tileset_lava_113: 3382712445660889459
+      Tileset_lava_114: -3220675268678960924
+      Tileset_lava_115: 8922838966049256048
+      Tileset_lava_116: -8715665142449685100
+      Tileset_lava_117: -1033540652384717766
+      Tileset_lava_118: 5909361685902810548
+      Tileset_lava_119: 5580948981085849041
+      Tileset_lava_12: -7036217375625176601
+      Tileset_lava_120: 5523459636314130341
+      Tileset_lava_121: 6426579769282989768
+      Tileset_lava_122: 8985788103078366093
+      Tileset_lava_123: 5362593560303130444
+      Tileset_lava_124: -7056696057186507678
+      Tileset_lava_125: -629680576826724479
+      Tileset_lava_126: -8695454255387070271
+      Tileset_lava_127: 4848064149091694444
+      Tileset_lava_128: 4464344420979234086
+      Tileset_lava_129: 5030418938197963698
+      Tileset_lava_13: 6737721497631711380
+      Tileset_lava_130: -6201289982654840865
+      Tileset_lava_131: -3403593845425596263
+      Tileset_lava_132: -1990266994600266964
+      Tileset_lava_133: -9082306444809123051
+      Tileset_lava_134: -7605947773182324650
+      Tileset_lava_135: 5800574823955029641
+      Tileset_lava_136: -7856455168497072717
+      Tileset_lava_137: -1392762280436037373
+      Tileset_lava_138: -3271220400612642536
+      Tileset_lava_139: -7533559046522253901
+      Tileset_lava_14: -5424323541911398244
+      Tileset_lava_140: -618707175414794733
+      Tileset_lava_141: 3631693829859227152
+      Tileset_lava_142: -1292641926376967601
+      Tileset_lava_143: -7628461345455849967
+      Tileset_lava_144: 52383661898961179
+      Tileset_lava_145: 631284528555972854
+      Tileset_lava_146: 460757354750636609
+      Tileset_lava_147: -605561625562712846
+      Tileset_lava_148: -895432402374803487
+      Tileset_lava_149: 3708048964012430400
+      Tileset_lava_15: -2833105839905634054
+      Tileset_lava_150: 694032242749698411
+      Tileset_lava_151: 6840774458368420213
+      Tileset_lava_152: 7717053088742926009
+      Tileset_lava_153: 5133451145059443546
+      Tileset_lava_154: 5405799448055628203
+      Tileset_lava_155: 4456551861390832630
+      Tileset_lava_156: -1168849464911142485
+      Tileset_lava_157: 4763511808067440927
+      Tileset_lava_158: -3350021284129967502
+      Tileset_lava_159: 7596292648887159397
+      Tileset_lava_16: -804692778694183537
+      Tileset_lava_160: -4910255417917655743
+      Tileset_lava_161: -7589509187613920682
+      Tileset_lava_162: 3214573902886616658
+      Tileset_lava_163: 3510039736008079756
+      Tileset_lava_164: -7292730252091296726
+      Tileset_lava_165: 967839536974976209
+      Tileset_lava_166: 4253646365391569399
+      Tileset_lava_167: 8635234872833783963
+      Tileset_lava_168: -5397849277221852523
+      Tileset_lava_169: 6693974500559336286
+      Tileset_lava_17: 8932593704758435069
+      Tileset_lava_170: 2037673098953097729
+      Tileset_lava_171: -3400208558012319608
+      Tileset_lava_172: -4745660443068665436
+      Tileset_lava_173: 6843557544945289570
+      Tileset_lava_174: 7769475025171416464
+      Tileset_lava_175: 8171150499675718647
+      Tileset_lava_176: -5547939981241982491
+      Tileset_lava_177: -2784582634679943622
+      Tileset_lava_178: 3065533000069781226
+      Tileset_lava_179: -1533889104202012217
+      Tileset_lava_18: -1769436655421329377
+      Tileset_lava_180: 8412358017958009079
+      Tileset_lava_181: 889800161425046193
+      Tileset_lava_182: -3308734317631529719
+      Tileset_lava_183: 7486459061603344830
+      Tileset_lava_184: -5293008742841378214
+      Tileset_lava_185: -3752655635898425942
+      Tileset_lava_186: -7066916898595210375
+      Tileset_lava_187: 8497433948063709388
+      Tileset_lava_188: 1713158909887113848
+      Tileset_lava_189: -3088287473734663351
+      Tileset_lava_19: -1761986518748218533
+      Tileset_lava_190: -3639554639934628773
+      Tileset_lava_191: 5225175005609740202
+      Tileset_lava_192: -581967119579431435
+      Tileset_lava_193: 2063873705515814418
+      Tileset_lava_194: 1146848745576224000
+      Tileset_lava_195: 2747524143308329398
+      Tileset_lava_196: -1991604082886608397
+      Tileset_lava_197: -5684802487070449650
+      Tileset_lava_198: 4206756599619370526
+      Tileset_lava_199: 7614766437922164772
+      Tileset_lava_2: -1901647594770505988
+      Tileset_lava_20: 9135194876248927346
+      Tileset_lava_200: -5325727625933195134
+      Tileset_lava_201: 8422602907475583932
+      Tileset_lava_202: -7408137639672761145
+      Tileset_lava_203: 312885662137908277
+      Tileset_lava_204: -618243761991200264
+      Tileset_lava_205: 1336055183584301341
+      Tileset_lava_206: 3762643778057277079
+      Tileset_lava_207: -2905456332227883732
+      Tileset_lava_208: 2527934226255016197
+      Tileset_lava_209: -3429085724805491071
+      Tileset_lava_21: -6276162062027846447
+      Tileset_lava_210: -7123304794580896058
+      Tileset_lava_211: -3074998121024667063
+      Tileset_lava_212: -2906730930711935954
+      Tileset_lava_213: 4140516316047484080
+      Tileset_lava_214: -2673080199158923173
+      Tileset_lava_215: 7151797942311844938
+      Tileset_lava_216: 3513172501099457277
+      Tileset_lava_217: -1711568059715031874
+      Tileset_lava_218: 1436932813050315124
+      Tileset_lava_219: -2938884559027854364
+      Tileset_lava_22: -6619057572364996984
+      Tileset_lava_220: 8590582385773658883
+      Tileset_lava_221: 481902678309306858
+      Tileset_lava_222: -8902190413998153136
+      Tileset_lava_223: -1783339779884772881
+      Tileset_lava_224: -7593737833519281892
+      Tileset_lava_225: 5719936335516666551
+      Tileset_lava_226: -4392669693923097247
+      Tileset_lava_227: -3800346596051776018
+      Tileset_lava_228: 2737729559229961129
+      Tileset_lava_229: 954527013651434918
+      Tileset_lava_23: 4010609196641735614
+      Tileset_lava_230: -5080740700877606671
+      Tileset_lava_231: 1784983148533611188
+      Tileset_lava_232: -8810284120148531631
+      Tileset_lava_233: -3866646771701564552
+      Tileset_lava_234: -4274568895392506266
+      Tileset_lava_235: -5130535374146112399
+      Tileset_lava_236: 6861249017312371453
+      Tileset_lava_237: 2567470389704727030
+      Tileset_lava_238: 5076204486531448888
+      Tileset_lava_239: 7242851309587115016
+      Tileset_lava_24: -1443360075463755719
+      Tileset_lava_240: 931142231845712124
+      Tileset_lava_241: -7476443312228652314
+      Tileset_lava_242: -2019385073179246343
+      Tileset_lava_243: 6064377431411713139
+      Tileset_lava_244: 5359178684465380875
+      Tileset_lava_245: 2225851008154579735
+      Tileset_lava_246: -482671672351873275
+      Tileset_lava_247: -3590752971632265758
+      Tileset_lava_248: 478699181853075312
+      Tileset_lava_249: -3683072716923068058
+      Tileset_lava_25: 2526116452120738465
+      Tileset_lava_250: 7844579355966228212
+      Tileset_lava_251: -7356588787385734305
+      Tileset_lava_252: -9186607197304804206
+      Tileset_lava_253: -6863591400983870020
+      Tileset_lava_254: 6143403115617238445
+      Tileset_lava_255: -8581639672549612095
+      Tileset_lava_256: -7312594549967742410
+      Tileset_lava_257: -4034841176626618169
+      Tileset_lava_258: 2745191742562772653
+      Tileset_lava_259: 7541973423769013053
+      Tileset_lava_26: -3225435491917007117
+      Tileset_lava_260: 7271487532840894552
+      Tileset_lava_261: -2492931127682501050
+      Tileset_lava_262: -1348066042096385995
+      Tileset_lava_263: 8765687753857926449
+      Tileset_lava_264: -8755820656744978006
+      Tileset_lava_265: 7882861138829892146
+      Tileset_lava_266: 1901032944196442979
+      Tileset_lava_267: 4254708533918275304
+      Tileset_lava_268: -2890962803833218188
+      Tileset_lava_269: -5146481046363078886
+      Tileset_lava_27: 3685177186771923233
+      Tileset_lava_270: 8497650703512352468
+      Tileset_lava_271: 5646946141148154915
+      Tileset_lava_272: -4997252135363901751
+      Tileset_lava_273: -5356252387505347905
+      Tileset_lava_274: 5417202807196256544
+      Tileset_lava_275: -7628448020476445574
+      Tileset_lava_276: -3033668094884037937
+      Tileset_lava_277: -6985553228900818680
+      Tileset_lava_278: 5423282483986147262
+      Tileset_lava_279: -8176693311904228015
+      Tileset_lava_28: -7120192085975578199
+      Tileset_lava_280: -2964250647675658128
+      Tileset_lava_281: 2663494695761838135
+      Tileset_lava_282: 1078785304957842168
+      Tileset_lava_283: 3838290187137660014
+      Tileset_lava_284: 1764065261691283779
+      Tileset_lava_285: 4721876667467029410
+      Tileset_lava_286: 7362922290252430391
+      Tileset_lava_287: -1287402544195280200
+      Tileset_lava_288: -2008386417968084251
+      Tileset_lava_289: 5890110008233696038
+      Tileset_lava_29: 8424127567640487391
+      Tileset_lava_290: -1538070234842664738
+      Tileset_lava_291: -7809495872865347026
+      Tileset_lava_292: -4617600464629830706
+      Tileset_lava_293: 7219002496157373497
+      Tileset_lava_294: -3961714075064799610
+      Tileset_lava_295: 4512896598029992259
+      Tileset_lava_296: -430972675505930185
+      Tileset_lava_297: -4377281472046976148
+      Tileset_lava_298: -1904756664021608313
+      Tileset_lava_3: -7308310412026237777
+      Tileset_lava_30: 8122907798409836104
+      Tileset_lava_31: 1481288470603081832
+      Tileset_lava_32: -7051444291966609888
+      Tileset_lava_33: 7088635778162046374
+      Tileset_lava_34: 3095689681622133490
+      Tileset_lava_35: 349809737980064916
+      Tileset_lava_36: 7156606679923624188
+      Tileset_lava_37: 352684219198324707
+      Tileset_lava_38: -8902572944824814558
+      Tileset_lava_39: 773078544276293975
+      Tileset_lava_4: -8038245127192768520
+      Tileset_lava_40: 5827230288366719815
+      Tileset_lava_41: -4380524546287472465
+      Tileset_lava_42: -8952861471448597309
+      Tileset_lava_43: 1141601278601668871
+      Tileset_lava_44: 8920905637290897377
+      Tileset_lava_45: 7596368396945856949
+      Tileset_lava_46: 2134676955722743001
+      Tileset_lava_47: 8635190627120312106
+      Tileset_lava_48: -6926192009940793379
+      Tileset_lava_49: -6630477671818368484
+      Tileset_lava_5: 2335085426121817609
+      Tileset_lava_50: 930604879231135604
+      Tileset_lava_51: 7722831621897468453
+      Tileset_lava_52: -4375158671722943685
+      Tileset_lava_53: -6657715525576218313
+      Tileset_lava_54: 7244578925338164011
+      Tileset_lava_55: 8260570702457432335
+      Tileset_lava_56: -3938111489396344754
+      Tileset_lava_57: 3715120454369339172
+      Tileset_lava_58: 8166392391221977753
+      Tileset_lava_59: -4451350020224119296
+      Tileset_lava_6: 8061269479874068371
+      Tileset_lava_60: 110939299430749839
+      Tileset_lava_61: -5938527110401707954
+      Tileset_lava_62: 7317394116967547133
+      Tileset_lava_63: -3562908360585881298
+      Tileset_lava_64: -8054098227282234749
+      Tileset_lava_65: -5351956714938506918
+      Tileset_lava_66: 8122628815569354756
+      Tileset_lava_67: -2966190590240658712
+      Tileset_lava_68: -1182387608940794859
+      Tileset_lava_69: 1449470630056476501
+      Tileset_lava_7: 4702178543826866497
+      Tileset_lava_70: -1416695696876632392
+      Tileset_lava_71: 1293556654977266507
+      Tileset_lava_72: -4821148641435352453
+      Tileset_lava_73: 7258054970101907908
+      Tileset_lava_74: -3228323513314465824
+      Tileset_lava_75: 2193072540330225723
+      Tileset_lava_76: -3522348285953971688
+      Tileset_lava_77: -173884749316228688
+      Tileset_lava_78: 3001826720637922003
+      Tileset_lava_79: 2388340531976036036
+      Tileset_lava_8: -5324293066615899420
+      Tileset_lava_80: -4792694348370079979
+      Tileset_lava_81: 1260036911395851870
+      Tileset_lava_82: -8765544256310136339
+      Tileset_lava_83: -1853305353555986570
+      Tileset_lava_84: -892512159258431846
+      Tileset_lava_85: 8108528626043168032
+      Tileset_lava_86: -4054413158265757359
+      Tileset_lava_87: -4628525424156255214
+      Tileset_lava_88: -1225855537384741896
+      Tileset_lava_89: 7542142915742726773
+      Tileset_lava_9: -7882798318438810581
+      Tileset_lava_90: -4028444823168432897
+      Tileset_lava_91: -7464991148497150643
+      Tileset_lava_92: 1324960091791615620
+      Tileset_lava_93: -1121194875248400585
+      Tileset_lava_94: -4503833247153032787
+      Tileset_lava_95: -7964240962568802922
+      Tileset_lava_96: 591731351757940345
+      Tileset_lava_97: 7558975426924989511
+      Tileset_lava_98: 3748058167714361326
+      Tileset_lava_99: 2205785253903727189
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
