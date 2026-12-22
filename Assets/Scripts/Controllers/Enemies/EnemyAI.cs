@@ -45,8 +45,22 @@ public class EnemyAI : MonoBehaviour
     [SerializeField] private bool overrideDifficultyForTest = false;
     [SerializeField] private PvEDifficulty testDifficulty = PvEDifficulty.Easy;
 
+    private EnemySaveIdentity saveIdentity;
+
     void Start()
     {
+        saveIdentity = GetComponent<EnemySaveIdentity>();
+        if (saveIdentity == null)
+        {
+            saveIdentity = gameObject.AddComponent<EnemySaveIdentity>();
+        }
+        saveIdentity.EnsureId();
+        if (GameSaveManager.IsEnemyDefeated(saveIdentity.EnemyId))
+        {
+            gameObject.SetActive(false);
+            return;
+        }
+
         currentHealth = maxHealth;
         rb = GetComponent<Rigidbody2D>();
         anim = GetComponent<Animator>();
@@ -266,6 +280,16 @@ public class EnemyAI : MonoBehaviour
         if (enemyCollider != null) enemyCollider.enabled = false;
 
         if (healthCanvas != null) healthCanvas.enabled = false;
+
+        if (saveIdentity == null)
+        {
+            saveIdentity = GetComponent<EnemySaveIdentity>();
+        }
+        if (saveIdentity != null)
+        {
+            saveIdentity.EnsureId();
+            GameSaveManager.RecordDefeatedEnemy(saveIdentity.EnemyId);
+        }
 
         if (lootTable != null && !GameSelectionData.IsPvpModeActive())
         {

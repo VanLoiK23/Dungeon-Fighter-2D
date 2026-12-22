@@ -95,6 +95,7 @@ MonoBehaviour:
   enemyLayer:
     serializedVersion: 2
     m_Bits: 128
+  attackSourceOverride: 0
   canDamage: 0
 --- !u!1 &2131568160210138665
 GameObject:
@@ -191,6 +192,7 @@ MonoBehaviour:
   enemyLayer:
     serializedVersion: 2
     m_Bits: 128
+  attackSourceOverride: 0
   canDamage: 0
 --- !u!1 &3069716710756715679
 GameObject:
@@ -287,6 +289,7 @@ MonoBehaviour:
   enemyLayer:
     serializedVersion: 2
     m_Bits: 128
+  attackSourceOverride: 0
   canDamage: 1
 --- !u!1 &3825682859094726712
 GameObject:
@@ -453,8 +456,49 @@ MonoBehaviour:
   isPlayer1: 1
   maxHealth: 100
   healthBarFill: {fileID: 0}
+  maxMana: 100
+  startingMana: 100
+  manaBarFill: {fileID: 0}
+  baseBasicAttackManaGain: 6
+  comboBonusPerHit: 0.5
+  maxComboBonusMultiplier: 1
+  comboResetTime: 1.6
+  blockedManaMultiplier: 0.4
+  skill1ManaGain: 0
+  skill2ManaGain: 0
+  skill3ManaGain: 0
+  skill1ManaCost: 20
+  skill2ManaCost: 30
+  skill3ManaCost: 45
+  skill1Cooldown: 2
+  skill2Cooldown: 3.5
+  skill3Cooldown: 5
+  globalSkillCooldown: 1
   trapDamage: 10
   invulnerableTime: 1
+  overrideItemKeybinds: 0
+  useRandomPotionKey: 113
+  useFullHpKey: 101
+  useFullMpKey: 102
+  reviveKey: 114
+  p2UseRandomPotionKey: 48
+  p2UseFullHpKey: 50
+  p2UseFullMpKey: 51
+  p2ReviveKey: 57
+  overwriteHeldPotion: 0
+  maxBuffPotionsPerType: 99
+  startingReviveCoins: 0
+  maxFullPotions: 99
+  allowUsePotionAtFull: 0
+  buffAutoActivateDelay: 3
+  damageBoostMultiplier: 2
+  damageBoostDuration: 10
+  hitboxExpandScale: {x: 1.6, y: 1.35}
+  hitboxExpandForwardOffset: 0
+  hitboxExpandDuration: 10
+  invulnerableBuffDuration: 6
+  combatHitboxColliders: []
+  maxRevivesPerStage: 3
   canReceiveInput: 1
   inputReceived: 0
   walkSpeed: 0
@@ -484,7 +528,7 @@ CapsuleCollider2D:
   m_Enabled: 1
   serializedVersion: 3
   m_Density: 1
-  m_Material: {fileID: 0}
+  m_Material: {fileID: 6200000, guid: a367c75460f7c5b4ca4e0c5e5fe197ed, type: 2}
   m_IncludeLayers:
     serializedVersion: 2
     m_Bits: 0
@@ -606,6 +650,7 @@ MonoBehaviour:
   enemyLayer:
     serializedVersion: 2
     m_Bits: 128
+  attackSourceOverride: 0
   canDamage: 1
 --- !u!1 &5968332078439201839
 GameObject:
@@ -702,6 +747,7 @@ MonoBehaviour:
   enemyLayer:
     serializedVersion: 2
     m_Bits: 128
+  attackSourceOverride: 0
   canDamage: 1
 --- !u!1 &6011165050111693440
 GameObject:

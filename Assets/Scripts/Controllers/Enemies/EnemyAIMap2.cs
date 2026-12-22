@@ -49,6 +49,7 @@ public class EnemyAIMap2 : MonoBehaviour
     private bool isDead;
     private bool isAttacking;
     private bool attackAnimationEntered;
+    private EnemySaveIdentity saveIdentity;
 
     private void Awake()
     {
@@ -59,6 +60,18 @@ public class EnemyAIMap2 : MonoBehaviour
 
     private void Start()
     {
+        saveIdentity = GetComponent<EnemySaveIdentity>();
+        if (saveIdentity == null)
+        {
+            saveIdentity = gameObject.AddComponent<EnemySaveIdentity>();
+        }
+        saveIdentity.EnsureId();
+        if (GameSaveManager.IsEnemyDefeated(saveIdentity.EnemyId))
+        {
+            gameObject.SetActive(false);
+            return;
+        }
+
         currentHealth = Mathf.Max(1, maxHealth);
         currentTarget = pointB != null ? pointB : pointA;
         nextAttackTime = Time.time;
@@ -81,6 +94,16 @@ public class EnemyAIMap2 : MonoBehaviour
         UpdateHealthUI();
         if (healthCanvas != null)
             healthCanvas.enabled = false;
+
+        if (saveIdentity == null)
+        {
+            saveIdentity = GetComponent<EnemySaveIdentity>();
+        }
+        if (saveIdentity != null)
+        {
+            saveIdentity.EnsureId();
+            GameSaveManager.RecordDefeatedEnemy(saveIdentity.EnemyId);
+        }
 
         FindPlayer();
     }

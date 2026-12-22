@@ -36,6 +36,7 @@ public class SampleScenePlayerSpawner : MonoBehaviour
     {
         ResolveSceneReferences();
         DisablePlaceholderPlayer();
+        GameObject player1BarRoot = GetPlayerBarRoot(player1HealthBarFill);
 
         int playerCount = GameSelectionData.HasSelection ? GameSelectionData.PlayerCount : 1;
         int player1CharacterIndex = GameSelectionData.HasSelection
@@ -49,18 +50,24 @@ public class SampleScenePlayerSpawner : MonoBehaviour
             ? spawnPoint.position
             : new Vector3(5.8f, -4.05f, 0f);
 
+        bool isLoadingSave = GameSelectionData.HasSelection && GameSelectionData.IsLoadGame;
+        bool shouldSpawnPlayer1 = !isLoadingSave || GameSaveManager.HasSavedPlayer(1);
+        bool shouldSpawnPlayer2 = playerCount >= 2 &&
+            (!isLoadingSave || GameSaveManager.HasSavedPlayer(2));
         Image p1ManaFill = player1ManaBarFill;
 
-        PlayerController player1 = SpawnPlayer(
-            player1CharacterIndex,
-            baseSpawnPosition,
-            true,
-            player1HealthBarFill,
-            p1ManaFill);
+        PlayerController player1 = shouldSpawnPlayer1
+            ? SpawnPlayer(
+                player1CharacterIndex,
+                baseSpawnPosition,
+                true,
+                player1HealthBarFill,
+                p1ManaFill)
+            : null;
 
         PlayerController player2 = null;
         GameObject player2BarRoot = null;
-        if (playerCount >= 2)
+        if (shouldSpawnPlayer2)
         {
             Image p2HealthFill = ResolveOrCreatePlayer2Bar(
                 player1HealthBarFill,
@@ -91,6 +98,11 @@ public class SampleScenePlayerSpawner : MonoBehaviour
         ConfigureCameraTracking(player1, player2);
         ConfigureVersusHitboxes(player1, player2);
         ConfigureVersusMatch(player1, player2);
+
+        if (!shouldSpawnPlayer1 && player1BarRoot != null)
+        {
+            player1BarRoot.SetActive(false);
+        }
     }
 
     private void ResolveSceneReferences()
@@ -356,6 +368,18 @@ public class SampleScenePlayerSpawner : MonoBehaviour
         }
 
         return null;
+    }
+
+    private static GameObject GetPlayerBarRoot(Image barFill)
+    {
+        if (barFill == null)
+        {
+            return null;
+        }
+
+        Transform barContainer = barFill.transform.parent;
+        Transform barRoot = barContainer != null ? barContainer.parent : null;
+        return barRoot != null ? barRoot.gameObject : null;
     }
 
     private void ConfigureCameraTracking(PlayerController player1, PlayerController player2)
