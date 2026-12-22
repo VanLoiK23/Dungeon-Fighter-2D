@@ -120,6 +120,40 @@ public class EnemyGroupSpawner : MonoBehaviour
                     entry.testDifficulty);
             }
 
+            EnemyAIMap2 aiMap2 = instance.GetComponent<EnemyAIMap2>();
+            if (aiMap2 != null)
+            {
+                aiMap2.pointA = pointA;
+                aiMap2.pointB = pointB;
+                aiMap2.ConfigureLootDrop(
+                    entry.lootTableOverride,
+                    entry.overrideDifficultyForTest,
+                    entry.testDifficulty);
+            }
+
+            
+            RangedEnemyAI rangedAi = instance.GetComponent<RangedEnemyAI>();
+            if (rangedAi != null)
+            {
+                rangedAi.pointA = pointA;
+                rangedAi.pointB = pointB;
+                rangedAi.ConfigureLootDrop(
+                    entry.lootTableOverride,
+                    entry.overrideDifficultyForTest,
+                    entry.testDifficulty);
+            }
+
+            WizardHellAI wizardHell = instance.GetComponent<WizardHellAI>();
+            if (wizardHell != null)
+            {
+                wizardHell.pointA = pointA;
+                wizardHell.pointB = pointB;
+                wizardHell.ConfigureLootDrop(
+                    entry.lootTableOverride,
+                    entry.overrideDifficultyForTest,
+                    entry.testDifficulty);
+            }
+
             spawnedEnemies.Add(instance);
         }
     }
@@ -146,7 +180,7 @@ public class EnemyGroupSpawner : MonoBehaviour
         {
             Transform child = transform.GetChild(i);
             if (child == null) continue;
-            if (child.GetComponent<EnemyAI>() != null)
+            if (child.GetComponent<EnemyAI>() != null || child.GetComponent<EnemyAIMap2>() != null || child.GetComponent<RangedEnemyAI>() != null || child.GetComponent<WizardHellAI>() != null)
             {
                 child.gameObject.SetActive(false);
             }

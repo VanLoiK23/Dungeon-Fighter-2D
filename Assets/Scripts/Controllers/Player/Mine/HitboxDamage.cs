@@ -129,6 +129,27 @@ public class HitboxDamage : MonoBehaviour
                 enemy.TakeDamage(GetEffectiveDamage(), sourceObject);
                 hitEnemies.Add(collision);
                 RestartClearMemoryRoutine();
+                return;
+            }
+
+            // Quái đánh xa 
+            RangedEnemyAI rangedEnemy = collision.GetComponentInParent<RangedEnemyAI>();
+            if (rangedEnemy != null)
+            {
+                rangedEnemy.TakeDamage(GetEffectiveDamage(), sourceObject);
+                hitEnemies.Add(collision);
+                RestartClearMemoryRoutine();
+                return;
+            }
+
+            //Wizard
+            WizardHellAI wizard = collision.GetComponentInParent<WizardHellAI>(); 
+            if (wizard != null) 
+            { 
+                wizard.TakeDamage(GetEffectiveDamage(), sourceObject);
+                hitEnemies.Add(collision);
+                RestartClearMemoryRoutine();
+                return;
             }
         }
     }
