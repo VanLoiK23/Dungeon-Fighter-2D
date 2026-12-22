@@ -45,6 +45,22 @@ public class EnemyAI : MonoBehaviour
     [SerializeField] private bool overrideDifficultyForTest = false;
     [SerializeField] private PvEDifficulty testDifficulty = PvEDifficulty.Easy;
 
+    [System.Serializable]
+    public struct AttackComboStep
+    {
+        public string triggerName;     // VD: "Attack1", "Attack2", "Attack3" (hoặc để trống dùng "Attack")
+        public int damage;             // Dame riêng của đòn này
+        public float windupDelay;      // Delay nếu không dùng Animation Event
+        public float rangeMultiplier;  // Hệ số tầm đánh (VD: 1f, 1.25f)
+    }
+
+    [Header("Combo Attacks")]
+    public AttackComboStep[] comboSteps;
+    public bool useAnimationEventForCombo = false;
+    private int comboIndex = 0;
+    private int activeAttackDamage = 10;
+    private float activeAttackRange = 1.5f;
+
     void Start()
     {
         currentHealth = maxHealth;
@@ -101,6 +117,7 @@ public class EnemyAI : MonoBehaviour
 
     void Patrol()
     {
+        if (pointA == null || pointB == null) return;
         if (isAttacking) return;
 
         anim.SetFloat("Speed", moveSpeed);
@@ -131,17 +148,41 @@ public class EnemyAI : MonoBehaviour
             transform.localScale = new Vector3(-Mathf.Abs(transform.localScale.x), transform.localScale.y, transform.localScale.z);
     }
 
-    void AttackPlayer()
+void AttackPlayer()
+{
+    rb.linearVelocity = new Vector2(0, rb.linearVelocity.y);
+    anim.SetFloat("Speed", 0);
+
+    if (isAttacking) return;
+
+    if (Time.time >= lastAttackTime + attackCooldown)
     {
-        rb.linearVelocity = new Vector2(0, rb.linearVelocity.y);
-        anim.SetFloat("Speed", 0);
+        isAttacking = true;
+        lastAttackTime = Time.time;
 
-        if (isAttacking) return;
-
-        if (Time.time >= lastAttackTime + attackCooldown)
+        if (comboSteps != null && comboSteps.Length > 0)
         {
-            isAttacking = true;
-            lastAttackTime = Time.time;
+            AttackComboStep step = comboSteps[comboIndex % comboSteps.Length];
+            comboIndex = (comboIndex + 1) % comboSteps.Length;
+
+            activeAttackDamage = step.damage;
+            activeAttackRange = attackRange * (step.rangeMultiplier > 0f ? step.rangeMultiplier : 1f);
+
+            string trigger = string.IsNullOrEmpty(step.triggerName) ? "Attack" : step.triggerName;
+            anim.ResetTrigger(trigger);
+            anim.SetTrigger(trigger);
+
+            if (!useAnimationEventForCombo)
+            {
+                float delay = step.windupDelay > 0f ? step.windupDelay : attackWindupDelay;
+                CancelInvoke(nameof(DealDamageToPlayer));
+                Invoke(nameof(DealDamageToPlayer), delay);
+            }
+        }
+        else
+        {
+            activeAttackDamage = attackDamage;
+            activeAttackRange = attackRange;
 
             anim.ResetTrigger("Attack");
             anim.SetTrigger("Attack");
@@ -150,6 +191,7 @@ public class EnemyAI : MonoBehaviour
             Invoke(nameof(DealDamageToPlayer), attackWindupDelay);
         }
     }
+}
 
     void FindNearestPlayer()
     {
@@ -195,7 +237,7 @@ public class EnemyAI : MonoBehaviour
 
             if (targetController != null)
             {
-                targetController.TakeDamage(attackDamage, gameObject);
+                targetController.TakeDamage(activeAttackDamage, gameObject);
             }
         }
 
