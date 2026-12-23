@@ -104,6 +104,8 @@ private float nextUltimateTime = -1f;
 private int ultimatePhaseIndex = 0;
 private readonly System.Collections.Generic.List<GameObject> activeSummons = new();
 
+    protected override bool RecordDefeatInSave => false;
+
     protected override void Start()
     {
         base.Start();
@@ -231,7 +233,22 @@ float yOffset = (phase.yOffsets != null && i < phase.yOffsets.Length) ? phase.yO
 Vector3 targetPos = spawnPos + Vector3.up * yOffset;
 
 GameObject minion = Instantiate(prefab, targetPos - Vector3.up * emergeDepth, Quaternion.identity);
+MarkAsSummoned(minion); // phải gọi trước khi Start() của minion chạy
 minion.SetActive(true);
+
+var map2AI = minion.GetComponent<EnemyAIMap2>();
+if (map2AI != null)
+{
+    map2AI.pointA = this.pointA;
+    map2AI.pointB = this.pointB;
+}
+
+var rangedAI = minion.GetComponent<RangedEnemyAI>();
+if (rangedAI != null)
+{
+    rangedAI.pointA = this.pointA;
+    rangedAI.pointB = this.pointB;
+}
 
 var enemyAI = minion.GetComponent<EnemyAI>();
 if (enemyAI != null)
@@ -288,7 +305,18 @@ private IEnumerator EmergeFromGroundRoutine(GameObject minion, Vector3 targetGro
         minion.transform.position = targetGroundPos;
         if (mRb != null) mRb.bodyType = oldType;
         foreach (var c in cols) if (c != null) c.enabled = true;
+
+        WizardHellAI minionWizard = minion.GetComponent<WizardHellAI>();
+        if (minionWizard != null) minionWizard.SetLockedY(targetGroundPos.y);
     }
+}
+
+private static void MarkAsSummoned(GameObject minion)
+{
+    foreach (var e in minion.GetComponentsInChildren<EnemyAI>(true)) e.isSummonedEnemy = true;
+    foreach (var e in minion.GetComponentsInChildren<EnemyAIMap2>(true)) e.isSummonedEnemy = true;
+    foreach (var e in minion.GetComponentsInChildren<RangedEnemyAI>(true)) e.isSummonedEnemy = true;
+    foreach (var e in minion.GetComponentsInChildren<WizardHellAI>(true)) e.isSummonedEnemy = true;
 }
 
 private void UpdateThreeHealthBarsUI()
@@ -811,6 +839,15 @@ private bool CheckAndHitPlayerOnRush(float dir, bool applyDamage)
         {
             healthCanvas.transform.localScale = new Vector3(Mathf.Sign(transform.localScale.x), 1f, 1f);
         }
+    }
+
+    protected override void Die()
+    {
+        if (isDead) return;
+        base.Die(); // đếm kill nằm trong base.Die()
+
+        Debug.Log("[BossFinalAI] Boss defeated => schedule Victory UI.", this);
+        CampaignVictoryTracker.EnsureInstance().ScheduleVictoryUI(1.8f);
     }
 
     protected override void OnDisable()

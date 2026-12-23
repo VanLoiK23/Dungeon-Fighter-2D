@@ -123,6 +123,8 @@ public class HomeSceneController : MonoBehaviour
             player1Character,
             player2Character);
 
+        CampaignVictoryTracker.EnsureInstance().RestoreFromSave();
+
         LoadSelectedScene();
     }
 
@@ -234,6 +236,11 @@ public class HomeSceneController : MonoBehaviour
 
         int player1Character = selectedCharacters[0];
         int player2Character = selectedPlayerCount > 1 ? selectedCharacters[1] : 0;
+
+        if (!isLoadGame && !isVersusSelection)
+        {
+            CampaignVictoryTracker.EnsureInstance().ResetCampaign();
+        }
 
         GameSaveManager.StartNewGame(
             selectedPlayerCount,

@@ -49,7 +49,10 @@ public class EnemyAIMap2 : MonoBehaviour
     private bool isDead;
     private bool isAttacking;
     private bool attackAnimationEntered;
-    private EnemySaveIdentity saveIdentity;
+
+    // true = quái do Boss triệu hồi: không tính vào tổng, không ghi vào save
+    [System.NonSerialized] public bool isSummonedEnemy;
+    private bool hasCountedDeath;
 
     private void Awake()
     {
@@ -60,15 +63,9 @@ public class EnemyAIMap2 : MonoBehaviour
 
     private void Start()
     {
-        saveIdentity = GetComponent<EnemySaveIdentity>();
-        if (saveIdentity == null)
+        if (!isSummonedEnemy && !VictoryTrackingHelper.InitSaveIdentity(this))
         {
-            saveIdentity = gameObject.AddComponent<EnemySaveIdentity>();
-        }
-        saveIdentity.EnsureId();
-        if (GameSaveManager.IsEnemyDefeated(saveIdentity.EnemyId))
-        {
-            gameObject.SetActive(false);
+            gameObject.SetActive(false); // đã bị hạ trong save
             return;
         }
 
@@ -94,16 +91,6 @@ public class EnemyAIMap2 : MonoBehaviour
         UpdateHealthUI();
         if (healthCanvas != null)
             healthCanvas.enabled = false;
-
-        if (saveIdentity == null)
-        {
-            saveIdentity = GetComponent<EnemySaveIdentity>();
-        }
-        if (saveIdentity != null)
-        {
-            saveIdentity.EnsureId();
-            GameSaveManager.RecordDefeatedEnemy(saveIdentity.EnemyId);
-        }
 
         FindPlayer();
     }
@@ -316,6 +303,8 @@ public class EnemyAIMap2 : MonoBehaviour
             return;
 
         isDead = true;
+        VictoryTrackingHelper.NotifyDefeated(this, ref hasCountedDeath, isSummoned: isSummonedEnemy);
+        if (!isSummonedEnemy) VictoryTrackingHelper.RecordDefeatInSave(this);
         if (anim != null)
             anim.SetBool("isDead", true);
         if (rb != null)
