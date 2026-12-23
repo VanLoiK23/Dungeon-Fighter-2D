@@ -9,6 +9,9 @@ public class MovingTrap : MonoBehaviour
     [Tooltip("Khoảng cách di chuyển (bao nhiêu ô/đơn vị)")]
     public float moveDistance = 5f;
 
+    [Tooltip("Bắt đầu di chuyển sang phải trước?")]
+    public bool startMovingRight = true;
+
     private Vector3 startPos;
 
     void Start()
@@ -21,7 +24,8 @@ public class MovingTrap : MonoBehaviour
     {
         // Tính toán vị trí mới
         // Mathf.PingPong sẽ trả về giá trị chạy từ 0 đến moveDistance rồi lùi về 0 liên tục
-        float newX = startPos.x + Mathf.PingPong(Time.time * speed, moveDistance);
+        float direction = startMovingRight ? 1f : -1f;
+        float newX = startPos.x + direction * Mathf.PingPong(Time.time * speed, moveDistance);
         
         // Cập nhật vị trí cho lưỡi cưa (chỉ thay đổi trục X, giữ nguyên Y và Z)
         transform.position = new Vector3(newX, transform.position.y, transform.position.z);
