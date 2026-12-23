@@ -60,19 +60,16 @@ public class EnemyAI : MonoBehaviour
     private int comboIndex = 0;
     private int activeAttackDamage = 10;
     private float activeAttackRange = 1.5f;
-    private EnemySaveIdentity saveIdentity;
+
+    // true = quái do Boss triệu hồi: không tính vào tổng, không ghi vào save
+    [System.NonSerialized] public bool isSummonedEnemy;
+    private bool hasCountedDeath;
 
     void Start()
     {
-        saveIdentity = GetComponent<EnemySaveIdentity>();
-        if (saveIdentity == null)
+        if (!isSummonedEnemy && !VictoryTrackingHelper.InitSaveIdentity(this))
         {
-            saveIdentity = gameObject.AddComponent<EnemySaveIdentity>();
-        }
-        saveIdentity.EnsureId();
-        if (GameSaveManager.IsEnemyDefeated(saveIdentity.EnemyId))
-        {
-            gameObject.SetActive(false);
+            gameObject.SetActive(false); // đã bị hạ trong save
             return;
         }
 
@@ -161,50 +158,50 @@ public class EnemyAI : MonoBehaviour
             transform.localScale = new Vector3(-Mathf.Abs(transform.localScale.x), transform.localScale.y, transform.localScale.z);
     }
 
-void AttackPlayer()
-{
-    rb.linearVelocity = new Vector2(0, rb.linearVelocity.y);
-    anim.SetFloat("Speed", 0);
-
-    if (isAttacking) return;
-
-    if (Time.time >= lastAttackTime + attackCooldown)
+    void AttackPlayer()
     {
-        isAttacking = true;
-        lastAttackTime = Time.time;
+        rb.linearVelocity = new Vector2(0, rb.linearVelocity.y);
+        anim.SetFloat("Speed", 0);
 
-        if (comboSteps != null && comboSteps.Length > 0)
+        if (isAttacking) return;
+
+        if (Time.time >= lastAttackTime + attackCooldown)
         {
-            AttackComboStep step = comboSteps[comboIndex % comboSteps.Length];
-            comboIndex = (comboIndex + 1) % comboSteps.Length;
+            isAttacking = true;
+            lastAttackTime = Time.time;
 
-            activeAttackDamage = step.damage;
-            activeAttackRange = attackRange * (step.rangeMultiplier > 0f ? step.rangeMultiplier : 1f);
-
-            string trigger = string.IsNullOrEmpty(step.triggerName) ? "Attack" : step.triggerName;
-            anim.ResetTrigger(trigger);
-            anim.SetTrigger(trigger);
-
-            if (!useAnimationEventForCombo)
+            if (comboSteps != null && comboSteps.Length > 0)
             {
-                float delay = step.windupDelay > 0f ? step.windupDelay : attackWindupDelay;
+                AttackComboStep step = comboSteps[comboIndex % comboSteps.Length];
+                comboIndex = (comboIndex + 1) % comboSteps.Length;
+
+                activeAttackDamage = step.damage;
+                activeAttackRange = attackRange * (step.rangeMultiplier > 0f ? step.rangeMultiplier : 1f);
+
+                string trigger = string.IsNullOrEmpty(step.triggerName) ? "Attack" : step.triggerName;
+                anim.ResetTrigger(trigger);
+                anim.SetTrigger(trigger);
+
+                if (!useAnimationEventForCombo)
+                {
+                    float delay = step.windupDelay > 0f ? step.windupDelay : attackWindupDelay;
+                    CancelInvoke(nameof(DealDamageToPlayer));
+                    Invoke(nameof(DealDamageToPlayer), delay);
+                }
+            }
+            else
+            {
+                activeAttackDamage = attackDamage;
+                activeAttackRange = attackRange;
+
+                anim.ResetTrigger("Attack");
+                anim.SetTrigger("Attack");
+
                 CancelInvoke(nameof(DealDamageToPlayer));
-                Invoke(nameof(DealDamageToPlayer), delay);
+                Invoke(nameof(DealDamageToPlayer), attackWindupDelay);
             }
         }
-        else
-        {
-            activeAttackDamage = attackDamage;
-            activeAttackRange = attackRange;
-
-            anim.ResetTrigger("Attack");
-            anim.SetTrigger("Attack");
-
-            CancelInvoke(nameof(DealDamageToPlayer));
-            Invoke(nameof(DealDamageToPlayer), attackWindupDelay);
-        }
     }
-}
 
     void FindNearestPlayer()
     {
@@ -311,6 +308,8 @@ void AttackPlayer()
         if (isDead) return;
 
         isDead = true;
+        VictoryTrackingHelper.NotifyDefeated(this, ref hasCountedDeath, isSummoned: isSummonedEnemy);
+        if (!isSummonedEnemy) VictoryTrackingHelper.RecordDefeatInSave(this);
         CancelInvoke(nameof(DealDamageToPlayer));
         isAttacking = false;
 
@@ -321,16 +320,6 @@ void AttackPlayer()
         if (enemyCollider != null) enemyCollider.enabled = false;
 
         if (healthCanvas != null) healthCanvas.enabled = false;
-
-        if (saveIdentity == null)
-        {
-            saveIdentity = GetComponent<EnemySaveIdentity>();
-        }
-        if (saveIdentity != null)
-        {
-            saveIdentity.EnsureId();
-            GameSaveManager.RecordDefeatedEnemy(saveIdentity.EnemyId);
-        }
 
         if (lootTable != null && !GameSelectionData.IsPvpModeActive())
         {

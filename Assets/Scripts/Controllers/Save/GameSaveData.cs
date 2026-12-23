@@ -34,6 +34,13 @@ public class SceneWorldSaveData
 }
 
 [Serializable]
+public class VictoryMapSaveData
+{
+    public string mapKey;
+    public int total;
+}
+
+[Serializable]
 public class GameSaveData
 {
     public string sceneName;
@@ -41,4 +48,5 @@ public class GameSaveData
     public PlayerSaveData player1 = new PlayerSaveData();
     public PlayerSaveData player2 = new PlayerSaveData();
     public List<SceneWorldSaveData> worldData = new List<SceneWorldSaveData>();
+    public List<VictoryMapSaveData> victoryMaps = new List<VictoryMapSaveData>();
 }

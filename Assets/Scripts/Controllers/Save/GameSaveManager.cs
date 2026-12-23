@@ -318,8 +318,40 @@ public static class GameSaveManager
             return false;
         }
 
-        SceneWorldSaveData world = GetWorldData(activeSave.sceneName);
+        string sceneName = SceneManager.GetActiveScene().name;
+        SceneWorldSaveData world = GetWorldData(sceneName);
         return world != null && world.defeatedEnemyIds.Contains(enemyId);
+    }
+
+    public static List<string> GetDefeatedEnemyIdsForScene(string sceneName)
+    {
+        if (activeSave == null || string.IsNullOrWhiteSpace(sceneName))
+        {
+            return new List<string>();
+        }
+
+        SceneWorldSaveData world = GetWorldData(sceneName);
+        if (world == null || world.defeatedEnemyIds == null)
+        {
+            return new List<string>();
+        }
+
+        return new List<string>(world.defeatedEnemyIds);
+    }
+
+    // Chỉ ghi vào bộ nhớ; được lưu xuống đĩa ở lần SaveCurrentGame kế tiếp
+    public static void RecordVictoryMapTotal(string mapKey, int total)
+    {
+        if (activeSave == null) return;
+
+        activeSave.victoryMaps ??= new List<VictoryMapSaveData>();
+        if (!activeSave.victoryMaps.Exists(m => m.mapKey == mapKey))
+            activeSave.victoryMaps.Add(new VictoryMapSaveData { mapKey = mapKey, total = total });
+    }
+
+    public static List<VictoryMapSaveData> GetVictoryMapTotals()
+    {
+        return activeSave?.victoryMaps ?? new List<VictoryMapSaveData>();
     }
 
     public static bool IsItemCollected(string itemId)

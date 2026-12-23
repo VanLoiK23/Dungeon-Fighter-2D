@@ -45,15 +45,43 @@ public class EnemySaveIdentity : MonoBehaviour
             return string.Empty;
         }
 
-        string path = target.name;
+        string path = UniqueSegment(target);
         Transform current = target.parent;
         while (current != null)
         {
-            path = current.name + "/" + path;
+            path = UniqueSegment(current) + "/" + path;
             current = current.parent;
         }
 
         return SceneManager.GetActiveScene().name + "/" + path;
+    }
+
+    // Tên duy nhất: giữ nguyên (save cũ vẫn khớp). Trùng tên anh em: thêm #thứ_tự.
+    private static string UniqueSegment(Transform t)
+    {
+        int index = 0;
+        int sameName = 0;
+
+        if (t.parent != null)
+        {
+            foreach (Transform sibling in t.parent)
+            {
+                if (sibling.name != t.name) continue;
+                if (sibling == t) index = sameName;
+                sameName++;
+            }
+        }
+        else if (t.gameObject.scene.IsValid())
+        {
+            foreach (GameObject root in t.gameObject.scene.GetRootGameObjects())
+            {
+                if (root.name != t.name) continue;
+                if (root.transform == t) index = sameName;
+                sameName++;
+            }
+        }
+
+        return sameName > 1 ? $"{t.name}#{index}" : t.name;
     }
 }
 

@@ -1857,6 +1857,9 @@ public class PlayerController : MonoBehaviour
         this.enabled = false; // Tắt script 
         Died?.Invoke(this);
 
+        // Hết người sống (PvE) => hiện "BẠN ĐÃ THUA" rồi về Home Screen
+        GameOverScreen.NotifyPlayerDied(this);
+
         Destroy(gameObject, 2f);
     }
 }

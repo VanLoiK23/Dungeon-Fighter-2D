@@ -109,6 +109,20 @@ public class WizardHellAI : MonoBehaviour
     protected enum AIState { Patrol, Chase, Attack, Blink }
     protected AIState currentState = AIState.Patrol;
 
+    // true = quái do Boss triệu hồi: không tính vào tổng, không ghi vào save
+    [System.NonSerialized] public bool isSummonedEnemy;
+    private bool hasCountedDeath;
+
+    // Boss override = false để Load Game vẫn đánh lại được Boss và hiện Victory
+    protected virtual bool RecordDefeatInSave => true;
+
+    // Gọi sau khi quái triệu hồi trồi lên xong, tránh bị khóa Y dưới đất
+    public void SetLockedY(float y)
+    {
+        lockedY = y;
+        hasLockedY = true;
+    }
+
     [System.Serializable]
     public struct AttackComboStep
     {
@@ -120,6 +134,12 @@ public class WizardHellAI : MonoBehaviour
 
     protected virtual void Start()
     {
+        if (!isSummonedEnemy && !VictoryTrackingHelper.InitSaveIdentity(this))
+        {
+            gameObject.SetActive(false); // đã bị hạ trong save
+            return;
+        }
+
         currentHealth = maxHealth;
         rb = GetComponent<Rigidbody2D>();
         anim = GetComponent<Animator>();
@@ -637,6 +657,8 @@ public class WizardHellAI : MonoBehaviour
     {
         if (isDead) return;
         isDead = true;
+        VictoryTrackingHelper.NotifyDefeated(this, ref hasCountedDeath, isSummoned: isSummonedEnemy);
+        if (!isSummonedEnemy && RecordDefeatInSave) VictoryTrackingHelper.RecordDefeatInSave(this);
         CancelInvoke();
         StopAllCoroutines();
         SetShieldActive(false);

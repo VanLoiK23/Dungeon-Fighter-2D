@@ -213,7 +213,7 @@ public sealed class GamePauseMenu : MonoBehaviour
 
     public void OpenMenu()
     {
-        if (panel == null || isPaused)
+        if (panel == null || isPaused || VictoryCanvasUI.IsShowing || GameOverScreen.IsShowing)
         {
             return;
         }
