@@ -4,11 +4,18 @@ using TMPro;
 
 public class VictoryCanvasUI : MonoBehaviour
 {
+    private const string VictoryClipResourcePath = "Audio/game win";
+
     [Header("UI Refs")]
     public GameObject victoryPanel;
     public TMP_Text titleText;
     public TMP_Text totalEnemiesText;
     public TMP_Text defeatedEnemiesText;
+
+    [Header("Audio")]
+    public AudioClip victoryClip;
+    [Range(0f, 1f)] public float victoryVolume = 1f;
+    public bool stopBgmOnVictory = true;
 
     [Header("Navigation")]
     public string mainMenuSceneName = "Home Screen";
@@ -16,6 +23,7 @@ public class VictoryCanvasUI : MonoBehaviour
     public static bool IsShowing { get; private set; }
 
     private bool hasShownVictory;
+    private AudioSource victoryAudioSource;
 
     private void OnDestroy()
     {
@@ -25,6 +33,15 @@ public class VictoryCanvasUI : MonoBehaviour
     private void Awake()
     {
         if (victoryPanel != null) victoryPanel.SetActive(false);
+
+        victoryAudioSource = GetComponent<AudioSource>();
+        if (victoryAudioSource == null)
+            victoryAudioSource = gameObject.AddComponent<AudioSource>();
+
+        victoryAudioSource.playOnAwake = false;
+        victoryAudioSource.loop = false;
+        victoryAudioSource.spatialBlend = 0f;
+        victoryAudioSource.ignoreListenerPause = true;
     }
 
     public void ShowVictory()
@@ -76,7 +93,36 @@ public class VictoryCanvasUI : MonoBehaviour
 
         Debug.Log($"[VictoryCanvasUI] ShowVictory => total={total}, defeated={defeated}, summonedDefeated={summonedDefeated}", this);
 
+        PlayVictoryAudio();
         Time.timeScale = 0f;
+    }
+
+    private void PlayVictoryAudio()
+    {
+        AudioClip clipToPlay = victoryClip != null
+            ? victoryClip
+            : Resources.Load<AudioClip>(VictoryClipResourcePath);
+
+        if (clipToPlay == null)
+        {
+            Debug.LogWarning($"[VictoryCanvasUI] Chưa gán victoryClip và không tìm thấy Resources/{VictoryClipResourcePath}", this);
+            return;
+        }
+
+        if (stopBgmOnVictory && SceneBGMManager.Instance != null)
+            SceneBGMManager.Instance.StopMusic();
+
+        if (victoryAudioSource == null)
+        {
+            victoryAudioSource = gameObject.AddComponent<AudioSource>();
+            victoryAudioSource.playOnAwake = false;
+            victoryAudioSource.loop = false;
+            victoryAudioSource.spatialBlend = 0f;
+            victoryAudioSource.ignoreListenerPause = true;
+        }
+
+        victoryAudioSource.Stop();
+        victoryAudioSource.PlayOneShot(clipToPlay, victoryVolume);
     }
 
     public void OnBackToMenu()
@@ -84,6 +130,8 @@ public class VictoryCanvasUI : MonoBehaviour
         Time.timeScale = 1f;
         hasShownVictory = false;
         IsShowing = false;
+        if (victoryAudioSource != null)
+            victoryAudioSource.Stop();
         if (CampaignVictoryTracker.Instance != null)
             CampaignVictoryTracker.Instance.ResetCampaign();
         SceneManager.LoadScene(mainMenuSceneName);

@@ -422,7 +422,6 @@ public class PlayerController : MonoBehaviour
         }
 
         // Chỉ đổi sang phím mặc định của P2 khi đang để None hoặc đang là mặc định P1 từ prefab,
-        // giữ nguyên nếu người dùng đã chỉnh tay trong Inspector.
         if (useRandomPotionKey == KeyCode.None || useRandomPotionKey == KeyCode.Q)
             useRandomPotionKey = p2UseRandomPotionKey;
         if (useFullHpKey == KeyCode.None || useFullHpKey == KeyCode.E)
@@ -464,7 +463,6 @@ public class PlayerController : MonoBehaviour
 
         if (isBlocking) return;
 
-        // KHÓA ĐIỀU KHIỂN: Nếu đang bị văng, ngắt toàn bộ code bên dưới để vật lý tự lo
         if (knockbackTimer > 0) return;
 
         AnimatorStateInfo stateInfo = anim.GetCurrentAnimatorStateInfo(0);

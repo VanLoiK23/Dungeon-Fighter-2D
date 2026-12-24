@@ -636,7 +636,7 @@ MonoBehaviour:
   moveSpeed: 2.2
   chaseSpeed: 4.2
   lockVerticalPosition: 0
-  detectionRange: 8
+  detectionRange: 18
   attackRange: 1.8
   attackCooldown: 2.6
   attackWindupDelay: 0.65

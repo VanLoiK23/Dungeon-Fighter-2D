@@ -4,10 +4,10 @@ using UnityEngine;
 using UnityEngine.SceneManagement;
 using UnityEngine.UI;
 
-// Màn hình thua PvE. Tự tạo UI bằng code, không cần kéo thả trong Inspector.
 public sealed class GameOverScreen : MonoBehaviour
 {
     private const string HomeSceneName = "Home Screen";
+    private const string GameOverClipResourcePath = "Audio/game over";
     private const float ReturnDelay = 3f;
 
     private static GameOverScreen instance;
@@ -35,6 +35,7 @@ public sealed class GameOverScreen : MonoBehaviour
 
     private void Awake()
     {
+        PlayGameOverAudio();
         Canvas canvas = gameObject.AddComponent<Canvas>();
         canvas.renderMode = RenderMode.ScreenSpaceOverlay;
         canvas.sortingOrder = 3000;
@@ -60,12 +61,61 @@ public sealed class GameOverScreen : MonoBehaviour
         rect.anchorMax = Vector2.one;
         rect.offsetMin = Vector2.zero;
         rect.offsetMax = Vector2.zero;
+
+    }
+
+    private void PlayGameOverAudio()
+    {
+        AudioClip clip = Resources.Load<AudioClip>(GameOverClipResourcePath);
+        if (clip == null)
+        {
+            // Fallback nếu file đặt nhầm tên/dạng chữ trong Resources/Audio
+            AudioClip[] allAudio = Resources.LoadAll<AudioClip>("Audio");
+            foreach (AudioClip candidate in allAudio)
+            {
+                if (candidate != null && candidate.name.Replace(" ", "").ToLowerInvariant() == "gameover")
+                {
+                    clip = candidate;
+                    break;
+                }
+            }
+        }
+
+        if (clip == null)
+        {
+            Debug.LogWarning($"[GameOver] Không tìm thấy AudioClip tại Resources/{GameOverClipResourcePath}");
+            return;
+        }
+
+        if (SceneBGMManager.Instance != null)
+        {
+            SceneBGMManager.Instance.StopMusic();
+        }
+
+        AudioSource sfxSource = gameObject.AddComponent<AudioSource>();
+        sfxSource.playOnAwake = false;
+        sfxSource.loop = false;
+        sfxSource.spatialBlend = 0f;
+        sfxSource.volume = 1f;
+        sfxSource.ignoreListenerPause = true;
+        sfxSource.PlayOneShot(clip, 1f);
+
+        Debug.Log($"[GameOver] Playing clip '{clip.name}' (length={clip.length:F2}s, listenerPause={AudioListener.pause})");
     }
 
     private IEnumerator Start()
     {
         yield return new WaitForSecondsRealtime(ReturnDelay);
         Time.timeScale = 1f;
+        instance = null;
         SceneManager.LoadScene(HomeSceneName);
+    }
+
+    private void OnDestroy()
+    {
+        if (instance == this)
+        {
+            instance = null;
+        }
     }
 }
