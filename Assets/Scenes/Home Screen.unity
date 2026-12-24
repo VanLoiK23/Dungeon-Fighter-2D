@@ -4174,6 +4174,7 @@ MonoBehaviour:
   saveMenuPanel: {fileID: 400000100}
   characterSelectionPanel: {fileID: 400000200}
   characterSelectionTitle: {fileID: 400000212}
+  saveStatusText: {fileID: 0}
   sampleSceneName: SampleScene
   versusSceneName: Arena_Map
 --- !u!1 &1278378307
@@ -4188,6 +4189,7 @@ GameObject:
   - component: {fileID: 1278378309}
   - component: {fileID: 1278378308}
   - component: {fileID: 1278378311}
+  - component: {fileID: 1278378312}
   m_Layer: 0
   m_Name: Main Camera
   m_TagString: MainCamera
@@ -4313,6 +4315,33 @@ MonoBehaviour:
     m_VarianceClampScale: 0.9
     m_ContrastAdaptiveSharpening: 0
   m_Version: 2
+--- !u!114 &1278378312
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1278378307}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0d6b26811c76736449d4a6352f6e6dc4, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SceneBGMManager
+  bgmSource: {fileID: 0}
+  volume: 0.6
+  fadeDuration: 0.6
+  sceneMusicList:
+  - sceneName: Home Screen
+    clip: {fileID: 8300000, guid: ce61fe01c7093a94dbbf9e58e29988a5, type: 3}
+  - sceneName: SampleScene
+    clip: {fileID: 8300000, guid: 423fc5ad2a3aeb84ca05678e9de96589, type: 3}
+  - sceneName: Map_2_Dark
+    clip: {fileID: 8300000, guid: f8c3a14c7251f0240ac3442c3c07551a, type: 3}
+  - sceneName: hard_map
+    clip: {fileID: 8300000, guid: 72297309e5a06724ba627d0c961264f2, type: 3}
+  - sceneName: Arena_Map
+    clip: {fileID: 8300000, guid: f8c3a14c7251f0240ac3442c3c07551a, type: 3}
+  bossClip: {fileID: 8300000, guid: 43db5ef124a633f4da3c10d753fd8730, type: 3}
 --- !u!1 &1426230761
 GameObject:
   m_ObjectHideFlags: 0

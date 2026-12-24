@@ -6897,6 +6897,10 @@ MonoBehaviour:
   player1ManaBarFill: {fileID: 262392712}
   player2ManaBarFill: {fileID: 0}
   existingScenePlayer: {fileID: 0}
+  player1LootHud: {fileID: 0}
+  player2LootHud: {fileID: 0}
+  player2LootHudGapX: 20
+  autoPositionPlayer2LootHud: 1
 --- !u!4 &1716584755
 Transform:
   m_ObjectHideFlags: 0

@@ -24,6 +24,7 @@ public class EnemyGroupSpawner : MonoBehaviour
 
     [Header("Spawn Layout")]
     public List<EnemySpawnEntry> entries = new List<EnemySpawnEntry>();
+    
     [Tooltip("Khoảng cách giữa các con quái khi rải theo trục X từ PointA tới PointB.")]
     [Min(0.1f)] public float spacing = 1.6f;
     [Tooltip("Nếu bật: chia đều tất cả quái trong khoảng [PointA, PointB] thay vì dùng spacing cố định.")]

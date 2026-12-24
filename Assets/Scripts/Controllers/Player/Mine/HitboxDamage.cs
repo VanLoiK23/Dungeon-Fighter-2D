@@ -44,7 +44,7 @@ public class HitboxDamage : MonoBehaviour
         OnTriggerStay2D(collision);
     }
 
-    // Giữ OnTriggerStay2D của bạn để bắt va chạm chuẩn hơn khi hitbox bật
+    // Giữ OnTriggerStay2D để bắt va chạm chuẩn hơn khi hitbox bật
     private void OnTriggerStay2D(Collider2D collision)
     {
         if (!canDamage)

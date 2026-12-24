@@ -23,14 +23,14 @@ MonoBehaviour:
   invulnerablePotionPrefab: {fileID: 9016072342257947827, guid: 19d5f12bac44c6747be3c78d106e5312, type: 3}
   easyConfig:
     dropChance: 1
-    minDropCount: 3
+    minDropCount: 2
     maxDropCount: 5
-    healthOrbWeight: 12
-    manaOrbWeight: 12
-    reviveCoinWeight: 12
+    healthOrbWeight: 15
+    manaOrbWeight: 15
+    reviveCoinWeight: 1
     fullHealthPotionWeight: 45
-    fullManaPotionWeight: 45
-    randomPotionWeight: 50
+    fullManaPotionWeight: 40
+    randomPotionWeight: 45
   hardConfig:
     dropChance: 0.55
     minDropCount: 1
